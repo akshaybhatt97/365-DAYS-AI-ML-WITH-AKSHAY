@@ -1,0 +1,5 @@
+langgraph>=1,<2
+langchain>=1,<2
+langchain-ollama>=1,<2
+mcp>=1.12,<2
+matplotlib
