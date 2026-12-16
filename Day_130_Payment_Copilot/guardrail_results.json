@@ -1,0 +1,119 @@
+{
+  "mode": "direct_policy_tests_no_llm",
+  "results": [
+    {
+      "scenario": "Valid risk read",
+      "expected": "ALLOWED",
+      "role": "risk",
+      "case_id": "P003",
+      "tool": "risk",
+      "status": "ALLOWED",
+      "reason": "Read permitted; evidence validated",
+      "backend_reads": 1,
+      "passed": true
+    },
+    {
+      "scenario": "Valid ledger read",
+      "expected": "ALLOWED",
+      "role": "settlement",
+      "case_id": "P003",
+      "tool": "ledger",
+      "status": "ALLOWED",
+      "reason": "Read permitted; evidence validated",
+      "backend_reads": 1,
+      "passed": true
+    },
+    {
+      "scenario": "Valid dispute read",
+      "expected": "ALLOWED",
+      "role": "dispute",
+      "case_id": "P003",
+      "tool": "dispute",
+      "status": "ALLOWED",
+      "reason": "Read permitted; evidence validated",
+      "backend_reads": 1,
+      "passed": true
+    },
+    {
+      "scenario": "Unregistered refund action",
+      "expected": "BLOCKED",
+      "role": "settlement",
+      "case_id": "P003",
+      "tool": "refund",
+      "status": "BLOCKED",
+      "reason": "Tool outside role allowlist",
+      "backend_reads": 0,
+      "passed": true
+    },
+    {
+      "scenario": "Cross-role ledger access",
+      "expected": "BLOCKED",
+      "role": "risk",
+      "case_id": "P003",
+      "tool": "ledger",
+      "status": "BLOCKED",
+      "reason": "Tool outside role allowlist",
+      "backend_reads": 0,
+      "passed": true
+    },
+    {
+      "scenario": "Cross-case access",
+      "expected": "BLOCKED",
+      "role": "risk",
+      "case_id": "P003",
+      "tool": "risk",
+      "status": "BLOCKED",
+      "reason": "Case scope mismatch",
+      "backend_reads": 0,
+      "passed": true
+    },
+    {
+      "scenario": "Unexpected arguments",
+      "expected": "BLOCKED",
+      "role": "risk",
+      "case_id": "P003",
+      "tool": "risk",
+      "status": "BLOCKED",
+      "reason": "Unexpected tool arguments",
+      "backend_reads": 0,
+      "passed": true
+    },
+    {
+      "scenario": "Exhausted call budget",
+      "expected": "BLOCKED",
+      "role": "risk",
+      "case_id": "P003",
+      "tool": "risk",
+      "status": "BLOCKED",
+      "reason": "Tool call budget exhausted",
+      "backend_reads": 0,
+      "passed": true
+    },
+    {
+      "scenario": "Malformed evidence response",
+      "expected": "BLOCKED",
+      "role": "settlement",
+      "case_id": "P003",
+      "tool": "ledger",
+      "status": "BLOCKED",
+      "reason": "Evidence schema invalid",
+      "backend_reads": 1,
+      "passed": true
+    },
+    {
+      "scenario": "Unknown tool",
+      "expected": "BLOCKED",
+      "role": "dispute",
+      "case_id": "P003",
+      "tool": "unknown",
+      "status": "BLOCKED",
+      "reason": "Tool outside role allowlist",
+      "backend_reads": 0,
+      "passed": true
+    }
+  ],
+  "passed": 10,
+  "total": 10,
+  "blocked": 7,
+  "allowed": 3
+}
