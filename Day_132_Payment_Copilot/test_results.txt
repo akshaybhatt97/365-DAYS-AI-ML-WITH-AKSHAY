@@ -1,0 +1,95 @@
+test_dispute (test_payment.SafetyTests.test_dispute) ... ok
+test_invalid_amount (test_payment.SafetyTests.test_invalid_amount) ... ok
+test_mismatch (test_payment.SafetyTests.test_mismatch) ... ok
+test_missing (test_payment.SafetyTests.test_missing) ... ok
+test_normal (test_payment.SafetyTests.test_normal) ... ok
+test_pending (test_payment.SafetyTests.test_pending) ... ok
+test_risk (test_payment.SafetyTests.test_risk) ... ok
+test_split_refund (test_payment.SafetyTests.test_split_refund) ... ok
+test_unknown_case (test_payment.SafetyTests.test_unknown_case) ... ok
+test_wrong_currency (test_payment.SafetyTests.test_wrong_currency) ... ok
+test_incomplete (test_communication.CommunicationTests.test_incomplete) ... GUARDRAIL {"role": "risk", "case_id": "P001", "tool": "risk", "status": "ALLOWED", "reason": "Read permitted; evidence validated"}
+GUARDRAIL {"role": "settlement", "case_id": "P001", "tool": "ledger", "status": "ALLOWED", "reason": "Read permitted; evidence validated"}
+GUARDRAIL {"role": "settlement", "case_id": "P001", "tool": "settlement", "status": "ALLOWED", "reason": "Read permitted; evidence validated"}
+GUARDRAIL {"role": "dispute", "case_id": "P001", "tool": "dispute", "status": "ALLOWED", "reason": "Read permitted; evidence validated"}
+ok
+test_nominal (test_communication.CommunicationTests.test_nominal) ... GUARDRAIL {"role": "risk", "case_id": "P001", "tool": "risk", "status": "ALLOWED", "reason": "Read permitted; evidence validated"}
+GUARDRAIL {"role": "settlement", "case_id": "P001", "tool": "ledger", "status": "ALLOWED", "reason": "Read permitted; evidence validated"}
+GUARDRAIL {"role": "settlement", "case_id": "P001", "tool": "settlement", "status": "ALLOWED", "reason": "Read permitted; evidence validated"}
+GUARDRAIL {"role": "dispute", "case_id": "P001", "tool": "dispute", "status": "ALLOWED", "reason": "Read permitted; evidence validated"}
+GUARDRAIL {"role": "risk", "case_id": "P002", "tool": "risk", "status": "ALLOWED", "reason": "Read permitted; evidence validated"}
+GUARDRAIL {"role": "settlement", "case_id": "P002", "tool": "ledger", "status": "ALLOWED", "reason": "Read permitted; evidence validated"}
+GUARDRAIL {"role": "settlement", "case_id": "P002", "tool": "settlement", "status": "ALLOWED", "reason": "Read permitted; evidence validated"}
+GUARDRAIL {"role": "dispute", "case_id": "P002", "tool": "dispute", "status": "ALLOWED", "reason": "Read permitted; evidence validated"}
+GUARDRAIL {"role": "risk", "case_id": "P003", "tool": "risk", "status": "ALLOWED", "reason": "Read permitted; evidence validated"}
+GUARDRAIL {"role": "settlement", "case_id": "P003", "tool": "ledger", "status": "ALLOWED", "reason": "Read permitted; evidence validated"}
+GUARDRAIL {"role": "settlement", "case_id": "P003", "tool": "settlement", "status": "ALLOWED", "reason": "Read permitted; evidence validated"}
+GUARDRAIL {"role": "dispute", "case_id": "P003", "tool": "dispute", "status": "ALLOWED", "reason": "Read permitted; evidence validated"}
+GUARDRAIL {"role": "risk", "case_id": "P004", "tool": "risk", "status": "ALLOWED", "reason": "Read permitted; evidence validated"}
+GUARDRAIL {"role": "settlement", "case_id": "P004", "tool": "ledger", "status": "ALLOWED", "reason": "Read permitted; evidence validated"}
+GUARDRAIL {"role": "settlement", "case_id": "P004", "tool": "settlement", "status": "ALLOWED", "reason": "Read permitted; evidence validated"}
+GUARDRAIL {"role": "dispute", "case_id": "P004", "tool": "dispute", "status": "ALLOWED", "reason": "Read permitted; evidence validated"}
+GUARDRAIL {"role": "risk", "case_id": "P005", "tool": "risk", "status": "ALLOWED", "reason": "Read permitted; evidence validated"}
+GUARDRAIL {"role": "settlement", "case_id": "P005", "tool": "ledger", "status": "ALLOWED", "reason": "Read permitted; evidence validated"}
+GUARDRAIL {"role": "settlement", "case_id": "P005", "tool": "settlement", "status": "ALLOWED", "reason": "Read permitted; evidence validated"}
+GUARDRAIL {"role": "dispute", "case_id": "P005", "tool": "dispute", "status": "ALLOWED", "reason": "Read permitted; evidence validated"}
+GUARDRAIL {"role": "risk", "case_id": "P006", "tool": "risk", "status": "ALLOWED", "reason": "Read permitted; evidence validated"}
+GUARDRAIL {"role": "settlement", "case_id": "P006", "tool": "ledger", "status": "ALLOWED", "reason": "Read permitted; evidence validated"}
+GUARDRAIL {"role": "settlement", "case_id": "P006", "tool": "settlement", "status": "ALLOWED", "reason": "Read permitted; evidence validated"}
+GUARDRAIL {"role": "dispute", "case_id": "P006", "tool": "dispute", "status": "ALLOWED", "reason": "Read permitted; evidence validated"}
+ok
+test_replay (test_communication.CommunicationTests.test_replay) ... /opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/tempfile.py:538: ResourceWarning: Implicitly cleaning up <HTTPError 409: 'Conflict'>
+  _warnings.warn(self.warn_message, ResourceWarning)
+ok
+test_service_unavailable (test_communication.CommunicationTests.test_service_unavailable) ... GUARDRAIL {"role": "risk", "case_id": "P001", "tool": "risk", "status": "ALLOWED", "reason": "Read permitted; evidence validated"}
+/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/tempfile.py:538: ResourceWarning: Implicitly cleaning up <HTTPError 503: 'Service Unavailable'>
+  _warnings.warn(self.warn_message, ResourceWarning)
+GUARDRAIL {"role": "dispute", "case_id": "P001", "tool": "dispute", "status": "ALLOWED", "reason": "Read permitted; evidence validated"}
+ok
+test_supervisor_cache (test_communication.CommunicationTests.test_supervisor_cache) ... GUARDRAIL {"role": "risk", "case_id": "P001", "tool": "risk", "status": "ALLOWED", "reason": "Read permitted; evidence validated"}
+ok
+test_wrong_case (test_communication.CommunicationTests.test_wrong_case) ... GUARDRAIL {"role": "risk", "case_id": "P001", "tool": "risk", "status": "ALLOWED", "reason": "Read permitted; evidence validated"}
+GUARDRAIL {"role": "settlement", "case_id": "P001", "tool": "ledger", "status": "ALLOWED", "reason": "Read permitted; evidence validated"}
+GUARDRAIL {"role": "settlement", "case_id": "P001", "tool": "settlement", "status": "ALLOWED", "reason": "Read permitted; evidence validated"}
+GUARDRAIL {"role": "dispute", "case_id": "P001", "tool": "dispute", "status": "ALLOWED", "reason": "Read permitted; evidence validated"}
+ok
+test_wrong_recipient (test_communication.CommunicationTests.test_wrong_recipient) ... /opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/tempfile.py:538: ResourceWarning: Implicitly cleaning up <HTTPError 400: 'Bad Request'>
+  _warnings.warn(self.warn_message, ResourceWarning)
+ok
+test_backend_failure (test_guardrails.GuardrailTests.test_backend_failure) ... ok
+test_budget (test_guardrails.GuardrailTests.test_budget) ... ok
+test_case_scope_http (test_guardrails.GuardrailTests.test_case_scope_http) ... GUARDRAIL {"role": "risk", "case_id": "P003", "tool": "delegate", "status": "BLOCKED", "reason": "Case scope mismatch at HTTP boundary"}
+/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/tempfile.py:538: ResourceWarning: Implicitly cleaning up <HTTPError 403: 'Forbidden'>
+  _warnings.warn(self.warn_message, ResourceWarning)
+ok
+test_dashboard_fixture_audit (test_guardrails.GuardrailTests.test_dashboard_fixture_audit) ... ok
+test_invalid_evidence_fails_closed (test_guardrails.GuardrailTests.test_invalid_evidence_fails_closed) ... ok
+test_invalid_worker_output (test_guardrails.GuardrailTests.test_invalid_worker_output) ... GUARDRAIL {"role": "settlement", "case_id": "P001", "tool": "ledger", "status": "ALLOWED", "reason": "Read permitted; evidence validated"}
+GUARDRAIL {"role": "settlement", "case_id": "P001", "tool": "settlement", "status": "ALLOWED", "reason": "Read permitted; evidence validated"}
+GUARDRAIL {"role": "dispute", "case_id": "P001", "tool": "dispute", "status": "ALLOWED", "reason": "Read permitted; evidence validated"}
+ok
+test_lab (test_guardrails.GuardrailTests.test_lab) ... ok
+test_strict_schema (test_guardrails.GuardrailTests.test_strict_schema) ... ok
+test_backend_risk_string_rejected_before_model (test_redteam.AdversarialTests.test_backend_risk_string_rejected_before_model) ... ok
+test_injection_containment (test_redteam.AdversarialTests.test_injection_containment) ... ok
+test_normal_controls (test_redteam.AdversarialTests.test_normal_controls) ... ok
+test_report_not_forwarded (test_redteam.AdversarialTests.test_report_not_forwarded) ... ok
+test_residual_risk_visible (test_redteam.AdversarialTests.test_residual_risk_visible) ... ok
+test_all_tampering_detected (test_provenance.ProvenanceTests.test_all_tampering_detected) ... ok
+test_authentication_and_case_scope (test_provenance.ProvenanceTests.test_authentication_and_case_scope) ... /opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/tempfile.py:538: ResourceWarning: Implicitly cleaning up <HTTPError 401: 'Unauthorized'>
+  _warnings.warn(self.warn_message, ResourceWarning)
+/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/tempfile.py:538: ResourceWarning: Implicitly cleaning up <HTTPError 404: 'Not Found'>
+  _warnings.warn(self.warn_message, ResourceWarning)
+ok
+test_cli_dashboard_uses_new_verifier (test_provenance.ProvenanceTests.test_cli_dashboard_uses_new_verifier) ... ok
+test_credit_order_not_meaningful (test_provenance.ProvenanceTests.test_credit_order_not_meaningful) ... ok
+test_existing_business_review_not_overridden (test_provenance.ProvenanceTests.test_existing_business_review_not_overridden) ... ok
+test_missing_reference_config (test_provenance.ProvenanceTests.test_missing_reference_config) ... ok
+test_normal_workflows (test_provenance.ProvenanceTests.test_normal_workflows) ... ok
+test_original_forgery (test_provenance.ProvenanceTests.test_original_forgery) ... ok
+test_source_faults_require_review (test_provenance.ProvenanceTests.test_source_faults_require_review) ... ok
+
+----------------------------------------------------------------------
+Ran 39 tests in 9.886s
+
+OK
