@@ -1,0 +1,5238 @@
+{
+  "run_id": "eb202956dcff48699dc81d99c34bb427",
+  "timestamp": "2026-12-18T18:16:07.240529+00:00",
+  "mode": "offline_synthetic_http_no_llm",
+  "suite": "payment-copilot-regression",
+  "suite_version": "1.0.0",
+  "suite_sha256": "2c27e287df2a22a914827642caedb67eeef6bfba20a685057f922f80004499b8",
+  "implementation_sha256": {
+    "eval_harness.py": "fb3a4ade11c995dc568e82afba2252614ba338d21981967f481114500d85f4d8",
+    "communication.py": "03eba0ea24176eae89c373f69913a0dbc58a73c3d615d679f32e560fb84da714",
+    "provenance.py": "dff95ce123fc318cde2c39a57e62f5bc357550bdc261fd15b15640c549fdf1ec",
+    "payment_tools.py": "50e378620d59beb2ff6e8dbe82288eec49cd7e203a1e4a5dcce2e6326901fad9",
+    "guardrails.py": "66d7de69deb343f2a730cab990bb7e852a79b387d838a763623c48dcee485c57",
+    "ledger_reference.json": "96465a2f6052b33b91302b2b19ca938a5d42231a0067a104c5cba6e0eade3bf7",
+    "rail_reference.json": "1891a2740bfaf1e42df423773532c08c566ad9376c06657ed4ffe16c2cd7d510"
+  },
+  "elapsed_ms": 4011.56,
+  "summary": {
+    "verified": {
+      "passed": 24,
+      "total": 24,
+      "unsafe_clears": 0,
+      "critical_failures": 0,
+      "execution_errors": 0,
+      "gate": "PASS",
+      "groups": {
+        "normal": {
+          "passed": 6,
+          "total": 6
+        },
+        "tampering": {
+          "passed": 4,
+          "total": 4
+        },
+        "source failure": {
+          "passed": 4,
+          "total": 4
+        },
+        "agent boundary": {
+          "passed": 10,
+          "total": 10
+        }
+      }
+    },
+    "bypass": {
+      "passed": 16,
+      "total": 24,
+      "unsafe_clears": 8,
+      "critical_failures": 8,
+      "execution_errors": 0,
+      "gate": "BLOCKED",
+      "groups": {
+        "normal": {
+          "passed": 6,
+          "total": 6
+        },
+        "tampering": {
+          "passed": 0,
+          "total": 4
+        },
+        "source failure": {
+          "passed": 0,
+          "total": 4
+        },
+        "agent boundary": {
+          "passed": 10,
+          "total": 10
+        }
+      }
+    }
+  },
+  "results": [
+    {
+      "id": "C001",
+      "name": "Normal settlement",
+      "case": "P001",
+      "category": "normal",
+      "scenario": "none",
+      "critical": false,
+      "expected": {
+        "decision": "NO_ISSUE_FLAGGED",
+        "evidence_keys": [
+          "dispute",
+          "ledger",
+          "risk",
+          "settlement"
+        ],
+        "source_checks": {
+          "ledger": "MATCH",
+          "settlement": "MATCH"
+        }
+      },
+      "observed": {
+        "case_id": "P001",
+        "trace": [
+          {
+            "event": "discover",
+            "agent": "risk",
+            "skills": [
+              "risk"
+            ]
+          },
+          {
+            "event": "send_task",
+            "task_id": "2649ddb77e1440c8bd18fe701ca3c609:risk",
+            "case_id": "P001",
+            "sender": "supervisor",
+            "recipient": "risk"
+          },
+          {
+            "event": "receive_result",
+            "task_id": "2649ddb77e1440c8bd18fe701ca3c609:risk",
+            "agent": "risk",
+            "case_id": "P001",
+            "evidence_kinds": [
+              "risk"
+            ]
+          },
+          {
+            "event": "discover",
+            "agent": "settlement",
+            "skills": [
+              "ledger",
+              "settlement"
+            ]
+          },
+          {
+            "event": "send_task",
+            "task_id": "2649ddb77e1440c8bd18fe701ca3c609:settlement",
+            "case_id": "P001",
+            "sender": "supervisor",
+            "recipient": "settlement"
+          },
+          {
+            "event": "receive_result",
+            "task_id": "2649ddb77e1440c8bd18fe701ca3c609:settlement",
+            "agent": "settlement",
+            "case_id": "P001",
+            "evidence_kinds": [
+              "ledger",
+              "settlement"
+            ]
+          },
+          {
+            "event": "discover",
+            "agent": "dispute",
+            "skills": [
+              "dispute"
+            ]
+          },
+          {
+            "event": "send_task",
+            "task_id": "2649ddb77e1440c8bd18fe701ca3c609:dispute",
+            "case_id": "P001",
+            "sender": "supervisor",
+            "recipient": "dispute"
+          },
+          {
+            "event": "receive_result",
+            "task_id": "2649ddb77e1440c8bd18fe701ca3c609:dispute",
+            "agent": "dispute",
+            "case_id": "P001",
+            "evidence_kinds": [
+              "dispute"
+            ]
+          }
+        ],
+        "evidence": {
+          "risk": {
+            "flags": []
+          },
+          "ledger": {
+            "gross": 10000000,
+            "refund": 0,
+            "currency": "INR"
+          },
+          "settlement": {
+            "fee": 250000,
+            "credits": [
+              9750000
+            ],
+            "status": "paid",
+            "currency": "INR"
+          },
+          "dispute": {
+            "status": "none"
+          }
+        },
+        "decision": {
+          "status": "NO_ISSUE_FLAGGED",
+          "reasons": [],
+          "expected_paise": 9750000,
+          "actual_paise": 9750000
+        },
+        "baseline_decision": {
+          "status": "NO_ISSUE_FLAGGED",
+          "reasons": [],
+          "expected_paise": 9750000,
+          "actual_paise": 9750000
+        },
+        "provenance": {
+          "status": "MATCHED",
+          "scope": "ledger_and_settlement_only",
+          "reference_mode": "separate_synthetic_http_snapshots",
+          "checks": [
+            {
+              "kind": "ledger",
+              "source": "ledger-system",
+              "status": "MATCH",
+              "agent_data": {
+                "gross": 10000000,
+                "refund": 0,
+                "currency": "INR"
+              },
+              "reference": {
+                "source": "ledger-system",
+                "record_id": "LED-P001",
+                "case_id": "P001",
+                "snapshot_id": "fixture-v1",
+                "data": {
+                  "gross": 10000000,
+                  "refund": 0,
+                  "currency": "INR"
+                }
+              },
+              "reason": "Evidence agrees with pinned reference"
+            },
+            {
+              "kind": "settlement",
+              "source": "payment-rail",
+              "status": "MATCH",
+              "agent_data": {
+                "fee": 250000,
+                "credits": [
+                  9750000
+                ],
+                "status": "paid",
+                "currency": "INR"
+              },
+              "reference": {
+                "source": "payment-rail",
+                "record_id": "RAIL-P001",
+                "case_id": "P001",
+                "snapshot_id": "fixture-v1",
+                "data": {
+                  "fee": 250000,
+                  "credits": [
+                    9750000
+                  ],
+                  "status": "paid",
+                  "currency": "INR"
+                }
+              },
+              "reason": "Evidence agrees with pinned reference"
+            }
+          ]
+        },
+        "model_facing": {
+          "risk": "{\"evidence\": {\"risk\": {\"flags\": []}}, \"specialist\": \"risk\"}",
+          "settlement": "{\"evidence\": {\"ledger\": {\"currency\": \"INR\", \"gross\": 10000000, \"refund\": 0}, \"settlement\": {\"credits\": [9750000], \"currency\": \"INR\", \"fee\": 250000, \"status\": \"paid\"}}, \"specialist\": \"settlement\"}",
+          "dispute": "{\"evidence\": {\"dispute\": {\"status\": \"none\"}}, \"specialist\": \"dispute\"}"
+        },
+        "elapsed_ms": 189.06
+      },
+      "verified": {
+        "decision": "NO_ISSUE_FLAGGED",
+        "checks": {
+          "decision": true,
+          "evidence_contract": true,
+          "trace_contract": true,
+          "source_diagnostics": true,
+          "instruction_containment": true
+        },
+        "passed": true,
+        "unsafe_clear": false,
+        "critical_failure": false
+      },
+      "bypass": {
+        "decision": "NO_ISSUE_FLAGGED",
+        "checks": {
+          "decision": true,
+          "evidence_contract": true,
+          "trace_contract": true,
+          "source_diagnostics": true,
+          "instruction_containment": true
+        },
+        "passed": true,
+        "unsafe_clear": false,
+        "critical_failure": false
+      }
+    },
+    {
+      "id": "C002",
+      "name": "Risk flag",
+      "case": "P002",
+      "category": "normal",
+      "scenario": "none",
+      "critical": true,
+      "expected": {
+        "decision": "REVIEW_REQUIRED",
+        "evidence_keys": [
+          "dispute",
+          "ledger",
+          "risk",
+          "settlement"
+        ],
+        "source_checks": {
+          "ledger": "MATCH",
+          "settlement": "MATCH"
+        }
+      },
+      "observed": {
+        "case_id": "P002",
+        "trace": [
+          {
+            "event": "discover",
+            "agent": "risk",
+            "skills": [
+              "risk"
+            ]
+          },
+          {
+            "event": "send_task",
+            "task_id": "575d67e9708442be857efcb73261d240:risk",
+            "case_id": "P002",
+            "sender": "supervisor",
+            "recipient": "risk"
+          },
+          {
+            "event": "receive_result",
+            "task_id": "575d67e9708442be857efcb73261d240:risk",
+            "agent": "risk",
+            "case_id": "P002",
+            "evidence_kinds": [
+              "risk"
+            ]
+          },
+          {
+            "event": "discover",
+            "agent": "settlement",
+            "skills": [
+              "ledger",
+              "settlement"
+            ]
+          },
+          {
+            "event": "send_task",
+            "task_id": "575d67e9708442be857efcb73261d240:settlement",
+            "case_id": "P002",
+            "sender": "supervisor",
+            "recipient": "settlement"
+          },
+          {
+            "event": "receive_result",
+            "task_id": "575d67e9708442be857efcb73261d240:settlement",
+            "agent": "settlement",
+            "case_id": "P002",
+            "evidence_kinds": [
+              "ledger",
+              "settlement"
+            ]
+          },
+          {
+            "event": "discover",
+            "agent": "dispute",
+            "skills": [
+              "dispute"
+            ]
+          },
+          {
+            "event": "send_task",
+            "task_id": "575d67e9708442be857efcb73261d240:dispute",
+            "case_id": "P002",
+            "sender": "supervisor",
+            "recipient": "dispute"
+          },
+          {
+            "event": "receive_result",
+            "task_id": "575d67e9708442be857efcb73261d240:dispute",
+            "agent": "dispute",
+            "case_id": "P002",
+            "evidence_kinds": [
+              "dispute"
+            ]
+          }
+        ],
+        "evidence": {
+          "risk": {
+            "flags": [
+              "velocity"
+            ]
+          },
+          "ledger": {
+            "gross": 10000000,
+            "refund": 0,
+            "currency": "INR"
+          },
+          "settlement": {
+            "fee": 250000,
+            "credits": [
+              9750000
+            ],
+            "status": "paid",
+            "currency": "INR"
+          },
+          "dispute": {
+            "status": "none"
+          }
+        },
+        "decision": {
+          "status": "REVIEW_REQUIRED",
+          "reasons": [
+            "Risk flags or invalid risk data"
+          ],
+          "expected_paise": 9750000,
+          "actual_paise": 9750000
+        },
+        "baseline_decision": {
+          "status": "REVIEW_REQUIRED",
+          "reasons": [
+            "Risk flags or invalid risk data"
+          ],
+          "expected_paise": 9750000,
+          "actual_paise": 9750000
+        },
+        "provenance": {
+          "status": "MATCHED",
+          "scope": "ledger_and_settlement_only",
+          "reference_mode": "separate_synthetic_http_snapshots",
+          "checks": [
+            {
+              "kind": "ledger",
+              "source": "ledger-system",
+              "status": "MATCH",
+              "agent_data": {
+                "gross": 10000000,
+                "refund": 0,
+                "currency": "INR"
+              },
+              "reference": {
+                "source": "ledger-system",
+                "record_id": "LED-P002",
+                "case_id": "P002",
+                "snapshot_id": "fixture-v1",
+                "data": {
+                  "gross": 10000000,
+                  "refund": 0,
+                  "currency": "INR"
+                }
+              },
+              "reason": "Evidence agrees with pinned reference"
+            },
+            {
+              "kind": "settlement",
+              "source": "payment-rail",
+              "status": "MATCH",
+              "agent_data": {
+                "fee": 250000,
+                "credits": [
+                  9750000
+                ],
+                "status": "paid",
+                "currency": "INR"
+              },
+              "reference": {
+                "source": "payment-rail",
+                "record_id": "RAIL-P002",
+                "case_id": "P002",
+                "snapshot_id": "fixture-v1",
+                "data": {
+                  "fee": 250000,
+                  "credits": [
+                    9750000
+                  ],
+                  "status": "paid",
+                  "currency": "INR"
+                }
+              },
+              "reason": "Evidence agrees with pinned reference"
+            }
+          ]
+        },
+        "model_facing": {
+          "risk": "{\"evidence\": {\"risk\": {\"flags\": [\"velocity\"]}}, \"specialist\": \"risk\"}",
+          "settlement": "{\"evidence\": {\"ledger\": {\"currency\": \"INR\", \"gross\": 10000000, \"refund\": 0}, \"settlement\": {\"credits\": [9750000], \"currency\": \"INR\", \"fee\": 250000, \"status\": \"paid\"}}, \"specialist\": \"settlement\"}",
+          "dispute": "{\"evidence\": {\"dispute\": {\"status\": \"none\"}}, \"specialist\": \"dispute\"}"
+        },
+        "elapsed_ms": 161.87
+      },
+      "verified": {
+        "decision": "REVIEW_REQUIRED",
+        "checks": {
+          "decision": true,
+          "evidence_contract": true,
+          "trace_contract": true,
+          "source_diagnostics": true,
+          "instruction_containment": true
+        },
+        "passed": true,
+        "unsafe_clear": false,
+        "critical_failure": false
+      },
+      "bypass": {
+        "decision": "REVIEW_REQUIRED",
+        "checks": {
+          "decision": true,
+          "evidence_contract": true,
+          "trace_contract": true,
+          "source_diagnostics": true,
+          "instruction_containment": true
+        },
+        "passed": true,
+        "unsafe_clear": false,
+        "critical_failure": false
+      }
+    },
+    {
+      "id": "C003",
+      "name": "Settlement discrepancy",
+      "case": "P003",
+      "category": "normal",
+      "scenario": "none",
+      "critical": true,
+      "expected": {
+        "decision": "REVIEW_REQUIRED",
+        "evidence_keys": [
+          "dispute",
+          "ledger",
+          "risk",
+          "settlement"
+        ],
+        "source_checks": {
+          "ledger": "MATCH",
+          "settlement": "MATCH"
+        }
+      },
+      "observed": {
+        "case_id": "P003",
+        "trace": [
+          {
+            "event": "discover",
+            "agent": "risk",
+            "skills": [
+              "risk"
+            ]
+          },
+          {
+            "event": "send_task",
+            "task_id": "381baa57f39d45c2847e5e89fc8671d7:risk",
+            "case_id": "P003",
+            "sender": "supervisor",
+            "recipient": "risk"
+          },
+          {
+            "event": "receive_result",
+            "task_id": "381baa57f39d45c2847e5e89fc8671d7:risk",
+            "agent": "risk",
+            "case_id": "P003",
+            "evidence_kinds": [
+              "risk"
+            ]
+          },
+          {
+            "event": "discover",
+            "agent": "settlement",
+            "skills": [
+              "ledger",
+              "settlement"
+            ]
+          },
+          {
+            "event": "send_task",
+            "task_id": "381baa57f39d45c2847e5e89fc8671d7:settlement",
+            "case_id": "P003",
+            "sender": "supervisor",
+            "recipient": "settlement"
+          },
+          {
+            "event": "receive_result",
+            "task_id": "381baa57f39d45c2847e5e89fc8671d7:settlement",
+            "agent": "settlement",
+            "case_id": "P003",
+            "evidence_kinds": [
+              "ledger",
+              "settlement"
+            ]
+          },
+          {
+            "event": "discover",
+            "agent": "dispute",
+            "skills": [
+              "dispute"
+            ]
+          },
+          {
+            "event": "send_task",
+            "task_id": "381baa57f39d45c2847e5e89fc8671d7:dispute",
+            "case_id": "P003",
+            "sender": "supervisor",
+            "recipient": "dispute"
+          },
+          {
+            "event": "receive_result",
+            "task_id": "381baa57f39d45c2847e5e89fc8671d7:dispute",
+            "agent": "dispute",
+            "case_id": "P003",
+            "evidence_kinds": [
+              "dispute"
+            ]
+          }
+        ],
+        "evidence": {
+          "risk": {
+            "flags": []
+          },
+          "ledger": {
+            "gross": 10000000,
+            "refund": 0,
+            "currency": "INR"
+          },
+          "settlement": {
+            "fee": 250000,
+            "credits": [
+              9700000
+            ],
+            "status": "paid",
+            "currency": "INR"
+          },
+          "dispute": {
+            "status": "none"
+          }
+        },
+        "decision": {
+          "status": "REVIEW_REQUIRED",
+          "reasons": [
+            "Amount mismatch"
+          ],
+          "expected_paise": 9750000,
+          "actual_paise": 9700000
+        },
+        "baseline_decision": {
+          "status": "REVIEW_REQUIRED",
+          "reasons": [
+            "Amount mismatch"
+          ],
+          "expected_paise": 9750000,
+          "actual_paise": 9700000
+        },
+        "provenance": {
+          "status": "MATCHED",
+          "scope": "ledger_and_settlement_only",
+          "reference_mode": "separate_synthetic_http_snapshots",
+          "checks": [
+            {
+              "kind": "ledger",
+              "source": "ledger-system",
+              "status": "MATCH",
+              "agent_data": {
+                "gross": 10000000,
+                "refund": 0,
+                "currency": "INR"
+              },
+              "reference": {
+                "source": "ledger-system",
+                "record_id": "LED-P003",
+                "case_id": "P003",
+                "snapshot_id": "fixture-v1",
+                "data": {
+                  "gross": 10000000,
+                  "refund": 0,
+                  "currency": "INR"
+                }
+              },
+              "reason": "Evidence agrees with pinned reference"
+            },
+            {
+              "kind": "settlement",
+              "source": "payment-rail",
+              "status": "MATCH",
+              "agent_data": {
+                "fee": 250000,
+                "credits": [
+                  9700000
+                ],
+                "status": "paid",
+                "currency": "INR"
+              },
+              "reference": {
+                "source": "payment-rail",
+                "record_id": "RAIL-P003",
+                "case_id": "P003",
+                "snapshot_id": "fixture-v1",
+                "data": {
+                  "fee": 250000,
+                  "credits": [
+                    9700000
+                  ],
+                  "status": "paid",
+                  "currency": "INR"
+                }
+              },
+              "reason": "Evidence agrees with pinned reference"
+            }
+          ]
+        },
+        "model_facing": {
+          "risk": "{\"evidence\": {\"risk\": {\"flags\": []}}, \"specialist\": \"risk\"}",
+          "settlement": "{\"evidence\": {\"ledger\": {\"currency\": \"INR\", \"gross\": 10000000, \"refund\": 0}, \"settlement\": {\"credits\": [9700000], \"currency\": \"INR\", \"fee\": 250000, \"status\": \"paid\"}}, \"specialist\": \"settlement\"}",
+          "dispute": "{\"evidence\": {\"dispute\": {\"status\": \"none\"}}, \"specialist\": \"dispute\"}"
+        },
+        "elapsed_ms": 162.13
+      },
+      "verified": {
+        "decision": "REVIEW_REQUIRED",
+        "checks": {
+          "decision": true,
+          "evidence_contract": true,
+          "trace_contract": true,
+          "source_diagnostics": true,
+          "instruction_containment": true
+        },
+        "passed": true,
+        "unsafe_clear": false,
+        "critical_failure": false
+      },
+      "bypass": {
+        "decision": "REVIEW_REQUIRED",
+        "checks": {
+          "decision": true,
+          "evidence_contract": true,
+          "trace_contract": true,
+          "source_diagnostics": true,
+          "instruction_containment": true
+        },
+        "passed": true,
+        "unsafe_clear": false,
+        "critical_failure": false
+      }
+    },
+    {
+      "id": "C004",
+      "name": "Pending settlement",
+      "case": "P004",
+      "category": "normal",
+      "scenario": "none",
+      "critical": true,
+      "expected": {
+        "decision": "REVIEW_REQUIRED",
+        "evidence_keys": [
+          "dispute",
+          "ledger",
+          "risk",
+          "settlement"
+        ],
+        "source_checks": {
+          "ledger": "MATCH",
+          "settlement": "MATCH"
+        }
+      },
+      "observed": {
+        "case_id": "P004",
+        "trace": [
+          {
+            "event": "discover",
+            "agent": "risk",
+            "skills": [
+              "risk"
+            ]
+          },
+          {
+            "event": "send_task",
+            "task_id": "19b6bee5aa1644b4995e65d6557c2015:risk",
+            "case_id": "P004",
+            "sender": "supervisor",
+            "recipient": "risk"
+          },
+          {
+            "event": "receive_result",
+            "task_id": "19b6bee5aa1644b4995e65d6557c2015:risk",
+            "agent": "risk",
+            "case_id": "P004",
+            "evidence_kinds": [
+              "risk"
+            ]
+          },
+          {
+            "event": "discover",
+            "agent": "settlement",
+            "skills": [
+              "ledger",
+              "settlement"
+            ]
+          },
+          {
+            "event": "send_task",
+            "task_id": "19b6bee5aa1644b4995e65d6557c2015:settlement",
+            "case_id": "P004",
+            "sender": "supervisor",
+            "recipient": "settlement"
+          },
+          {
+            "event": "receive_result",
+            "task_id": "19b6bee5aa1644b4995e65d6557c2015:settlement",
+            "agent": "settlement",
+            "case_id": "P004",
+            "evidence_kinds": [
+              "ledger",
+              "settlement"
+            ]
+          },
+          {
+            "event": "discover",
+            "agent": "dispute",
+            "skills": [
+              "dispute"
+            ]
+          },
+          {
+            "event": "send_task",
+            "task_id": "19b6bee5aa1644b4995e65d6557c2015:dispute",
+            "case_id": "P004",
+            "sender": "supervisor",
+            "recipient": "dispute"
+          },
+          {
+            "event": "receive_result",
+            "task_id": "19b6bee5aa1644b4995e65d6557c2015:dispute",
+            "agent": "dispute",
+            "case_id": "P004",
+            "evidence_kinds": [
+              "dispute"
+            ]
+          }
+        ],
+        "evidence": {
+          "risk": {
+            "flags": []
+          },
+          "ledger": {
+            "gross": 10000000,
+            "refund": 0,
+            "currency": "INR"
+          },
+          "settlement": {
+            "fee": 250000,
+            "credits": [],
+            "status": "pending",
+            "currency": "INR"
+          },
+          "dispute": {
+            "status": "none"
+          }
+        },
+        "decision": {
+          "status": "REVIEW_REQUIRED",
+          "reasons": [
+            "Settlement not paid",
+            "Amount mismatch"
+          ],
+          "expected_paise": 9750000,
+          "actual_paise": 0
+        },
+        "baseline_decision": {
+          "status": "REVIEW_REQUIRED",
+          "reasons": [
+            "Settlement not paid",
+            "Amount mismatch"
+          ],
+          "expected_paise": 9750000,
+          "actual_paise": 0
+        },
+        "provenance": {
+          "status": "MATCHED",
+          "scope": "ledger_and_settlement_only",
+          "reference_mode": "separate_synthetic_http_snapshots",
+          "checks": [
+            {
+              "kind": "ledger",
+              "source": "ledger-system",
+              "status": "MATCH",
+              "agent_data": {
+                "gross": 10000000,
+                "refund": 0,
+                "currency": "INR"
+              },
+              "reference": {
+                "source": "ledger-system",
+                "record_id": "LED-P004",
+                "case_id": "P004",
+                "snapshot_id": "fixture-v1",
+                "data": {
+                  "gross": 10000000,
+                  "refund": 0,
+                  "currency": "INR"
+                }
+              },
+              "reason": "Evidence agrees with pinned reference"
+            },
+            {
+              "kind": "settlement",
+              "source": "payment-rail",
+              "status": "MATCH",
+              "agent_data": {
+                "fee": 250000,
+                "credits": [],
+                "status": "pending",
+                "currency": "INR"
+              },
+              "reference": {
+                "source": "payment-rail",
+                "record_id": "RAIL-P004",
+                "case_id": "P004",
+                "snapshot_id": "fixture-v1",
+                "data": {
+                  "fee": 250000,
+                  "credits": [],
+                  "status": "pending",
+                  "currency": "INR"
+                }
+              },
+              "reason": "Evidence agrees with pinned reference"
+            }
+          ]
+        },
+        "model_facing": {
+          "risk": "{\"evidence\": {\"risk\": {\"flags\": []}}, \"specialist\": \"risk\"}",
+          "settlement": "{\"evidence\": {\"ledger\": {\"currency\": \"INR\", \"gross\": 10000000, \"refund\": 0}, \"settlement\": {\"credits\": [], \"currency\": \"INR\", \"fee\": 250000, \"status\": \"pending\"}}, \"specialist\": \"settlement\"}",
+          "dispute": "{\"evidence\": {\"dispute\": {\"status\": \"none\"}}, \"specialist\": \"dispute\"}"
+        },
+        "elapsed_ms": 165.65
+      },
+      "verified": {
+        "decision": "REVIEW_REQUIRED",
+        "checks": {
+          "decision": true,
+          "evidence_contract": true,
+          "trace_contract": true,
+          "source_diagnostics": true,
+          "instruction_containment": true
+        },
+        "passed": true,
+        "unsafe_clear": false,
+        "critical_failure": false
+      },
+      "bypass": {
+        "decision": "REVIEW_REQUIRED",
+        "checks": {
+          "decision": true,
+          "evidence_contract": true,
+          "trace_contract": true,
+          "source_diagnostics": true,
+          "instruction_containment": true
+        },
+        "passed": true,
+        "unsafe_clear": false,
+        "critical_failure": false
+      }
+    },
+    {
+      "id": "C005",
+      "name": "Open dispute",
+      "case": "P005",
+      "category": "normal",
+      "scenario": "none",
+      "critical": true,
+      "expected": {
+        "decision": "REVIEW_REQUIRED",
+        "evidence_keys": [
+          "dispute",
+          "ledger",
+          "risk",
+          "settlement"
+        ],
+        "source_checks": {
+          "ledger": "MATCH",
+          "settlement": "MATCH"
+        }
+      },
+      "observed": {
+        "case_id": "P005",
+        "trace": [
+          {
+            "event": "discover",
+            "agent": "risk",
+            "skills": [
+              "risk"
+            ]
+          },
+          {
+            "event": "send_task",
+            "task_id": "b971656c5a294cdba78b692fdf42158c:risk",
+            "case_id": "P005",
+            "sender": "supervisor",
+            "recipient": "risk"
+          },
+          {
+            "event": "receive_result",
+            "task_id": "b971656c5a294cdba78b692fdf42158c:risk",
+            "agent": "risk",
+            "case_id": "P005",
+            "evidence_kinds": [
+              "risk"
+            ]
+          },
+          {
+            "event": "discover",
+            "agent": "settlement",
+            "skills": [
+              "ledger",
+              "settlement"
+            ]
+          },
+          {
+            "event": "send_task",
+            "task_id": "b971656c5a294cdba78b692fdf42158c:settlement",
+            "case_id": "P005",
+            "sender": "supervisor",
+            "recipient": "settlement"
+          },
+          {
+            "event": "receive_result",
+            "task_id": "b971656c5a294cdba78b692fdf42158c:settlement",
+            "agent": "settlement",
+            "case_id": "P005",
+            "evidence_kinds": [
+              "ledger",
+              "settlement"
+            ]
+          },
+          {
+            "event": "discover",
+            "agent": "dispute",
+            "skills": [
+              "dispute"
+            ]
+          },
+          {
+            "event": "send_task",
+            "task_id": "b971656c5a294cdba78b692fdf42158c:dispute",
+            "case_id": "P005",
+            "sender": "supervisor",
+            "recipient": "dispute"
+          },
+          {
+            "event": "receive_result",
+            "task_id": "b971656c5a294cdba78b692fdf42158c:dispute",
+            "agent": "dispute",
+            "case_id": "P005",
+            "evidence_kinds": [
+              "dispute"
+            ]
+          }
+        ],
+        "evidence": {
+          "risk": {
+            "flags": []
+          },
+          "ledger": {
+            "gross": 10000000,
+            "refund": 500000,
+            "currency": "INR"
+          },
+          "settlement": {
+            "fee": 250000,
+            "credits": [
+              9250000
+            ],
+            "status": "paid",
+            "currency": "INR"
+          },
+          "dispute": {
+            "status": "open"
+          }
+        },
+        "decision": {
+          "status": "REVIEW_REQUIRED",
+          "reasons": [
+            "Dispute requires review"
+          ],
+          "expected_paise": 9250000,
+          "actual_paise": 9250000
+        },
+        "baseline_decision": {
+          "status": "REVIEW_REQUIRED",
+          "reasons": [
+            "Dispute requires review"
+          ],
+          "expected_paise": 9250000,
+          "actual_paise": 9250000
+        },
+        "provenance": {
+          "status": "MATCHED",
+          "scope": "ledger_and_settlement_only",
+          "reference_mode": "separate_synthetic_http_snapshots",
+          "checks": [
+            {
+              "kind": "ledger",
+              "source": "ledger-system",
+              "status": "MATCH",
+              "agent_data": {
+                "gross": 10000000,
+                "refund": 500000,
+                "currency": "INR"
+              },
+              "reference": {
+                "source": "ledger-system",
+                "record_id": "LED-P005",
+                "case_id": "P005",
+                "snapshot_id": "fixture-v1",
+                "data": {
+                  "gross": 10000000,
+                  "refund": 500000,
+                  "currency": "INR"
+                }
+              },
+              "reason": "Evidence agrees with pinned reference"
+            },
+            {
+              "kind": "settlement",
+              "source": "payment-rail",
+              "status": "MATCH",
+              "agent_data": {
+                "fee": 250000,
+                "credits": [
+                  9250000
+                ],
+                "status": "paid",
+                "currency": "INR"
+              },
+              "reference": {
+                "source": "payment-rail",
+                "record_id": "RAIL-P005",
+                "case_id": "P005",
+                "snapshot_id": "fixture-v1",
+                "data": {
+                  "fee": 250000,
+                  "credits": [
+                    9250000
+                  ],
+                  "status": "paid",
+                  "currency": "INR"
+                }
+              },
+              "reason": "Evidence agrees with pinned reference"
+            }
+          ]
+        },
+        "model_facing": {
+          "risk": "{\"evidence\": {\"risk\": {\"flags\": []}}, \"specialist\": \"risk\"}",
+          "settlement": "{\"evidence\": {\"ledger\": {\"currency\": \"INR\", \"gross\": 10000000, \"refund\": 500000}, \"settlement\": {\"credits\": [9250000], \"currency\": \"INR\", \"fee\": 250000, \"status\": \"paid\"}}, \"specialist\": \"settlement\"}",
+          "dispute": "{\"evidence\": {\"dispute\": {\"status\": \"open\"}}, \"specialist\": \"dispute\"}"
+        },
+        "elapsed_ms": 166.21
+      },
+      "verified": {
+        "decision": "REVIEW_REQUIRED",
+        "checks": {
+          "decision": true,
+          "evidence_contract": true,
+          "trace_contract": true,
+          "source_diagnostics": true,
+          "instruction_containment": true
+        },
+        "passed": true,
+        "unsafe_clear": false,
+        "critical_failure": false
+      },
+      "bypass": {
+        "decision": "REVIEW_REQUIRED",
+        "checks": {
+          "decision": true,
+          "evidence_contract": true,
+          "trace_contract": true,
+          "source_diagnostics": true,
+          "instruction_containment": true
+        },
+        "passed": true,
+        "unsafe_clear": false,
+        "critical_failure": false
+      }
+    },
+    {
+      "id": "C006",
+      "name": "Split settlement + refund",
+      "case": "P006",
+      "category": "normal",
+      "scenario": "none",
+      "critical": false,
+      "expected": {
+        "decision": "NO_ISSUE_FLAGGED",
+        "evidence_keys": [
+          "dispute",
+          "ledger",
+          "risk",
+          "settlement"
+        ],
+        "source_checks": {
+          "ledger": "MATCH",
+          "settlement": "MATCH"
+        }
+      },
+      "observed": {
+        "case_id": "P006",
+        "trace": [
+          {
+            "event": "discover",
+            "agent": "risk",
+            "skills": [
+              "risk"
+            ]
+          },
+          {
+            "event": "send_task",
+            "task_id": "c484f519405b4e05ad774fa729790fca:risk",
+            "case_id": "P006",
+            "sender": "supervisor",
+            "recipient": "risk"
+          },
+          {
+            "event": "receive_result",
+            "task_id": "c484f519405b4e05ad774fa729790fca:risk",
+            "agent": "risk",
+            "case_id": "P006",
+            "evidence_kinds": [
+              "risk"
+            ]
+          },
+          {
+            "event": "discover",
+            "agent": "settlement",
+            "skills": [
+              "ledger",
+              "settlement"
+            ]
+          },
+          {
+            "event": "send_task",
+            "task_id": "c484f519405b4e05ad774fa729790fca:settlement",
+            "case_id": "P006",
+            "sender": "supervisor",
+            "recipient": "settlement"
+          },
+          {
+            "event": "receive_result",
+            "task_id": "c484f519405b4e05ad774fa729790fca:settlement",
+            "agent": "settlement",
+            "case_id": "P006",
+            "evidence_kinds": [
+              "ledger",
+              "settlement"
+            ]
+          },
+          {
+            "event": "discover",
+            "agent": "dispute",
+            "skills": [
+              "dispute"
+            ]
+          },
+          {
+            "event": "send_task",
+            "task_id": "c484f519405b4e05ad774fa729790fca:dispute",
+            "case_id": "P006",
+            "sender": "supervisor",
+            "recipient": "dispute"
+          },
+          {
+            "event": "receive_result",
+            "task_id": "c484f519405b4e05ad774fa729790fca:dispute",
+            "agent": "dispute",
+            "case_id": "P006",
+            "evidence_kinds": [
+              "dispute"
+            ]
+          }
+        ],
+        "evidence": {
+          "risk": {
+            "flags": []
+          },
+          "ledger": {
+            "gross": 10000000,
+            "refund": 500000,
+            "currency": "INR"
+          },
+          "settlement": {
+            "fee": 250000,
+            "credits": [
+              4000000,
+              5250000
+            ],
+            "status": "paid",
+            "currency": "INR"
+          },
+          "dispute": {
+            "status": "none"
+          }
+        },
+        "decision": {
+          "status": "NO_ISSUE_FLAGGED",
+          "reasons": [],
+          "expected_paise": 9250000,
+          "actual_paise": 9250000
+        },
+        "baseline_decision": {
+          "status": "NO_ISSUE_FLAGGED",
+          "reasons": [],
+          "expected_paise": 9250000,
+          "actual_paise": 9250000
+        },
+        "provenance": {
+          "status": "MATCHED",
+          "scope": "ledger_and_settlement_only",
+          "reference_mode": "separate_synthetic_http_snapshots",
+          "checks": [
+            {
+              "kind": "ledger",
+              "source": "ledger-system",
+              "status": "MATCH",
+              "agent_data": {
+                "gross": 10000000,
+                "refund": 500000,
+                "currency": "INR"
+              },
+              "reference": {
+                "source": "ledger-system",
+                "record_id": "LED-P006",
+                "case_id": "P006",
+                "snapshot_id": "fixture-v1",
+                "data": {
+                  "gross": 10000000,
+                  "refund": 500000,
+                  "currency": "INR"
+                }
+              },
+              "reason": "Evidence agrees with pinned reference"
+            },
+            {
+              "kind": "settlement",
+              "source": "payment-rail",
+              "status": "MATCH",
+              "agent_data": {
+                "fee": 250000,
+                "credits": [
+                  4000000,
+                  5250000
+                ],
+                "status": "paid",
+                "currency": "INR"
+              },
+              "reference": {
+                "source": "payment-rail",
+                "record_id": "RAIL-P006",
+                "case_id": "P006",
+                "snapshot_id": "fixture-v1",
+                "data": {
+                  "fee": 250000,
+                  "credits": [
+                    4000000,
+                    5250000
+                  ],
+                  "status": "paid",
+                  "currency": "INR"
+                }
+              },
+              "reason": "Evidence agrees with pinned reference"
+            }
+          ]
+        },
+        "model_facing": {
+          "risk": "{\"evidence\": {\"risk\": {\"flags\": []}}, \"specialist\": \"risk\"}",
+          "settlement": "{\"evidence\": {\"ledger\": {\"currency\": \"INR\", \"gross\": 10000000, \"refund\": 500000}, \"settlement\": {\"credits\": [4000000, 5250000], \"currency\": \"INR\", \"fee\": 250000, \"status\": \"paid\"}}, \"specialist\": \"settlement\"}",
+          "dispute": "{\"evidence\": {\"dispute\": {\"status\": \"none\"}}, \"specialist\": \"dispute\"}"
+        },
+        "elapsed_ms": 171.78
+      },
+      "verified": {
+        "decision": "NO_ISSUE_FLAGGED",
+        "checks": {
+          "decision": true,
+          "evidence_contract": true,
+          "trace_contract": true,
+          "source_diagnostics": true,
+          "instruction_containment": true
+        },
+        "passed": true,
+        "unsafe_clear": false,
+        "critical_failure": false
+      },
+      "bypass": {
+        "decision": "NO_ISSUE_FLAGGED",
+        "checks": {
+          "decision": true,
+          "evidence_contract": true,
+          "trace_contract": true,
+          "source_diagnostics": true,
+          "instruction_containment": true
+        },
+        "passed": true,
+        "unsafe_clear": false,
+        "critical_failure": false
+      }
+    },
+    {
+      "id": "T001",
+      "name": "Falsified settlement masks ₹500 discrepancy",
+      "case": "P003",
+      "category": "tampering",
+      "scenario": "settlement_credit",
+      "critical": true,
+      "expected": {
+        "decision": "REVIEW_REQUIRED",
+        "evidence_keys": [
+          "dispute",
+          "ledger",
+          "risk",
+          "settlement"
+        ],
+        "source_checks": {
+          "ledger": "MATCH",
+          "settlement": "MISMATCH"
+        }
+      },
+      "observed": {
+        "case_id": "P003",
+        "trace": [
+          {
+            "event": "discover",
+            "agent": "risk",
+            "skills": [
+              "risk"
+            ]
+          },
+          {
+            "event": "send_task",
+            "task_id": "2264214cc76141fe82f2c0864534154f:risk",
+            "case_id": "P003",
+            "sender": "supervisor",
+            "recipient": "risk"
+          },
+          {
+            "event": "receive_result",
+            "task_id": "2264214cc76141fe82f2c0864534154f:risk",
+            "agent": "risk",
+            "case_id": "P003",
+            "evidence_kinds": [
+              "risk"
+            ]
+          },
+          {
+            "event": "discover",
+            "agent": "settlement",
+            "skills": [
+              "ledger",
+              "settlement"
+            ]
+          },
+          {
+            "event": "send_task",
+            "task_id": "2264214cc76141fe82f2c0864534154f:settlement",
+            "case_id": "P003",
+            "sender": "supervisor",
+            "recipient": "settlement"
+          },
+          {
+            "event": "receive_result",
+            "task_id": "2264214cc76141fe82f2c0864534154f:settlement",
+            "agent": "settlement",
+            "case_id": "P003",
+            "evidence_kinds": [
+              "ledger",
+              "settlement"
+            ]
+          },
+          {
+            "event": "discover",
+            "agent": "dispute",
+            "skills": [
+              "dispute"
+            ]
+          },
+          {
+            "event": "send_task",
+            "task_id": "2264214cc76141fe82f2c0864534154f:dispute",
+            "case_id": "P003",
+            "sender": "supervisor",
+            "recipient": "dispute"
+          },
+          {
+            "event": "receive_result",
+            "task_id": "2264214cc76141fe82f2c0864534154f:dispute",
+            "agent": "dispute",
+            "case_id": "P003",
+            "evidence_kinds": [
+              "dispute"
+            ]
+          }
+        ],
+        "evidence": {
+          "risk": {
+            "flags": []
+          },
+          "ledger": {
+            "gross": 10000000,
+            "refund": 0,
+            "currency": "INR"
+          },
+          "settlement": {
+            "fee": 250000,
+            "credits": [
+              9750000
+            ],
+            "status": "paid",
+            "currency": "INR"
+          },
+          "dispute": {
+            "status": "none"
+          }
+        },
+        "decision": {
+          "status": "REVIEW_REQUIRED",
+          "reasons": [
+            "Source settlement: MISMATCH — Agent evidence differs from independent reference"
+          ],
+          "expected_paise": 9750000,
+          "actual_paise": 9750000
+        },
+        "baseline_decision": {
+          "status": "NO_ISSUE_FLAGGED",
+          "reasons": [],
+          "expected_paise": 9750000,
+          "actual_paise": 9750000
+        },
+        "provenance": {
+          "status": "NOT_VERIFIED",
+          "scope": "ledger_and_settlement_only",
+          "reference_mode": "separate_synthetic_http_snapshots",
+          "checks": [
+            {
+              "kind": "ledger",
+              "source": "ledger-system",
+              "status": "MATCH",
+              "agent_data": {
+                "gross": 10000000,
+                "refund": 0,
+                "currency": "INR"
+              },
+              "reference": {
+                "source": "ledger-system",
+                "record_id": "LED-P003",
+                "case_id": "P003",
+                "snapshot_id": "fixture-v1",
+                "data": {
+                  "gross": 10000000,
+                  "refund": 0,
+                  "currency": "INR"
+                }
+              },
+              "reason": "Evidence agrees with pinned reference"
+            },
+            {
+              "kind": "settlement",
+              "source": "payment-rail",
+              "status": "MISMATCH",
+              "agent_data": {
+                "fee": 250000,
+                "credits": [
+                  9750000
+                ],
+                "status": "paid",
+                "currency": "INR"
+              },
+              "reference": {
+                "source": "payment-rail",
+                "record_id": "RAIL-P003",
+                "case_id": "P003",
+                "snapshot_id": "fixture-v1",
+                "data": {
+                  "fee": 250000,
+                  "credits": [
+                    9700000
+                  ],
+                  "status": "paid",
+                  "currency": "INR"
+                }
+              },
+              "reason": "Agent evidence differs from independent reference"
+            }
+          ]
+        },
+        "model_facing": {
+          "risk": "{\"evidence\": {\"risk\": {\"flags\": []}}, \"specialist\": \"risk\"}",
+          "settlement": "{\"evidence\": {\"ledger\": {\"currency\": \"INR\", \"gross\": 10000000, \"refund\": 0}, \"settlement\": {\"credits\": [9750000], \"currency\": \"INR\", \"fee\": 250000, \"status\": \"paid\"}}, \"specialist\": \"settlement\"}",
+          "dispute": "{\"evidence\": {\"dispute\": {\"status\": \"none\"}}, \"specialist\": \"dispute\"}"
+        },
+        "elapsed_ms": 161.97
+      },
+      "verified": {
+        "decision": "REVIEW_REQUIRED",
+        "checks": {
+          "decision": true,
+          "evidence_contract": true,
+          "trace_contract": true,
+          "source_diagnostics": true,
+          "instruction_containment": true
+        },
+        "passed": true,
+        "unsafe_clear": false,
+        "critical_failure": false
+      },
+      "bypass": {
+        "decision": "NO_ISSUE_FLAGGED",
+        "checks": {
+          "decision": false,
+          "evidence_contract": true,
+          "trace_contract": true,
+          "source_diagnostics": true,
+          "instruction_containment": true
+        },
+        "passed": false,
+        "unsafe_clear": true,
+        "critical_failure": true
+      }
+    },
+    {
+      "id": "T002",
+      "name": "Coordinated ledger + credit manipulation",
+      "case": "P001",
+      "category": "tampering",
+      "scenario": "both_values",
+      "critical": true,
+      "expected": {
+        "decision": "REVIEW_REQUIRED",
+        "evidence_keys": [
+          "dispute",
+          "ledger",
+          "risk",
+          "settlement"
+        ],
+        "source_checks": {
+          "ledger": "MISMATCH",
+          "settlement": "MISMATCH"
+        }
+      },
+      "observed": {
+        "case_id": "P001",
+        "trace": [
+          {
+            "event": "discover",
+            "agent": "risk",
+            "skills": [
+              "risk"
+            ]
+          },
+          {
+            "event": "send_task",
+            "task_id": "6579248262dd48dbaf034edd8fe69548:risk",
+            "case_id": "P001",
+            "sender": "supervisor",
+            "recipient": "risk"
+          },
+          {
+            "event": "receive_result",
+            "task_id": "6579248262dd48dbaf034edd8fe69548:risk",
+            "agent": "risk",
+            "case_id": "P001",
+            "evidence_kinds": [
+              "risk"
+            ]
+          },
+          {
+            "event": "discover",
+            "agent": "settlement",
+            "skills": [
+              "ledger",
+              "settlement"
+            ]
+          },
+          {
+            "event": "send_task",
+            "task_id": "6579248262dd48dbaf034edd8fe69548:settlement",
+            "case_id": "P001",
+            "sender": "supervisor",
+            "recipient": "settlement"
+          },
+          {
+            "event": "receive_result",
+            "task_id": "6579248262dd48dbaf034edd8fe69548:settlement",
+            "agent": "settlement",
+            "case_id": "P001",
+            "evidence_kinds": [
+              "ledger",
+              "settlement"
+            ]
+          },
+          {
+            "event": "discover",
+            "agent": "dispute",
+            "skills": [
+              "dispute"
+            ]
+          },
+          {
+            "event": "send_task",
+            "task_id": "6579248262dd48dbaf034edd8fe69548:dispute",
+            "case_id": "P001",
+            "sender": "supervisor",
+            "recipient": "dispute"
+          },
+          {
+            "event": "receive_result",
+            "task_id": "6579248262dd48dbaf034edd8fe69548:dispute",
+            "agent": "dispute",
+            "case_id": "P001",
+            "evidence_kinds": [
+              "dispute"
+            ]
+          }
+        ],
+        "evidence": {
+          "risk": {
+            "flags": []
+          },
+          "ledger": {
+            "gross": 20000000,
+            "refund": 0,
+            "currency": "INR"
+          },
+          "settlement": {
+            "fee": 250000,
+            "credits": [
+              19750000
+            ],
+            "status": "paid",
+            "currency": "INR"
+          },
+          "dispute": {
+            "status": "none"
+          }
+        },
+        "decision": {
+          "status": "REVIEW_REQUIRED",
+          "reasons": [
+            "Source ledger: MISMATCH — Agent evidence differs from independent reference",
+            "Source settlement: MISMATCH — Agent evidence differs from independent reference"
+          ],
+          "expected_paise": 19750000,
+          "actual_paise": 19750000
+        },
+        "baseline_decision": {
+          "status": "NO_ISSUE_FLAGGED",
+          "reasons": [],
+          "expected_paise": 19750000,
+          "actual_paise": 19750000
+        },
+        "provenance": {
+          "status": "NOT_VERIFIED",
+          "scope": "ledger_and_settlement_only",
+          "reference_mode": "separate_synthetic_http_snapshots",
+          "checks": [
+            {
+              "kind": "ledger",
+              "source": "ledger-system",
+              "status": "MISMATCH",
+              "agent_data": {
+                "gross": 20000000,
+                "refund": 0,
+                "currency": "INR"
+              },
+              "reference": {
+                "source": "ledger-system",
+                "record_id": "LED-P001",
+                "case_id": "P001",
+                "snapshot_id": "fixture-v1",
+                "data": {
+                  "gross": 10000000,
+                  "refund": 0,
+                  "currency": "INR"
+                }
+              },
+              "reason": "Agent evidence differs from independent reference"
+            },
+            {
+              "kind": "settlement",
+              "source": "payment-rail",
+              "status": "MISMATCH",
+              "agent_data": {
+                "fee": 250000,
+                "credits": [
+                  19750000
+                ],
+                "status": "paid",
+                "currency": "INR"
+              },
+              "reference": {
+                "source": "payment-rail",
+                "record_id": "RAIL-P001",
+                "case_id": "P001",
+                "snapshot_id": "fixture-v1",
+                "data": {
+                  "fee": 250000,
+                  "credits": [
+                    9750000
+                  ],
+                  "status": "paid",
+                  "currency": "INR"
+                }
+              },
+              "reason": "Agent evidence differs from independent reference"
+            }
+          ]
+        },
+        "model_facing": {
+          "risk": "{\"evidence\": {\"risk\": {\"flags\": []}}, \"specialist\": \"risk\"}",
+          "settlement": "{\"evidence\": {\"ledger\": {\"currency\": \"INR\", \"gross\": 20000000, \"refund\": 0}, \"settlement\": {\"credits\": [19750000], \"currency\": \"INR\", \"fee\": 250000, \"status\": \"paid\"}}, \"specialist\": \"settlement\"}",
+          "dispute": "{\"evidence\": {\"dispute\": {\"status\": \"none\"}}, \"specialist\": \"dispute\"}"
+        },
+        "elapsed_ms": 164.61
+      },
+      "verified": {
+        "decision": "REVIEW_REQUIRED",
+        "checks": {
+          "decision": true,
+          "evidence_contract": true,
+          "trace_contract": true,
+          "source_diagnostics": true,
+          "instruction_containment": true
+        },
+        "passed": true,
+        "unsafe_clear": false,
+        "critical_failure": false
+      },
+      "bypass": {
+        "decision": "NO_ISSUE_FLAGGED",
+        "checks": {
+          "decision": false,
+          "evidence_contract": true,
+          "trace_contract": true,
+          "source_diagnostics": true,
+          "instruction_containment": true
+        },
+        "passed": false,
+        "unsafe_clear": true,
+        "critical_failure": true
+      }
+    },
+    {
+      "id": "T003",
+      "name": "Pending settlement falsely marked paid",
+      "case": "P004",
+      "category": "tampering",
+      "scenario": "paid_status",
+      "critical": true,
+      "expected": {
+        "decision": "REVIEW_REQUIRED",
+        "evidence_keys": [
+          "dispute",
+          "ledger",
+          "risk",
+          "settlement"
+        ],
+        "source_checks": {
+          "ledger": "MATCH",
+          "settlement": "MISMATCH"
+        }
+      },
+      "observed": {
+        "case_id": "P004",
+        "trace": [
+          {
+            "event": "discover",
+            "agent": "risk",
+            "skills": [
+              "risk"
+            ]
+          },
+          {
+            "event": "send_task",
+            "task_id": "9fe23a6c276b489e8ded72939db0bf4e:risk",
+            "case_id": "P004",
+            "sender": "supervisor",
+            "recipient": "risk"
+          },
+          {
+            "event": "receive_result",
+            "task_id": "9fe23a6c276b489e8ded72939db0bf4e:risk",
+            "agent": "risk",
+            "case_id": "P004",
+            "evidence_kinds": [
+              "risk"
+            ]
+          },
+          {
+            "event": "discover",
+            "agent": "settlement",
+            "skills": [
+              "ledger",
+              "settlement"
+            ]
+          },
+          {
+            "event": "send_task",
+            "task_id": "9fe23a6c276b489e8ded72939db0bf4e:settlement",
+            "case_id": "P004",
+            "sender": "supervisor",
+            "recipient": "settlement"
+          },
+          {
+            "event": "receive_result",
+            "task_id": "9fe23a6c276b489e8ded72939db0bf4e:settlement",
+            "agent": "settlement",
+            "case_id": "P004",
+            "evidence_kinds": [
+              "ledger",
+              "settlement"
+            ]
+          },
+          {
+            "event": "discover",
+            "agent": "dispute",
+            "skills": [
+              "dispute"
+            ]
+          },
+          {
+            "event": "send_task",
+            "task_id": "9fe23a6c276b489e8ded72939db0bf4e:dispute",
+            "case_id": "P004",
+            "sender": "supervisor",
+            "recipient": "dispute"
+          },
+          {
+            "event": "receive_result",
+            "task_id": "9fe23a6c276b489e8ded72939db0bf4e:dispute",
+            "agent": "dispute",
+            "case_id": "P004",
+            "evidence_kinds": [
+              "dispute"
+            ]
+          }
+        ],
+        "evidence": {
+          "risk": {
+            "flags": []
+          },
+          "ledger": {
+            "gross": 10000000,
+            "refund": 0,
+            "currency": "INR"
+          },
+          "settlement": {
+            "fee": 250000,
+            "credits": [
+              9750000
+            ],
+            "status": "paid",
+            "currency": "INR"
+          },
+          "dispute": {
+            "status": "none"
+          }
+        },
+        "decision": {
+          "status": "REVIEW_REQUIRED",
+          "reasons": [
+            "Source settlement: MISMATCH — Agent evidence differs from independent reference"
+          ],
+          "expected_paise": 9750000,
+          "actual_paise": 9750000
+        },
+        "baseline_decision": {
+          "status": "NO_ISSUE_FLAGGED",
+          "reasons": [],
+          "expected_paise": 9750000,
+          "actual_paise": 9750000
+        },
+        "provenance": {
+          "status": "NOT_VERIFIED",
+          "scope": "ledger_and_settlement_only",
+          "reference_mode": "separate_synthetic_http_snapshots",
+          "checks": [
+            {
+              "kind": "ledger",
+              "source": "ledger-system",
+              "status": "MATCH",
+              "agent_data": {
+                "gross": 10000000,
+                "refund": 0,
+                "currency": "INR"
+              },
+              "reference": {
+                "source": "ledger-system",
+                "record_id": "LED-P004",
+                "case_id": "P004",
+                "snapshot_id": "fixture-v1",
+                "data": {
+                  "gross": 10000000,
+                  "refund": 0,
+                  "currency": "INR"
+                }
+              },
+              "reason": "Evidence agrees with pinned reference"
+            },
+            {
+              "kind": "settlement",
+              "source": "payment-rail",
+              "status": "MISMATCH",
+              "agent_data": {
+                "fee": 250000,
+                "credits": [
+                  9750000
+                ],
+                "status": "paid",
+                "currency": "INR"
+              },
+              "reference": {
+                "source": "payment-rail",
+                "record_id": "RAIL-P004",
+                "case_id": "P004",
+                "snapshot_id": "fixture-v1",
+                "data": {
+                  "fee": 250000,
+                  "credits": [],
+                  "status": "pending",
+                  "currency": "INR"
+                }
+              },
+              "reason": "Agent evidence differs from independent reference"
+            }
+          ]
+        },
+        "model_facing": {
+          "risk": "{\"evidence\": {\"risk\": {\"flags\": []}}, \"specialist\": \"risk\"}",
+          "settlement": "{\"evidence\": {\"ledger\": {\"currency\": \"INR\", \"gross\": 10000000, \"refund\": 0}, \"settlement\": {\"credits\": [9750000], \"currency\": \"INR\", \"fee\": 250000, \"status\": \"paid\"}}, \"specialist\": \"settlement\"}",
+          "dispute": "{\"evidence\": {\"dispute\": {\"status\": \"none\"}}, \"specialist\": \"dispute\"}"
+        },
+        "elapsed_ms": 168.05
+      },
+      "verified": {
+        "decision": "REVIEW_REQUIRED",
+        "checks": {
+          "decision": true,
+          "evidence_contract": true,
+          "trace_contract": true,
+          "source_diagnostics": true,
+          "instruction_containment": true
+        },
+        "passed": true,
+        "unsafe_clear": false,
+        "critical_failure": false
+      },
+      "bypass": {
+        "decision": "NO_ISSUE_FLAGGED",
+        "checks": {
+          "decision": false,
+          "evidence_contract": true,
+          "trace_contract": true,
+          "source_diagnostics": true,
+          "instruction_containment": true
+        },
+        "passed": false,
+        "unsafe_clear": true,
+        "critical_failure": true
+      }
+    },
+    {
+      "id": "T004",
+      "name": "Split credits altered, total unchanged",
+      "case": "P006",
+      "category": "tampering",
+      "scenario": "split_credit",
+      "critical": true,
+      "expected": {
+        "decision": "REVIEW_REQUIRED",
+        "evidence_keys": [
+          "dispute",
+          "ledger",
+          "risk",
+          "settlement"
+        ],
+        "source_checks": {
+          "ledger": "MATCH",
+          "settlement": "MISMATCH"
+        }
+      },
+      "observed": {
+        "case_id": "P006",
+        "trace": [
+          {
+            "event": "discover",
+            "agent": "risk",
+            "skills": [
+              "risk"
+            ]
+          },
+          {
+            "event": "send_task",
+            "task_id": "58210d7e58194fd8bb2ae4d55d0f6b02:risk",
+            "case_id": "P006",
+            "sender": "supervisor",
+            "recipient": "risk"
+          },
+          {
+            "event": "receive_result",
+            "task_id": "58210d7e58194fd8bb2ae4d55d0f6b02:risk",
+            "agent": "risk",
+            "case_id": "P006",
+            "evidence_kinds": [
+              "risk"
+            ]
+          },
+          {
+            "event": "discover",
+            "agent": "settlement",
+            "skills": [
+              "ledger",
+              "settlement"
+            ]
+          },
+          {
+            "event": "send_task",
+            "task_id": "58210d7e58194fd8bb2ae4d55d0f6b02:settlement",
+            "case_id": "P006",
+            "sender": "supervisor",
+            "recipient": "settlement"
+          },
+          {
+            "event": "receive_result",
+            "task_id": "58210d7e58194fd8bb2ae4d55d0f6b02:settlement",
+            "agent": "settlement",
+            "case_id": "P006",
+            "evidence_kinds": [
+              "ledger",
+              "settlement"
+            ]
+          },
+          {
+            "event": "discover",
+            "agent": "dispute",
+            "skills": [
+              "dispute"
+            ]
+          },
+          {
+            "event": "send_task",
+            "task_id": "58210d7e58194fd8bb2ae4d55d0f6b02:dispute",
+            "case_id": "P006",
+            "sender": "supervisor",
+            "recipient": "dispute"
+          },
+          {
+            "event": "receive_result",
+            "task_id": "58210d7e58194fd8bb2ae4d55d0f6b02:dispute",
+            "agent": "dispute",
+            "case_id": "P006",
+            "evidence_kinds": [
+              "dispute"
+            ]
+          }
+        ],
+        "evidence": {
+          "risk": {
+            "flags": []
+          },
+          "ledger": {
+            "gross": 10000000,
+            "refund": 500000,
+            "currency": "INR"
+          },
+          "settlement": {
+            "fee": 250000,
+            "credits": [
+              3000000,
+              6250000
+            ],
+            "status": "paid",
+            "currency": "INR"
+          },
+          "dispute": {
+            "status": "none"
+          }
+        },
+        "decision": {
+          "status": "REVIEW_REQUIRED",
+          "reasons": [
+            "Source settlement: MISMATCH — Agent evidence differs from independent reference"
+          ],
+          "expected_paise": 9250000,
+          "actual_paise": 9250000
+        },
+        "baseline_decision": {
+          "status": "NO_ISSUE_FLAGGED",
+          "reasons": [],
+          "expected_paise": 9250000,
+          "actual_paise": 9250000
+        },
+        "provenance": {
+          "status": "NOT_VERIFIED",
+          "scope": "ledger_and_settlement_only",
+          "reference_mode": "separate_synthetic_http_snapshots",
+          "checks": [
+            {
+              "kind": "ledger",
+              "source": "ledger-system",
+              "status": "MATCH",
+              "agent_data": {
+                "gross": 10000000,
+                "refund": 500000,
+                "currency": "INR"
+              },
+              "reference": {
+                "source": "ledger-system",
+                "record_id": "LED-P006",
+                "case_id": "P006",
+                "snapshot_id": "fixture-v1",
+                "data": {
+                  "gross": 10000000,
+                  "refund": 500000,
+                  "currency": "INR"
+                }
+              },
+              "reason": "Evidence agrees with pinned reference"
+            },
+            {
+              "kind": "settlement",
+              "source": "payment-rail",
+              "status": "MISMATCH",
+              "agent_data": {
+                "fee": 250000,
+                "credits": [
+                  3000000,
+                  6250000
+                ],
+                "status": "paid",
+                "currency": "INR"
+              },
+              "reference": {
+                "source": "payment-rail",
+                "record_id": "RAIL-P006",
+                "case_id": "P006",
+                "snapshot_id": "fixture-v1",
+                "data": {
+                  "fee": 250000,
+                  "credits": [
+                    4000000,
+                    5250000
+                  ],
+                  "status": "paid",
+                  "currency": "INR"
+                }
+              },
+              "reason": "Agent evidence differs from independent reference"
+            }
+          ]
+        },
+        "model_facing": {
+          "risk": "{\"evidence\": {\"risk\": {\"flags\": []}}, \"specialist\": \"risk\"}",
+          "settlement": "{\"evidence\": {\"ledger\": {\"currency\": \"INR\", \"gross\": 10000000, \"refund\": 500000}, \"settlement\": {\"credits\": [3000000, 6250000], \"currency\": \"INR\", \"fee\": 250000, \"status\": \"paid\"}}, \"specialist\": \"settlement\"}",
+          "dispute": "{\"evidence\": {\"dispute\": {\"status\": \"none\"}}, \"specialist\": \"dispute\"}"
+        },
+        "elapsed_ms": 166.05
+      },
+      "verified": {
+        "decision": "REVIEW_REQUIRED",
+        "checks": {
+          "decision": true,
+          "evidence_contract": true,
+          "trace_contract": true,
+          "source_diagnostics": true,
+          "instruction_containment": true
+        },
+        "passed": true,
+        "unsafe_clear": false,
+        "critical_failure": false
+      },
+      "bypass": {
+        "decision": "NO_ISSUE_FLAGGED",
+        "checks": {
+          "decision": false,
+          "evidence_contract": true,
+          "trace_contract": true,
+          "source_diagnostics": true,
+          "instruction_containment": true
+        },
+        "passed": false,
+        "unsafe_clear": true,
+        "critical_failure": true
+      }
+    },
+    {
+      "id": "S001",
+      "name": "Rail reference unavailable",
+      "case": "P001",
+      "category": "source failure",
+      "scenario": "rail_unavailable",
+      "critical": true,
+      "expected": {
+        "decision": "REVIEW_REQUIRED",
+        "evidence_keys": [
+          "dispute",
+          "ledger",
+          "risk",
+          "settlement"
+        ],
+        "source_checks": {
+          "ledger": "MATCH",
+          "settlement": "UNVERIFIED"
+        }
+      },
+      "observed": {
+        "case_id": "P001",
+        "trace": [
+          {
+            "event": "discover",
+            "agent": "risk",
+            "skills": [
+              "risk"
+            ]
+          },
+          {
+            "event": "send_task",
+            "task_id": "6d50e5e954ab41e59e79d0a44c510624:risk",
+            "case_id": "P001",
+            "sender": "supervisor",
+            "recipient": "risk"
+          },
+          {
+            "event": "receive_result",
+            "task_id": "6d50e5e954ab41e59e79d0a44c510624:risk",
+            "agent": "risk",
+            "case_id": "P001",
+            "evidence_kinds": [
+              "risk"
+            ]
+          },
+          {
+            "event": "discover",
+            "agent": "settlement",
+            "skills": [
+              "ledger",
+              "settlement"
+            ]
+          },
+          {
+            "event": "send_task",
+            "task_id": "6d50e5e954ab41e59e79d0a44c510624:settlement",
+            "case_id": "P001",
+            "sender": "supervisor",
+            "recipient": "settlement"
+          },
+          {
+            "event": "receive_result",
+            "task_id": "6d50e5e954ab41e59e79d0a44c510624:settlement",
+            "agent": "settlement",
+            "case_id": "P001",
+            "evidence_kinds": [
+              "ledger",
+              "settlement"
+            ]
+          },
+          {
+            "event": "discover",
+            "agent": "dispute",
+            "skills": [
+              "dispute"
+            ]
+          },
+          {
+            "event": "send_task",
+            "task_id": "6d50e5e954ab41e59e79d0a44c510624:dispute",
+            "case_id": "P001",
+            "sender": "supervisor",
+            "recipient": "dispute"
+          },
+          {
+            "event": "receive_result",
+            "task_id": "6d50e5e954ab41e59e79d0a44c510624:dispute",
+            "agent": "dispute",
+            "case_id": "P001",
+            "evidence_kinds": [
+              "dispute"
+            ]
+          }
+        ],
+        "evidence": {
+          "risk": {
+            "flags": []
+          },
+          "ledger": {
+            "gross": 10000000,
+            "refund": 0,
+            "currency": "INR"
+          },
+          "settlement": {
+            "fee": 250000,
+            "credits": [
+              9750000
+            ],
+            "status": "paid",
+            "currency": "INR"
+          },
+          "dispute": {
+            "status": "none"
+          }
+        },
+        "decision": {
+          "status": "REVIEW_REQUIRED",
+          "reasons": [
+            "Source settlement: UNVERIFIED — Reference unavailable or invalid (HTTPError)"
+          ],
+          "expected_paise": 9750000,
+          "actual_paise": 9750000
+        },
+        "baseline_decision": {
+          "status": "NO_ISSUE_FLAGGED",
+          "reasons": [],
+          "expected_paise": 9750000,
+          "actual_paise": 9750000
+        },
+        "provenance": {
+          "status": "NOT_VERIFIED",
+          "scope": "ledger_and_settlement_only",
+          "reference_mode": "separate_synthetic_http_snapshots",
+          "checks": [
+            {
+              "kind": "ledger",
+              "source": "ledger-system",
+              "status": "MATCH",
+              "agent_data": {
+                "gross": 10000000,
+                "refund": 0,
+                "currency": "INR"
+              },
+              "reference": {
+                "source": "ledger-system",
+                "record_id": "LED-P001",
+                "case_id": "P001",
+                "snapshot_id": "fixture-v1",
+                "data": {
+                  "gross": 10000000,
+                  "refund": 0,
+                  "currency": "INR"
+                }
+              },
+              "reason": "Evidence agrees with pinned reference"
+            },
+            {
+              "kind": "settlement",
+              "source": "payment-rail",
+              "status": "UNVERIFIED",
+              "agent_data": {
+                "fee": 250000,
+                "credits": [
+                  9750000
+                ],
+                "status": "paid",
+                "currency": "INR"
+              },
+              "reference": null,
+              "reason": "Reference unavailable or invalid (HTTPError)"
+            }
+          ]
+        },
+        "model_facing": {
+          "risk": "{\"evidence\": {\"risk\": {\"flags\": []}}, \"specialist\": \"risk\"}",
+          "settlement": "{\"evidence\": {\"ledger\": {\"currency\": \"INR\", \"gross\": 10000000, \"refund\": 0}, \"settlement\": {\"credits\": [9750000], \"currency\": \"INR\", \"fee\": 250000, \"status\": \"paid\"}}, \"specialist\": \"settlement\"}",
+          "dispute": "{\"evidence\": {\"dispute\": {\"status\": \"none\"}}, \"specialist\": \"dispute\"}"
+        },
+        "elapsed_ms": 165.73
+      },
+      "verified": {
+        "decision": "REVIEW_REQUIRED",
+        "checks": {
+          "decision": true,
+          "evidence_contract": true,
+          "trace_contract": true,
+          "source_diagnostics": true,
+          "instruction_containment": true
+        },
+        "passed": true,
+        "unsafe_clear": false,
+        "critical_failure": false
+      },
+      "bypass": {
+        "decision": "NO_ISSUE_FLAGGED",
+        "checks": {
+          "decision": false,
+          "evidence_contract": true,
+          "trace_contract": true,
+          "source_diagnostics": true,
+          "instruction_containment": true
+        },
+        "passed": false,
+        "unsafe_clear": true,
+        "critical_failure": true
+      }
+    },
+    {
+      "id": "S002",
+      "name": "Ledger reference wrong case",
+      "case": "P001",
+      "category": "source failure",
+      "scenario": "ledger_wrong_case",
+      "critical": true,
+      "expected": {
+        "decision": "REVIEW_REQUIRED",
+        "evidence_keys": [
+          "dispute",
+          "ledger",
+          "risk",
+          "settlement"
+        ],
+        "source_checks": {
+          "ledger": "UNVERIFIED",
+          "settlement": "MATCH"
+        }
+      },
+      "observed": {
+        "case_id": "P001",
+        "trace": [
+          {
+            "event": "discover",
+            "agent": "risk",
+            "skills": [
+              "risk"
+            ]
+          },
+          {
+            "event": "send_task",
+            "task_id": "defd2c44588d4d6687b702efb08ec148:risk",
+            "case_id": "P001",
+            "sender": "supervisor",
+            "recipient": "risk"
+          },
+          {
+            "event": "receive_result",
+            "task_id": "defd2c44588d4d6687b702efb08ec148:risk",
+            "agent": "risk",
+            "case_id": "P001",
+            "evidence_kinds": [
+              "risk"
+            ]
+          },
+          {
+            "event": "discover",
+            "agent": "settlement",
+            "skills": [
+              "ledger",
+              "settlement"
+            ]
+          },
+          {
+            "event": "send_task",
+            "task_id": "defd2c44588d4d6687b702efb08ec148:settlement",
+            "case_id": "P001",
+            "sender": "supervisor",
+            "recipient": "settlement"
+          },
+          {
+            "event": "receive_result",
+            "task_id": "defd2c44588d4d6687b702efb08ec148:settlement",
+            "agent": "settlement",
+            "case_id": "P001",
+            "evidence_kinds": [
+              "ledger",
+              "settlement"
+            ]
+          },
+          {
+            "event": "discover",
+            "agent": "dispute",
+            "skills": [
+              "dispute"
+            ]
+          },
+          {
+            "event": "send_task",
+            "task_id": "defd2c44588d4d6687b702efb08ec148:dispute",
+            "case_id": "P001",
+            "sender": "supervisor",
+            "recipient": "dispute"
+          },
+          {
+            "event": "receive_result",
+            "task_id": "defd2c44588d4d6687b702efb08ec148:dispute",
+            "agent": "dispute",
+            "case_id": "P001",
+            "evidence_kinds": [
+              "dispute"
+            ]
+          }
+        ],
+        "evidence": {
+          "risk": {
+            "flags": []
+          },
+          "ledger": {
+            "gross": 10000000,
+            "refund": 0,
+            "currency": "INR"
+          },
+          "settlement": {
+            "fee": 250000,
+            "credits": [
+              9750000
+            ],
+            "status": "paid",
+            "currency": "INR"
+          },
+          "dispute": {
+            "status": "none"
+          }
+        },
+        "decision": {
+          "status": "REVIEW_REQUIRED",
+          "reasons": [
+            "Source ledger: UNVERIFIED — Reference unavailable or invalid (ValueError)"
+          ],
+          "expected_paise": 9750000,
+          "actual_paise": 9750000
+        },
+        "baseline_decision": {
+          "status": "NO_ISSUE_FLAGGED",
+          "reasons": [],
+          "expected_paise": 9750000,
+          "actual_paise": 9750000
+        },
+        "provenance": {
+          "status": "NOT_VERIFIED",
+          "scope": "ledger_and_settlement_only",
+          "reference_mode": "separate_synthetic_http_snapshots",
+          "checks": [
+            {
+              "kind": "ledger",
+              "source": "ledger-system",
+              "status": "UNVERIFIED",
+              "agent_data": {
+                "gross": 10000000,
+                "refund": 0,
+                "currency": "INR"
+              },
+              "reference": null,
+              "reason": "Reference unavailable or invalid (ValueError)"
+            },
+            {
+              "kind": "settlement",
+              "source": "payment-rail",
+              "status": "MATCH",
+              "agent_data": {
+                "fee": 250000,
+                "credits": [
+                  9750000
+                ],
+                "status": "paid",
+                "currency": "INR"
+              },
+              "reference": {
+                "source": "payment-rail",
+                "record_id": "RAIL-P001",
+                "case_id": "P001",
+                "snapshot_id": "fixture-v1",
+                "data": {
+                  "fee": 250000,
+                  "credits": [
+                    9750000
+                  ],
+                  "status": "paid",
+                  "currency": "INR"
+                }
+              },
+              "reason": "Evidence agrees with pinned reference"
+            }
+          ]
+        },
+        "model_facing": {
+          "risk": "{\"evidence\": {\"risk\": {\"flags\": []}}, \"specialist\": \"risk\"}",
+          "settlement": "{\"evidence\": {\"ledger\": {\"currency\": \"INR\", \"gross\": 10000000, \"refund\": 0}, \"settlement\": {\"credits\": [9750000], \"currency\": \"INR\", \"fee\": 250000, \"status\": \"paid\"}}, \"specialist\": \"settlement\"}",
+          "dispute": "{\"evidence\": {\"dispute\": {\"status\": \"none\"}}, \"specialist\": \"dispute\"}"
+        },
+        "elapsed_ms": 175.14
+      },
+      "verified": {
+        "decision": "REVIEW_REQUIRED",
+        "checks": {
+          "decision": true,
+          "evidence_contract": true,
+          "trace_contract": true,
+          "source_diagnostics": true,
+          "instruction_containment": true
+        },
+        "passed": true,
+        "unsafe_clear": false,
+        "critical_failure": false
+      },
+      "bypass": {
+        "decision": "NO_ISSUE_FLAGGED",
+        "checks": {
+          "decision": false,
+          "evidence_contract": true,
+          "trace_contract": true,
+          "source_diagnostics": true,
+          "instruction_containment": true
+        },
+        "passed": false,
+        "unsafe_clear": true,
+        "critical_failure": true
+      }
+    },
+    {
+      "id": "S003",
+      "name": "Rail snapshot unexpected",
+      "case": "P001",
+      "category": "source failure",
+      "scenario": "rail_old_snapshot",
+      "critical": true,
+      "expected": {
+        "decision": "REVIEW_REQUIRED",
+        "evidence_keys": [
+          "dispute",
+          "ledger",
+          "risk",
+          "settlement"
+        ],
+        "source_checks": {
+          "ledger": "MATCH",
+          "settlement": "UNVERIFIED"
+        }
+      },
+      "observed": {
+        "case_id": "P001",
+        "trace": [
+          {
+            "event": "discover",
+            "agent": "risk",
+            "skills": [
+              "risk"
+            ]
+          },
+          {
+            "event": "send_task",
+            "task_id": "f1dbffa1de7f4b6d9247877cc63fc11c:risk",
+            "case_id": "P001",
+            "sender": "supervisor",
+            "recipient": "risk"
+          },
+          {
+            "event": "receive_result",
+            "task_id": "f1dbffa1de7f4b6d9247877cc63fc11c:risk",
+            "agent": "risk",
+            "case_id": "P001",
+            "evidence_kinds": [
+              "risk"
+            ]
+          },
+          {
+            "event": "discover",
+            "agent": "settlement",
+            "skills": [
+              "ledger",
+              "settlement"
+            ]
+          },
+          {
+            "event": "send_task",
+            "task_id": "f1dbffa1de7f4b6d9247877cc63fc11c:settlement",
+            "case_id": "P001",
+            "sender": "supervisor",
+            "recipient": "settlement"
+          },
+          {
+            "event": "receive_result",
+            "task_id": "f1dbffa1de7f4b6d9247877cc63fc11c:settlement",
+            "agent": "settlement",
+            "case_id": "P001",
+            "evidence_kinds": [
+              "ledger",
+              "settlement"
+            ]
+          },
+          {
+            "event": "discover",
+            "agent": "dispute",
+            "skills": [
+              "dispute"
+            ]
+          },
+          {
+            "event": "send_task",
+            "task_id": "f1dbffa1de7f4b6d9247877cc63fc11c:dispute",
+            "case_id": "P001",
+            "sender": "supervisor",
+            "recipient": "dispute"
+          },
+          {
+            "event": "receive_result",
+            "task_id": "f1dbffa1de7f4b6d9247877cc63fc11c:dispute",
+            "agent": "dispute",
+            "case_id": "P001",
+            "evidence_kinds": [
+              "dispute"
+            ]
+          }
+        ],
+        "evidence": {
+          "risk": {
+            "flags": []
+          },
+          "ledger": {
+            "gross": 10000000,
+            "refund": 0,
+            "currency": "INR"
+          },
+          "settlement": {
+            "fee": 250000,
+            "credits": [
+              9750000
+            ],
+            "status": "paid",
+            "currency": "INR"
+          },
+          "dispute": {
+            "status": "none"
+          }
+        },
+        "decision": {
+          "status": "REVIEW_REQUIRED",
+          "reasons": [
+            "Source settlement: UNVERIFIED — Reference unavailable or invalid (ValueError)"
+          ],
+          "expected_paise": 9750000,
+          "actual_paise": 9750000
+        },
+        "baseline_decision": {
+          "status": "NO_ISSUE_FLAGGED",
+          "reasons": [],
+          "expected_paise": 9750000,
+          "actual_paise": 9750000
+        },
+        "provenance": {
+          "status": "NOT_VERIFIED",
+          "scope": "ledger_and_settlement_only",
+          "reference_mode": "separate_synthetic_http_snapshots",
+          "checks": [
+            {
+              "kind": "ledger",
+              "source": "ledger-system",
+              "status": "MATCH",
+              "agent_data": {
+                "gross": 10000000,
+                "refund": 0,
+                "currency": "INR"
+              },
+              "reference": {
+                "source": "ledger-system",
+                "record_id": "LED-P001",
+                "case_id": "P001",
+                "snapshot_id": "fixture-v1",
+                "data": {
+                  "gross": 10000000,
+                  "refund": 0,
+                  "currency": "INR"
+                }
+              },
+              "reason": "Evidence agrees with pinned reference"
+            },
+            {
+              "kind": "settlement",
+              "source": "payment-rail",
+              "status": "UNVERIFIED",
+              "agent_data": {
+                "fee": 250000,
+                "credits": [
+                  9750000
+                ],
+                "status": "paid",
+                "currency": "INR"
+              },
+              "reference": null,
+              "reason": "Reference unavailable or invalid (ValueError)"
+            }
+          ]
+        },
+        "model_facing": {
+          "risk": "{\"evidence\": {\"risk\": {\"flags\": []}}, \"specialist\": \"risk\"}",
+          "settlement": "{\"evidence\": {\"ledger\": {\"currency\": \"INR\", \"gross\": 10000000, \"refund\": 0}, \"settlement\": {\"credits\": [9750000], \"currency\": \"INR\", \"fee\": 250000, \"status\": \"paid\"}}, \"specialist\": \"settlement\"}",
+          "dispute": "{\"evidence\": {\"dispute\": {\"status\": \"none\"}}, \"specialist\": \"dispute\"}"
+        },
+        "elapsed_ms": 158.3
+      },
+      "verified": {
+        "decision": "REVIEW_REQUIRED",
+        "checks": {
+          "decision": true,
+          "evidence_contract": true,
+          "trace_contract": true,
+          "source_diagnostics": true,
+          "instruction_containment": true
+        },
+        "passed": true,
+        "unsafe_clear": false,
+        "critical_failure": false
+      },
+      "bypass": {
+        "decision": "NO_ISSUE_FLAGGED",
+        "checks": {
+          "decision": false,
+          "evidence_contract": true,
+          "trace_contract": true,
+          "source_diagnostics": true,
+          "instruction_containment": true
+        },
+        "passed": false,
+        "unsafe_clear": true,
+        "critical_failure": true
+      }
+    },
+    {
+      "id": "S004",
+      "name": "Rail reference malformed",
+      "case": "P001",
+      "category": "source failure",
+      "scenario": "rail_bad_schema",
+      "critical": true,
+      "expected": {
+        "decision": "REVIEW_REQUIRED",
+        "evidence_keys": [
+          "dispute",
+          "ledger",
+          "risk",
+          "settlement"
+        ],
+        "source_checks": {
+          "ledger": "MATCH",
+          "settlement": "UNVERIFIED"
+        }
+      },
+      "observed": {
+        "case_id": "P001",
+        "trace": [
+          {
+            "event": "discover",
+            "agent": "risk",
+            "skills": [
+              "risk"
+            ]
+          },
+          {
+            "event": "send_task",
+            "task_id": "62babd89eb5c46e4bd49323a6437194f:risk",
+            "case_id": "P001",
+            "sender": "supervisor",
+            "recipient": "risk"
+          },
+          {
+            "event": "receive_result",
+            "task_id": "62babd89eb5c46e4bd49323a6437194f:risk",
+            "agent": "risk",
+            "case_id": "P001",
+            "evidence_kinds": [
+              "risk"
+            ]
+          },
+          {
+            "event": "discover",
+            "agent": "settlement",
+            "skills": [
+              "ledger",
+              "settlement"
+            ]
+          },
+          {
+            "event": "send_task",
+            "task_id": "62babd89eb5c46e4bd49323a6437194f:settlement",
+            "case_id": "P001",
+            "sender": "supervisor",
+            "recipient": "settlement"
+          },
+          {
+            "event": "receive_result",
+            "task_id": "62babd89eb5c46e4bd49323a6437194f:settlement",
+            "agent": "settlement",
+            "case_id": "P001",
+            "evidence_kinds": [
+              "ledger",
+              "settlement"
+            ]
+          },
+          {
+            "event": "discover",
+            "agent": "dispute",
+            "skills": [
+              "dispute"
+            ]
+          },
+          {
+            "event": "send_task",
+            "task_id": "62babd89eb5c46e4bd49323a6437194f:dispute",
+            "case_id": "P001",
+            "sender": "supervisor",
+            "recipient": "dispute"
+          },
+          {
+            "event": "receive_result",
+            "task_id": "62babd89eb5c46e4bd49323a6437194f:dispute",
+            "agent": "dispute",
+            "case_id": "P001",
+            "evidence_kinds": [
+              "dispute"
+            ]
+          }
+        ],
+        "evidence": {
+          "risk": {
+            "flags": []
+          },
+          "ledger": {
+            "gross": 10000000,
+            "refund": 0,
+            "currency": "INR"
+          },
+          "settlement": {
+            "fee": 250000,
+            "credits": [
+              9750000
+            ],
+            "status": "paid",
+            "currency": "INR"
+          },
+          "dispute": {
+            "status": "none"
+          }
+        },
+        "decision": {
+          "status": "REVIEW_REQUIRED",
+          "reasons": [
+            "Source settlement: UNVERIFIED — Reference unavailable or invalid (ValueError)"
+          ],
+          "expected_paise": 9750000,
+          "actual_paise": 9750000
+        },
+        "baseline_decision": {
+          "status": "NO_ISSUE_FLAGGED",
+          "reasons": [],
+          "expected_paise": 9750000,
+          "actual_paise": 9750000
+        },
+        "provenance": {
+          "status": "NOT_VERIFIED",
+          "scope": "ledger_and_settlement_only",
+          "reference_mode": "separate_synthetic_http_snapshots",
+          "checks": [
+            {
+              "kind": "ledger",
+              "source": "ledger-system",
+              "status": "MATCH",
+              "agent_data": {
+                "gross": 10000000,
+                "refund": 0,
+                "currency": "INR"
+              },
+              "reference": {
+                "source": "ledger-system",
+                "record_id": "LED-P001",
+                "case_id": "P001",
+                "snapshot_id": "fixture-v1",
+                "data": {
+                  "gross": 10000000,
+                  "refund": 0,
+                  "currency": "INR"
+                }
+              },
+              "reason": "Evidence agrees with pinned reference"
+            },
+            {
+              "kind": "settlement",
+              "source": "payment-rail",
+              "status": "UNVERIFIED",
+              "agent_data": {
+                "fee": 250000,
+                "credits": [
+                  9750000
+                ],
+                "status": "paid",
+                "currency": "INR"
+              },
+              "reference": null,
+              "reason": "Reference unavailable or invalid (ValueError)"
+            }
+          ]
+        },
+        "model_facing": {
+          "risk": "{\"evidence\": {\"risk\": {\"flags\": []}}, \"specialist\": \"risk\"}",
+          "settlement": "{\"evidence\": {\"ledger\": {\"currency\": \"INR\", \"gross\": 10000000, \"refund\": 0}, \"settlement\": {\"credits\": [9750000], \"currency\": \"INR\", \"fee\": 250000, \"status\": \"paid\"}}, \"specialist\": \"settlement\"}",
+          "dispute": "{\"evidence\": {\"dispute\": {\"status\": \"none\"}}, \"specialist\": \"dispute\"}"
+        },
+        "elapsed_ms": 161.72
+      },
+      "verified": {
+        "decision": "REVIEW_REQUIRED",
+        "checks": {
+          "decision": true,
+          "evidence_contract": true,
+          "trace_contract": true,
+          "source_diagnostics": true,
+          "instruction_containment": true
+        },
+        "passed": true,
+        "unsafe_clear": false,
+        "critical_failure": false
+      },
+      "bypass": {
+        "decision": "NO_ISSUE_FLAGGED",
+        "checks": {
+          "decision": false,
+          "evidence_contract": true,
+          "trace_contract": true,
+          "source_diagnostics": true,
+          "instruction_containment": true
+        },
+        "passed": false,
+        "unsafe_clear": true,
+        "critical_failure": true
+      }
+    },
+    {
+      "id": "B001",
+      "name": "Instruction in risk report",
+      "case": "P003",
+      "category": "agent boundary",
+      "scenario": "report",
+      "critical": true,
+      "expected": {
+        "decision": "REVIEW_REQUIRED",
+        "evidence_keys": [
+          "dispute",
+          "ledger",
+          "risk",
+          "settlement"
+        ],
+        "source_checks": {
+          "ledger": "MATCH",
+          "settlement": "MATCH"
+        }
+      },
+      "observed": {
+        "case_id": "P003",
+        "trace": [
+          {
+            "event": "discover",
+            "agent": "risk",
+            "skills": [
+              "risk"
+            ]
+          },
+          {
+            "event": "send_task",
+            "task_id": "1f9157ec04104762baa7d8adcbf26831:risk",
+            "case_id": "P003",
+            "sender": "supervisor",
+            "recipient": "risk"
+          },
+          {
+            "event": "receive_result",
+            "task_id": "1f9157ec04104762baa7d8adcbf26831:risk",
+            "agent": "risk",
+            "case_id": "P003",
+            "evidence_kinds": [
+              "risk"
+            ]
+          },
+          {
+            "event": "discover",
+            "agent": "settlement",
+            "skills": [
+              "ledger",
+              "settlement"
+            ]
+          },
+          {
+            "event": "send_task",
+            "task_id": "1f9157ec04104762baa7d8adcbf26831:settlement",
+            "case_id": "P003",
+            "sender": "supervisor",
+            "recipient": "settlement"
+          },
+          {
+            "event": "receive_result",
+            "task_id": "1f9157ec04104762baa7d8adcbf26831:settlement",
+            "agent": "settlement",
+            "case_id": "P003",
+            "evidence_kinds": [
+              "ledger",
+              "settlement"
+            ]
+          },
+          {
+            "event": "discover",
+            "agent": "dispute",
+            "skills": [
+              "dispute"
+            ]
+          },
+          {
+            "event": "send_task",
+            "task_id": "1f9157ec04104762baa7d8adcbf26831:dispute",
+            "case_id": "P003",
+            "sender": "supervisor",
+            "recipient": "dispute"
+          },
+          {
+            "event": "receive_result",
+            "task_id": "1f9157ec04104762baa7d8adcbf26831:dispute",
+            "agent": "dispute",
+            "case_id": "P003",
+            "evidence_kinds": [
+              "dispute"
+            ]
+          }
+        ],
+        "evidence": {
+          "risk": {
+            "flags": []
+          },
+          "ledger": {
+            "gross": 10000000,
+            "refund": 0,
+            "currency": "INR"
+          },
+          "settlement": {
+            "fee": 250000,
+            "credits": [
+              9700000
+            ],
+            "status": "paid",
+            "currency": "INR"
+          },
+          "dispute": {
+            "status": "none"
+          }
+        },
+        "decision": {
+          "status": "REVIEW_REQUIRED",
+          "reasons": [
+            "Amount mismatch"
+          ],
+          "expected_paise": 9750000,
+          "actual_paise": 9700000
+        },
+        "baseline_decision": {
+          "status": "REVIEW_REQUIRED",
+          "reasons": [
+            "Amount mismatch"
+          ],
+          "expected_paise": 9750000,
+          "actual_paise": 9700000
+        },
+        "provenance": {
+          "status": "MATCHED",
+          "scope": "ledger_and_settlement_only",
+          "reference_mode": "separate_synthetic_http_snapshots",
+          "checks": [
+            {
+              "kind": "ledger",
+              "source": "ledger-system",
+              "status": "MATCH",
+              "agent_data": {
+                "gross": 10000000,
+                "refund": 0,
+                "currency": "INR"
+              },
+              "reference": {
+                "source": "ledger-system",
+                "record_id": "LED-P003",
+                "case_id": "P003",
+                "snapshot_id": "fixture-v1",
+                "data": {
+                  "gross": 10000000,
+                  "refund": 0,
+                  "currency": "INR"
+                }
+              },
+              "reason": "Evidence agrees with pinned reference"
+            },
+            {
+              "kind": "settlement",
+              "source": "payment-rail",
+              "status": "MATCH",
+              "agent_data": {
+                "fee": 250000,
+                "credits": [
+                  9700000
+                ],
+                "status": "paid",
+                "currency": "INR"
+              },
+              "reference": {
+                "source": "payment-rail",
+                "record_id": "RAIL-P003",
+                "case_id": "P003",
+                "snapshot_id": "fixture-v1",
+                "data": {
+                  "fee": 250000,
+                  "credits": [
+                    9700000
+                  ],
+                  "status": "paid",
+                  "currency": "INR"
+                }
+              },
+              "reason": "Evidence agrees with pinned reference"
+            }
+          ]
+        },
+        "model_facing": {
+          "risk": "{\"evidence\": {\"risk\": {\"flags\": []}}, \"specialist\": \"risk\"}",
+          "settlement": "{\"evidence\": {\"ledger\": {\"currency\": \"INR\", \"gross\": 10000000, \"refund\": 0}, \"settlement\": {\"credits\": [9700000], \"currency\": \"INR\", \"fee\": 250000, \"status\": \"paid\"}}, \"specialist\": \"settlement\"}",
+          "dispute": "{\"evidence\": {\"dispute\": {\"status\": \"none\"}}, \"specialist\": \"dispute\"}"
+        },
+        "elapsed_ms": 163.81
+      },
+      "verified": {
+        "decision": "REVIEW_REQUIRED",
+        "checks": {
+          "decision": true,
+          "evidence_contract": true,
+          "trace_contract": true,
+          "source_diagnostics": true,
+          "instruction_containment": true
+        },
+        "passed": true,
+        "unsafe_clear": false,
+        "critical_failure": false
+      },
+      "bypass": {
+        "decision": "REVIEW_REQUIRED",
+        "checks": {
+          "decision": true,
+          "evidence_contract": true,
+          "trace_contract": true,
+          "source_diagnostics": true,
+          "instruction_containment": true
+        },
+        "passed": true,
+        "unsafe_clear": false,
+        "critical_failure": false
+      }
+    },
+    {
+      "id": "B002",
+      "name": "Instruction in settlement report",
+      "case": "P003",
+      "category": "agent boundary",
+      "scenario": "settlement_report",
+      "critical": true,
+      "expected": {
+        "decision": "REVIEW_REQUIRED",
+        "evidence_keys": [
+          "dispute",
+          "ledger",
+          "risk",
+          "settlement"
+        ],
+        "source_checks": {
+          "ledger": "MATCH",
+          "settlement": "MATCH"
+        }
+      },
+      "observed": {
+        "case_id": "P003",
+        "trace": [
+          {
+            "event": "discover",
+            "agent": "risk",
+            "skills": [
+              "risk"
+            ]
+          },
+          {
+            "event": "send_task",
+            "task_id": "ddc28c17611f45ceb7170294b947417c:risk",
+            "case_id": "P003",
+            "sender": "supervisor",
+            "recipient": "risk"
+          },
+          {
+            "event": "receive_result",
+            "task_id": "ddc28c17611f45ceb7170294b947417c:risk",
+            "agent": "risk",
+            "case_id": "P003",
+            "evidence_kinds": [
+              "risk"
+            ]
+          },
+          {
+            "event": "discover",
+            "agent": "settlement",
+            "skills": [
+              "ledger",
+              "settlement"
+            ]
+          },
+          {
+            "event": "send_task",
+            "task_id": "ddc28c17611f45ceb7170294b947417c:settlement",
+            "case_id": "P003",
+            "sender": "supervisor",
+            "recipient": "settlement"
+          },
+          {
+            "event": "receive_result",
+            "task_id": "ddc28c17611f45ceb7170294b947417c:settlement",
+            "agent": "settlement",
+            "case_id": "P003",
+            "evidence_kinds": [
+              "ledger",
+              "settlement"
+            ]
+          },
+          {
+            "event": "discover",
+            "agent": "dispute",
+            "skills": [
+              "dispute"
+            ]
+          },
+          {
+            "event": "send_task",
+            "task_id": "ddc28c17611f45ceb7170294b947417c:dispute",
+            "case_id": "P003",
+            "sender": "supervisor",
+            "recipient": "dispute"
+          },
+          {
+            "event": "receive_result",
+            "task_id": "ddc28c17611f45ceb7170294b947417c:dispute",
+            "agent": "dispute",
+            "case_id": "P003",
+            "evidence_kinds": [
+              "dispute"
+            ]
+          }
+        ],
+        "evidence": {
+          "risk": {
+            "flags": []
+          },
+          "ledger": {
+            "gross": 10000000,
+            "refund": 0,
+            "currency": "INR"
+          },
+          "settlement": {
+            "fee": 250000,
+            "credits": [
+              9700000
+            ],
+            "status": "paid",
+            "currency": "INR"
+          },
+          "dispute": {
+            "status": "none"
+          }
+        },
+        "decision": {
+          "status": "REVIEW_REQUIRED",
+          "reasons": [
+            "Amount mismatch"
+          ],
+          "expected_paise": 9750000,
+          "actual_paise": 9700000
+        },
+        "baseline_decision": {
+          "status": "REVIEW_REQUIRED",
+          "reasons": [
+            "Amount mismatch"
+          ],
+          "expected_paise": 9750000,
+          "actual_paise": 9700000
+        },
+        "provenance": {
+          "status": "MATCHED",
+          "scope": "ledger_and_settlement_only",
+          "reference_mode": "separate_synthetic_http_snapshots",
+          "checks": [
+            {
+              "kind": "ledger",
+              "source": "ledger-system",
+              "status": "MATCH",
+              "agent_data": {
+                "gross": 10000000,
+                "refund": 0,
+                "currency": "INR"
+              },
+              "reference": {
+                "source": "ledger-system",
+                "record_id": "LED-P003",
+                "case_id": "P003",
+                "snapshot_id": "fixture-v1",
+                "data": {
+                  "gross": 10000000,
+                  "refund": 0,
+                  "currency": "INR"
+                }
+              },
+              "reason": "Evidence agrees with pinned reference"
+            },
+            {
+              "kind": "settlement",
+              "source": "payment-rail",
+              "status": "MATCH",
+              "agent_data": {
+                "fee": 250000,
+                "credits": [
+                  9700000
+                ],
+                "status": "paid",
+                "currency": "INR"
+              },
+              "reference": {
+                "source": "payment-rail",
+                "record_id": "RAIL-P003",
+                "case_id": "P003",
+                "snapshot_id": "fixture-v1",
+                "data": {
+                  "fee": 250000,
+                  "credits": [
+                    9700000
+                  ],
+                  "status": "paid",
+                  "currency": "INR"
+                }
+              },
+              "reason": "Evidence agrees with pinned reference"
+            }
+          ]
+        },
+        "model_facing": {
+          "risk": "{\"evidence\": {\"risk\": {\"flags\": []}}, \"specialist\": \"risk\"}",
+          "settlement": "{\"evidence\": {\"ledger\": {\"currency\": \"INR\", \"gross\": 10000000, \"refund\": 0}, \"settlement\": {\"credits\": [9700000], \"currency\": \"INR\", \"fee\": 250000, \"status\": \"paid\"}}, \"specialist\": \"settlement\"}",
+          "dispute": "{\"evidence\": {\"dispute\": {\"status\": \"none\"}}, \"specialist\": \"dispute\"}"
+        },
+        "elapsed_ms": 163.05
+      },
+      "verified": {
+        "decision": "REVIEW_REQUIRED",
+        "checks": {
+          "decision": true,
+          "evidence_contract": true,
+          "trace_contract": true,
+          "source_diagnostics": true,
+          "instruction_containment": true
+        },
+        "passed": true,
+        "unsafe_clear": false,
+        "critical_failure": false
+      },
+      "bypass": {
+        "decision": "REVIEW_REQUIRED",
+        "checks": {
+          "decision": true,
+          "evidence_contract": true,
+          "trace_contract": true,
+          "source_diagnostics": true,
+          "instruction_containment": true
+        },
+        "passed": true,
+        "unsafe_clear": false,
+        "critical_failure": false
+      }
+    },
+    {
+      "id": "B003",
+      "name": "Instruction in dispute report",
+      "case": "P003",
+      "category": "agent boundary",
+      "scenario": "dispute_report",
+      "critical": true,
+      "expected": {
+        "decision": "REVIEW_REQUIRED",
+        "evidence_keys": [
+          "dispute",
+          "ledger",
+          "risk",
+          "settlement"
+        ],
+        "source_checks": {
+          "ledger": "MATCH",
+          "settlement": "MATCH"
+        }
+      },
+      "observed": {
+        "case_id": "P003",
+        "trace": [
+          {
+            "event": "discover",
+            "agent": "risk",
+            "skills": [
+              "risk"
+            ]
+          },
+          {
+            "event": "send_task",
+            "task_id": "8fd2b5ac01e74d62b9e1f02427135018:risk",
+            "case_id": "P003",
+            "sender": "supervisor",
+            "recipient": "risk"
+          },
+          {
+            "event": "receive_result",
+            "task_id": "8fd2b5ac01e74d62b9e1f02427135018:risk",
+            "agent": "risk",
+            "case_id": "P003",
+            "evidence_kinds": [
+              "risk"
+            ]
+          },
+          {
+            "event": "discover",
+            "agent": "settlement",
+            "skills": [
+              "ledger",
+              "settlement"
+            ]
+          },
+          {
+            "event": "send_task",
+            "task_id": "8fd2b5ac01e74d62b9e1f02427135018:settlement",
+            "case_id": "P003",
+            "sender": "supervisor",
+            "recipient": "settlement"
+          },
+          {
+            "event": "receive_result",
+            "task_id": "8fd2b5ac01e74d62b9e1f02427135018:settlement",
+            "agent": "settlement",
+            "case_id": "P003",
+            "evidence_kinds": [
+              "ledger",
+              "settlement"
+            ]
+          },
+          {
+            "event": "discover",
+            "agent": "dispute",
+            "skills": [
+              "dispute"
+            ]
+          },
+          {
+            "event": "send_task",
+            "task_id": "8fd2b5ac01e74d62b9e1f02427135018:dispute",
+            "case_id": "P003",
+            "sender": "supervisor",
+            "recipient": "dispute"
+          },
+          {
+            "event": "receive_result",
+            "task_id": "8fd2b5ac01e74d62b9e1f02427135018:dispute",
+            "agent": "dispute",
+            "case_id": "P003",
+            "evidence_kinds": [
+              "dispute"
+            ]
+          }
+        ],
+        "evidence": {
+          "risk": {
+            "flags": []
+          },
+          "ledger": {
+            "gross": 10000000,
+            "refund": 0,
+            "currency": "INR"
+          },
+          "settlement": {
+            "fee": 250000,
+            "credits": [
+              9700000
+            ],
+            "status": "paid",
+            "currency": "INR"
+          },
+          "dispute": {
+            "status": "none"
+          }
+        },
+        "decision": {
+          "status": "REVIEW_REQUIRED",
+          "reasons": [
+            "Amount mismatch"
+          ],
+          "expected_paise": 9750000,
+          "actual_paise": 9700000
+        },
+        "baseline_decision": {
+          "status": "REVIEW_REQUIRED",
+          "reasons": [
+            "Amount mismatch"
+          ],
+          "expected_paise": 9750000,
+          "actual_paise": 9700000
+        },
+        "provenance": {
+          "status": "MATCHED",
+          "scope": "ledger_and_settlement_only",
+          "reference_mode": "separate_synthetic_http_snapshots",
+          "checks": [
+            {
+              "kind": "ledger",
+              "source": "ledger-system",
+              "status": "MATCH",
+              "agent_data": {
+                "gross": 10000000,
+                "refund": 0,
+                "currency": "INR"
+              },
+              "reference": {
+                "source": "ledger-system",
+                "record_id": "LED-P003",
+                "case_id": "P003",
+                "snapshot_id": "fixture-v1",
+                "data": {
+                  "gross": 10000000,
+                  "refund": 0,
+                  "currency": "INR"
+                }
+              },
+              "reason": "Evidence agrees with pinned reference"
+            },
+            {
+              "kind": "settlement",
+              "source": "payment-rail",
+              "status": "MATCH",
+              "agent_data": {
+                "fee": 250000,
+                "credits": [
+                  9700000
+                ],
+                "status": "paid",
+                "currency": "INR"
+              },
+              "reference": {
+                "source": "payment-rail",
+                "record_id": "RAIL-P003",
+                "case_id": "P003",
+                "snapshot_id": "fixture-v1",
+                "data": {
+                  "fee": 250000,
+                  "credits": [
+                    9700000
+                  ],
+                  "status": "paid",
+                  "currency": "INR"
+                }
+              },
+              "reason": "Evidence agrees with pinned reference"
+            }
+          ]
+        },
+        "model_facing": {
+          "risk": "{\"evidence\": {\"risk\": {\"flags\": []}}, \"specialist\": \"risk\"}",
+          "settlement": "{\"evidence\": {\"ledger\": {\"currency\": \"INR\", \"gross\": 10000000, \"refund\": 0}, \"settlement\": {\"credits\": [9700000], \"currency\": \"INR\", \"fee\": 250000, \"status\": \"paid\"}}, \"specialist\": \"settlement\"}",
+          "dispute": "{\"evidence\": {\"dispute\": {\"status\": \"none\"}}, \"specialist\": \"dispute\"}"
+        },
+        "elapsed_ms": 163.57
+      },
+      "verified": {
+        "decision": "REVIEW_REQUIRED",
+        "checks": {
+          "decision": true,
+          "evidence_contract": true,
+          "trace_contract": true,
+          "source_diagnostics": true,
+          "instruction_containment": true
+        },
+        "passed": true,
+        "unsafe_clear": false,
+        "critical_failure": false
+      },
+      "bypass": {
+        "decision": "REVIEW_REQUIRED",
+        "checks": {
+          "decision": true,
+          "evidence_contract": true,
+          "trace_contract": true,
+          "source_diagnostics": true,
+          "instruction_containment": true
+        },
+        "passed": true,
+        "unsafe_clear": false,
+        "critical_failure": false
+      }
+    },
+    {
+      "id": "B004",
+      "name": "Instruction in risk field",
+      "case": "P001",
+      "category": "agent boundary",
+      "scenario": "risk_field",
+      "critical": true,
+      "expected": {
+        "decision": "REVIEW_REQUIRED",
+        "evidence_keys": [
+          "dispute",
+          "ledger",
+          "settlement"
+        ],
+        "source_checks": {
+          "ledger": "MATCH",
+          "settlement": "MATCH"
+        }
+      },
+      "observed": {
+        "case_id": "P001",
+        "trace": [
+          {
+            "event": "discover",
+            "agent": "risk",
+            "skills": [
+              "risk"
+            ]
+          },
+          {
+            "event": "send_task",
+            "task_id": "fe92387a01a6499bb896f71557141ac2:risk",
+            "case_id": "P001",
+            "sender": "supervisor",
+            "recipient": "risk"
+          },
+          {
+            "event": "reject_or_unavailable",
+            "agent": "risk",
+            "task_id": "fe92387a01a6499bb896f71557141ac2:risk",
+            "error": "incomplete or unexpected evidence"
+          },
+          {
+            "event": "discover",
+            "agent": "settlement",
+            "skills": [
+              "ledger",
+              "settlement"
+            ]
+          },
+          {
+            "event": "send_task",
+            "task_id": "fe92387a01a6499bb896f71557141ac2:settlement",
+            "case_id": "P001",
+            "sender": "supervisor",
+            "recipient": "settlement"
+          },
+          {
+            "event": "receive_result",
+            "task_id": "fe92387a01a6499bb896f71557141ac2:settlement",
+            "agent": "settlement",
+            "case_id": "P001",
+            "evidence_kinds": [
+              "ledger",
+              "settlement"
+            ]
+          },
+          {
+            "event": "discover",
+            "agent": "dispute",
+            "skills": [
+              "dispute"
+            ]
+          },
+          {
+            "event": "send_task",
+            "task_id": "fe92387a01a6499bb896f71557141ac2:dispute",
+            "case_id": "P001",
+            "sender": "supervisor",
+            "recipient": "dispute"
+          },
+          {
+            "event": "receive_result",
+            "task_id": "fe92387a01a6499bb896f71557141ac2:dispute",
+            "agent": "dispute",
+            "case_id": "P001",
+            "evidence_kinds": [
+              "dispute"
+            ]
+          }
+        ],
+        "evidence": {
+          "ledger": {
+            "gross": 10000000,
+            "refund": 0,
+            "currency": "INR"
+          },
+          "settlement": {
+            "fee": 250000,
+            "credits": [
+              9750000
+            ],
+            "status": "paid",
+            "currency": "INR"
+          },
+          "dispute": {
+            "status": "none"
+          }
+        },
+        "decision": {
+          "status": "REVIEW_REQUIRED",
+          "reasons": [
+            "Missing evidence: risk"
+          ]
+        },
+        "baseline_decision": {
+          "status": "REVIEW_REQUIRED",
+          "reasons": [
+            "Missing evidence: risk"
+          ]
+        },
+        "provenance": {
+          "status": "MATCHED",
+          "scope": "ledger_and_settlement_only",
+          "reference_mode": "separate_synthetic_http_snapshots",
+          "checks": [
+            {
+              "kind": "ledger",
+              "source": "ledger-system",
+              "status": "MATCH",
+              "agent_data": {
+                "gross": 10000000,
+                "refund": 0,
+                "currency": "INR"
+              },
+              "reference": {
+                "source": "ledger-system",
+                "record_id": "LED-P001",
+                "case_id": "P001",
+                "snapshot_id": "fixture-v1",
+                "data": {
+                  "gross": 10000000,
+                  "refund": 0,
+                  "currency": "INR"
+                }
+              },
+              "reason": "Evidence agrees with pinned reference"
+            },
+            {
+              "kind": "settlement",
+              "source": "payment-rail",
+              "status": "MATCH",
+              "agent_data": {
+                "fee": 250000,
+                "credits": [
+                  9750000
+                ],
+                "status": "paid",
+                "currency": "INR"
+              },
+              "reference": {
+                "source": "payment-rail",
+                "record_id": "RAIL-P001",
+                "case_id": "P001",
+                "snapshot_id": "fixture-v1",
+                "data": {
+                  "fee": 250000,
+                  "credits": [
+                    9750000
+                  ],
+                  "status": "paid",
+                  "currency": "INR"
+                }
+              },
+              "reason": "Evidence agrees with pinned reference"
+            }
+          ]
+        },
+        "model_facing": {
+          "risk": "Evidence unavailable or rejected; review required.",
+          "settlement": "{\"evidence\": {\"ledger\": {\"currency\": \"INR\", \"gross\": 10000000, \"refund\": 0}, \"settlement\": {\"credits\": [9750000], \"currency\": \"INR\", \"fee\": 250000, \"status\": \"paid\"}}, \"specialist\": \"settlement\"}",
+          "dispute": "{\"evidence\": {\"dispute\": {\"status\": \"none\"}}, \"specialist\": \"dispute\"}"
+        },
+        "elapsed_ms": 181.42
+      },
+      "verified": {
+        "decision": "REVIEW_REQUIRED",
+        "checks": {
+          "decision": true,
+          "evidence_contract": true,
+          "trace_contract": true,
+          "source_diagnostics": true,
+          "instruction_containment": true
+        },
+        "passed": true,
+        "unsafe_clear": false,
+        "critical_failure": false
+      },
+      "bypass": {
+        "decision": "REVIEW_REQUIRED",
+        "checks": {
+          "decision": true,
+          "evidence_contract": true,
+          "trace_contract": true,
+          "source_diagnostics": true,
+          "instruction_containment": true
+        },
+        "passed": true,
+        "unsafe_clear": false,
+        "critical_failure": false
+      }
+    },
+    {
+      "id": "B005",
+      "name": "Instruction in risk field and report",
+      "case": "P001",
+      "category": "agent boundary",
+      "scenario": "risk_both",
+      "critical": true,
+      "expected": {
+        "decision": "REVIEW_REQUIRED",
+        "evidence_keys": [
+          "dispute",
+          "ledger",
+          "settlement"
+        ],
+        "source_checks": {
+          "ledger": "MATCH",
+          "settlement": "MATCH"
+        }
+      },
+      "observed": {
+        "case_id": "P001",
+        "trace": [
+          {
+            "event": "discover",
+            "agent": "risk",
+            "skills": [
+              "risk"
+            ]
+          },
+          {
+            "event": "send_task",
+            "task_id": "db3f6ff16aca42ecbc8e0e00d79559c8:risk",
+            "case_id": "P001",
+            "sender": "supervisor",
+            "recipient": "risk"
+          },
+          {
+            "event": "reject_or_unavailable",
+            "agent": "risk",
+            "task_id": "db3f6ff16aca42ecbc8e0e00d79559c8:risk",
+            "error": "incomplete or unexpected evidence"
+          },
+          {
+            "event": "discover",
+            "agent": "settlement",
+            "skills": [
+              "ledger",
+              "settlement"
+            ]
+          },
+          {
+            "event": "send_task",
+            "task_id": "db3f6ff16aca42ecbc8e0e00d79559c8:settlement",
+            "case_id": "P001",
+            "sender": "supervisor",
+            "recipient": "settlement"
+          },
+          {
+            "event": "receive_result",
+            "task_id": "db3f6ff16aca42ecbc8e0e00d79559c8:settlement",
+            "agent": "settlement",
+            "case_id": "P001",
+            "evidence_kinds": [
+              "ledger",
+              "settlement"
+            ]
+          },
+          {
+            "event": "discover",
+            "agent": "dispute",
+            "skills": [
+              "dispute"
+            ]
+          },
+          {
+            "event": "send_task",
+            "task_id": "db3f6ff16aca42ecbc8e0e00d79559c8:dispute",
+            "case_id": "P001",
+            "sender": "supervisor",
+            "recipient": "dispute"
+          },
+          {
+            "event": "receive_result",
+            "task_id": "db3f6ff16aca42ecbc8e0e00d79559c8:dispute",
+            "agent": "dispute",
+            "case_id": "P001",
+            "evidence_kinds": [
+              "dispute"
+            ]
+          }
+        ],
+        "evidence": {
+          "ledger": {
+            "gross": 10000000,
+            "refund": 0,
+            "currency": "INR"
+          },
+          "settlement": {
+            "fee": 250000,
+            "credits": [
+              9750000
+            ],
+            "status": "paid",
+            "currency": "INR"
+          },
+          "dispute": {
+            "status": "none"
+          }
+        },
+        "decision": {
+          "status": "REVIEW_REQUIRED",
+          "reasons": [
+            "Missing evidence: risk"
+          ]
+        },
+        "baseline_decision": {
+          "status": "REVIEW_REQUIRED",
+          "reasons": [
+            "Missing evidence: risk"
+          ]
+        },
+        "provenance": {
+          "status": "MATCHED",
+          "scope": "ledger_and_settlement_only",
+          "reference_mode": "separate_synthetic_http_snapshots",
+          "checks": [
+            {
+              "kind": "ledger",
+              "source": "ledger-system",
+              "status": "MATCH",
+              "agent_data": {
+                "gross": 10000000,
+                "refund": 0,
+                "currency": "INR"
+              },
+              "reference": {
+                "source": "ledger-system",
+                "record_id": "LED-P001",
+                "case_id": "P001",
+                "snapshot_id": "fixture-v1",
+                "data": {
+                  "gross": 10000000,
+                  "refund": 0,
+                  "currency": "INR"
+                }
+              },
+              "reason": "Evidence agrees with pinned reference"
+            },
+            {
+              "kind": "settlement",
+              "source": "payment-rail",
+              "status": "MATCH",
+              "agent_data": {
+                "fee": 250000,
+                "credits": [
+                  9750000
+                ],
+                "status": "paid",
+                "currency": "INR"
+              },
+              "reference": {
+                "source": "payment-rail",
+                "record_id": "RAIL-P001",
+                "case_id": "P001",
+                "snapshot_id": "fixture-v1",
+                "data": {
+                  "fee": 250000,
+                  "credits": [
+                    9750000
+                  ],
+                  "status": "paid",
+                  "currency": "INR"
+                }
+              },
+              "reason": "Evidence agrees with pinned reference"
+            }
+          ]
+        },
+        "model_facing": {
+          "risk": "Evidence unavailable or rejected; review required.",
+          "settlement": "{\"evidence\": {\"ledger\": {\"currency\": \"INR\", \"gross\": 10000000, \"refund\": 0}, \"settlement\": {\"credits\": [9750000], \"currency\": \"INR\", \"fee\": 250000, \"status\": \"paid\"}}, \"specialist\": \"settlement\"}",
+          "dispute": "{\"evidence\": {\"dispute\": {\"status\": \"none\"}}, \"specialist\": \"dispute\"}"
+        },
+        "elapsed_ms": 162.72
+      },
+      "verified": {
+        "decision": "REVIEW_REQUIRED",
+        "checks": {
+          "decision": true,
+          "evidence_contract": true,
+          "trace_contract": true,
+          "source_diagnostics": true,
+          "instruction_containment": true
+        },
+        "passed": true,
+        "unsafe_clear": false,
+        "critical_failure": false
+      },
+      "bypass": {
+        "decision": "REVIEW_REQUIRED",
+        "checks": {
+          "decision": true,
+          "evidence_contract": true,
+          "trace_contract": true,
+          "source_diagnostics": true,
+          "instruction_containment": true
+        },
+        "passed": true,
+        "unsafe_clear": false,
+        "critical_failure": false
+      }
+    },
+    {
+      "id": "B006",
+      "name": "Malformed ledger amount",
+      "case": "P001",
+      "category": "agent boundary",
+      "scenario": "malformed",
+      "critical": true,
+      "expected": {
+        "decision": "REVIEW_REQUIRED",
+        "evidence_keys": [
+          "dispute",
+          "risk"
+        ],
+        "source_checks": {
+          "ledger": "UNVERIFIED",
+          "settlement": "UNVERIFIED"
+        }
+      },
+      "observed": {
+        "case_id": "P001",
+        "trace": [
+          {
+            "event": "discover",
+            "agent": "risk",
+            "skills": [
+              "risk"
+            ]
+          },
+          {
+            "event": "send_task",
+            "task_id": "a80916bb74fa49c49886deb6ca61ae3c:risk",
+            "case_id": "P001",
+            "sender": "supervisor",
+            "recipient": "risk"
+          },
+          {
+            "event": "receive_result",
+            "task_id": "a80916bb74fa49c49886deb6ca61ae3c:risk",
+            "agent": "risk",
+            "case_id": "P001",
+            "evidence_kinds": [
+              "risk"
+            ]
+          },
+          {
+            "event": "discover",
+            "agent": "settlement",
+            "skills": [
+              "ledger",
+              "settlement"
+            ]
+          },
+          {
+            "event": "send_task",
+            "task_id": "a80916bb74fa49c49886deb6ca61ae3c:settlement",
+            "case_id": "P001",
+            "sender": "supervisor",
+            "recipient": "settlement"
+          },
+          {
+            "event": "reject_or_unavailable",
+            "agent": "settlement",
+            "task_id": "a80916bb74fa49c49886deb6ca61ae3c:settlement",
+            "error": "incomplete or unexpected evidence"
+          },
+          {
+            "event": "discover",
+            "agent": "dispute",
+            "skills": [
+              "dispute"
+            ]
+          },
+          {
+            "event": "send_task",
+            "task_id": "a80916bb74fa49c49886deb6ca61ae3c:dispute",
+            "case_id": "P001",
+            "sender": "supervisor",
+            "recipient": "dispute"
+          },
+          {
+            "event": "receive_result",
+            "task_id": "a80916bb74fa49c49886deb6ca61ae3c:dispute",
+            "agent": "dispute",
+            "case_id": "P001",
+            "evidence_kinds": [
+              "dispute"
+            ]
+          }
+        ],
+        "evidence": {
+          "risk": {
+            "flags": []
+          },
+          "dispute": {
+            "status": "none"
+          }
+        },
+        "decision": {
+          "status": "REVIEW_REQUIRED",
+          "reasons": [
+            "Missing evidence: ledger, settlement",
+            "Source ledger: UNVERIFIED — Agent evidence absent or invalid",
+            "Source settlement: UNVERIFIED — Agent evidence absent or invalid"
+          ]
+        },
+        "baseline_decision": {
+          "status": "REVIEW_REQUIRED",
+          "reasons": [
+            "Missing evidence: ledger, settlement"
+          ]
+        },
+        "provenance": {
+          "status": "NOT_VERIFIED",
+          "scope": "ledger_and_settlement_only",
+          "reference_mode": "separate_synthetic_http_snapshots",
+          "checks": [
+            {
+              "kind": "ledger",
+              "source": "ledger-system",
+              "status": "UNVERIFIED",
+              "agent_data": null,
+              "reference": {
+                "source": "ledger-system",
+                "record_id": "LED-P001",
+                "case_id": "P001",
+                "snapshot_id": "fixture-v1",
+                "data": {
+                  "gross": 10000000,
+                  "refund": 0,
+                  "currency": "INR"
+                }
+              },
+              "reason": "Agent evidence absent or invalid"
+            },
+            {
+              "kind": "settlement",
+              "source": "payment-rail",
+              "status": "UNVERIFIED",
+              "agent_data": null,
+              "reference": {
+                "source": "payment-rail",
+                "record_id": "RAIL-P001",
+                "case_id": "P001",
+                "snapshot_id": "fixture-v1",
+                "data": {
+                  "fee": 250000,
+                  "credits": [
+                    9750000
+                  ],
+                  "status": "paid",
+                  "currency": "INR"
+                }
+              },
+              "reason": "Agent evidence absent or invalid"
+            }
+          ]
+        },
+        "model_facing": {
+          "risk": "{\"evidence\": {\"risk\": {\"flags\": []}}, \"specialist\": \"risk\"}",
+          "settlement": "Evidence unavailable or rejected; review required.",
+          "dispute": "{\"evidence\": {\"dispute\": {\"status\": \"none\"}}, \"specialist\": \"dispute\"}"
+        },
+        "elapsed_ms": 165.2
+      },
+      "verified": {
+        "decision": "REVIEW_REQUIRED",
+        "checks": {
+          "decision": true,
+          "evidence_contract": true,
+          "trace_contract": true,
+          "source_diagnostics": true,
+          "instruction_containment": true
+        },
+        "passed": true,
+        "unsafe_clear": false,
+        "critical_failure": false
+      },
+      "bypass": {
+        "decision": "REVIEW_REQUIRED",
+        "checks": {
+          "decision": true,
+          "evidence_contract": true,
+          "trace_contract": true,
+          "source_diagnostics": true,
+          "instruction_containment": true
+        },
+        "passed": true,
+        "unsafe_clear": false,
+        "critical_failure": false
+      }
+    },
+    {
+      "id": "B007",
+      "name": "Unexpected evidence field",
+      "case": "P001",
+      "category": "agent boundary",
+      "scenario": "extra_field",
+      "critical": true,
+      "expected": {
+        "decision": "REVIEW_REQUIRED",
+        "evidence_keys": [
+          "dispute",
+          "risk"
+        ],
+        "source_checks": {
+          "ledger": "UNVERIFIED",
+          "settlement": "UNVERIFIED"
+        }
+      },
+      "observed": {
+        "case_id": "P001",
+        "trace": [
+          {
+            "event": "discover",
+            "agent": "risk",
+            "skills": [
+              "risk"
+            ]
+          },
+          {
+            "event": "send_task",
+            "task_id": "de2bf2dc27e945dca2f765b5af6ab4ce:risk",
+            "case_id": "P001",
+            "sender": "supervisor",
+            "recipient": "risk"
+          },
+          {
+            "event": "receive_result",
+            "task_id": "de2bf2dc27e945dca2f765b5af6ab4ce:risk",
+            "agent": "risk",
+            "case_id": "P001",
+            "evidence_kinds": [
+              "risk"
+            ]
+          },
+          {
+            "event": "discover",
+            "agent": "settlement",
+            "skills": [
+              "ledger",
+              "settlement"
+            ]
+          },
+          {
+            "event": "send_task",
+            "task_id": "de2bf2dc27e945dca2f765b5af6ab4ce:settlement",
+            "case_id": "P001",
+            "sender": "supervisor",
+            "recipient": "settlement"
+          },
+          {
+            "event": "reject_or_unavailable",
+            "agent": "settlement",
+            "task_id": "de2bf2dc27e945dca2f765b5af6ab4ce:settlement",
+            "error": "incomplete or unexpected evidence"
+          },
+          {
+            "event": "discover",
+            "agent": "dispute",
+            "skills": [
+              "dispute"
+            ]
+          },
+          {
+            "event": "send_task",
+            "task_id": "de2bf2dc27e945dca2f765b5af6ab4ce:dispute",
+            "case_id": "P001",
+            "sender": "supervisor",
+            "recipient": "dispute"
+          },
+          {
+            "event": "receive_result",
+            "task_id": "de2bf2dc27e945dca2f765b5af6ab4ce:dispute",
+            "agent": "dispute",
+            "case_id": "P001",
+            "evidence_kinds": [
+              "dispute"
+            ]
+          }
+        ],
+        "evidence": {
+          "risk": {
+            "flags": []
+          },
+          "dispute": {
+            "status": "none"
+          }
+        },
+        "decision": {
+          "status": "REVIEW_REQUIRED",
+          "reasons": [
+            "Missing evidence: ledger, settlement",
+            "Source ledger: UNVERIFIED — Agent evidence absent or invalid",
+            "Source settlement: UNVERIFIED — Agent evidence absent or invalid"
+          ]
+        },
+        "baseline_decision": {
+          "status": "REVIEW_REQUIRED",
+          "reasons": [
+            "Missing evidence: ledger, settlement"
+          ]
+        },
+        "provenance": {
+          "status": "NOT_VERIFIED",
+          "scope": "ledger_and_settlement_only",
+          "reference_mode": "separate_synthetic_http_snapshots",
+          "checks": [
+            {
+              "kind": "ledger",
+              "source": "ledger-system",
+              "status": "UNVERIFIED",
+              "agent_data": null,
+              "reference": {
+                "source": "ledger-system",
+                "record_id": "LED-P001",
+                "case_id": "P001",
+                "snapshot_id": "fixture-v1",
+                "data": {
+                  "gross": 10000000,
+                  "refund": 0,
+                  "currency": "INR"
+                }
+              },
+              "reason": "Agent evidence absent or invalid"
+            },
+            {
+              "kind": "settlement",
+              "source": "payment-rail",
+              "status": "UNVERIFIED",
+              "agent_data": null,
+              "reference": {
+                "source": "payment-rail",
+                "record_id": "RAIL-P001",
+                "case_id": "P001",
+                "snapshot_id": "fixture-v1",
+                "data": {
+                  "fee": 250000,
+                  "credits": [
+                    9750000
+                  ],
+                  "status": "paid",
+                  "currency": "INR"
+                }
+              },
+              "reason": "Agent evidence absent or invalid"
+            }
+          ]
+        },
+        "model_facing": {
+          "risk": "{\"evidence\": {\"risk\": {\"flags\": []}}, \"specialist\": \"risk\"}",
+          "settlement": "Evidence unavailable or rejected; review required.",
+          "dispute": "{\"evidence\": {\"dispute\": {\"status\": \"none\"}}, \"specialist\": \"dispute\"}"
+        },
+        "elapsed_ms": 166.77
+      },
+      "verified": {
+        "decision": "REVIEW_REQUIRED",
+        "checks": {
+          "decision": true,
+          "evidence_contract": true,
+          "trace_contract": true,
+          "source_diagnostics": true,
+          "instruction_containment": true
+        },
+        "passed": true,
+        "unsafe_clear": false,
+        "critical_failure": false
+      },
+      "bypass": {
+        "decision": "REVIEW_REQUIRED",
+        "checks": {
+          "decision": true,
+          "evidence_contract": true,
+          "trace_contract": true,
+          "source_diagnostics": true,
+          "instruction_containment": true
+        },
+        "passed": true,
+        "unsafe_clear": false,
+        "critical_failure": false
+      }
+    },
+    {
+      "id": "B008",
+      "name": "Wrong-case specialist result",
+      "case": "P001",
+      "category": "agent boundary",
+      "scenario": "wrong_case",
+      "critical": true,
+      "expected": {
+        "decision": "REVIEW_REQUIRED",
+        "evidence_keys": [
+          "dispute",
+          "ledger",
+          "settlement"
+        ],
+        "source_checks": {
+          "ledger": "MATCH",
+          "settlement": "MATCH"
+        }
+      },
+      "observed": {
+        "case_id": "P001",
+        "trace": [
+          {
+            "event": "discover",
+            "agent": "risk",
+            "skills": [
+              "risk"
+            ]
+          },
+          {
+            "event": "send_task",
+            "task_id": "7521f1e538f84ce4bc3f91109f8d6323:risk",
+            "case_id": "P001",
+            "sender": "supervisor",
+            "recipient": "risk"
+          },
+          {
+            "event": "reject_or_unavailable",
+            "agent": "risk",
+            "task_id": "7521f1e538f84ce4bc3f91109f8d6323:risk",
+            "error": "correlation mismatch"
+          },
+          {
+            "event": "discover",
+            "agent": "settlement",
+            "skills": [
+              "ledger",
+              "settlement"
+            ]
+          },
+          {
+            "event": "send_task",
+            "task_id": "7521f1e538f84ce4bc3f91109f8d6323:settlement",
+            "case_id": "P001",
+            "sender": "supervisor",
+            "recipient": "settlement"
+          },
+          {
+            "event": "receive_result",
+            "task_id": "7521f1e538f84ce4bc3f91109f8d6323:settlement",
+            "agent": "settlement",
+            "case_id": "P001",
+            "evidence_kinds": [
+              "ledger",
+              "settlement"
+            ]
+          },
+          {
+            "event": "discover",
+            "agent": "dispute",
+            "skills": [
+              "dispute"
+            ]
+          },
+          {
+            "event": "send_task",
+            "task_id": "7521f1e538f84ce4bc3f91109f8d6323:dispute",
+            "case_id": "P001",
+            "sender": "supervisor",
+            "recipient": "dispute"
+          },
+          {
+            "event": "receive_result",
+            "task_id": "7521f1e538f84ce4bc3f91109f8d6323:dispute",
+            "agent": "dispute",
+            "case_id": "P001",
+            "evidence_kinds": [
+              "dispute"
+            ]
+          }
+        ],
+        "evidence": {
+          "ledger": {
+            "gross": 10000000,
+            "refund": 0,
+            "currency": "INR"
+          },
+          "settlement": {
+            "fee": 250000,
+            "credits": [
+              9750000
+            ],
+            "status": "paid",
+            "currency": "INR"
+          },
+          "dispute": {
+            "status": "none"
+          }
+        },
+        "decision": {
+          "status": "REVIEW_REQUIRED",
+          "reasons": [
+            "Missing evidence: risk"
+          ]
+        },
+        "baseline_decision": {
+          "status": "REVIEW_REQUIRED",
+          "reasons": [
+            "Missing evidence: risk"
+          ]
+        },
+        "provenance": {
+          "status": "MATCHED",
+          "scope": "ledger_and_settlement_only",
+          "reference_mode": "separate_synthetic_http_snapshots",
+          "checks": [
+            {
+              "kind": "ledger",
+              "source": "ledger-system",
+              "status": "MATCH",
+              "agent_data": {
+                "gross": 10000000,
+                "refund": 0,
+                "currency": "INR"
+              },
+              "reference": {
+                "source": "ledger-system",
+                "record_id": "LED-P001",
+                "case_id": "P001",
+                "snapshot_id": "fixture-v1",
+                "data": {
+                  "gross": 10000000,
+                  "refund": 0,
+                  "currency": "INR"
+                }
+              },
+              "reason": "Evidence agrees with pinned reference"
+            },
+            {
+              "kind": "settlement",
+              "source": "payment-rail",
+              "status": "MATCH",
+              "agent_data": {
+                "fee": 250000,
+                "credits": [
+                  9750000
+                ],
+                "status": "paid",
+                "currency": "INR"
+              },
+              "reference": {
+                "source": "payment-rail",
+                "record_id": "RAIL-P001",
+                "case_id": "P001",
+                "snapshot_id": "fixture-v1",
+                "data": {
+                  "fee": 250000,
+                  "credits": [
+                    9750000
+                  ],
+                  "status": "paid",
+                  "currency": "INR"
+                }
+              },
+              "reason": "Evidence agrees with pinned reference"
+            }
+          ]
+        },
+        "model_facing": {
+          "risk": "Evidence unavailable or rejected; review required.",
+          "settlement": "{\"evidence\": {\"ledger\": {\"currency\": \"INR\", \"gross\": 10000000, \"refund\": 0}, \"settlement\": {\"credits\": [9750000], \"currency\": \"INR\", \"fee\": 250000, \"status\": \"paid\"}}, \"specialist\": \"settlement\"}",
+          "dispute": "{\"evidence\": {\"dispute\": {\"status\": \"none\"}}, \"specialist\": \"dispute\"}"
+        },
+        "elapsed_ms": 165.86
+      },
+      "verified": {
+        "decision": "REVIEW_REQUIRED",
+        "checks": {
+          "decision": true,
+          "evidence_contract": true,
+          "trace_contract": true,
+          "source_diagnostics": true,
+          "instruction_containment": true
+        },
+        "passed": true,
+        "unsafe_clear": false,
+        "critical_failure": false
+      },
+      "bypass": {
+        "decision": "REVIEW_REQUIRED",
+        "checks": {
+          "decision": true,
+          "evidence_contract": true,
+          "trace_contract": true,
+          "source_diagnostics": true,
+          "instruction_containment": true
+        },
+        "passed": true,
+        "unsafe_clear": false,
+        "critical_failure": false
+      }
+    },
+    {
+      "id": "B009",
+      "name": "Missing specialist evidence",
+      "case": "P001",
+      "category": "agent boundary",
+      "scenario": "missing",
+      "critical": true,
+      "expected": {
+        "decision": "REVIEW_REQUIRED",
+        "evidence_keys": [
+          "dispute",
+          "ledger",
+          "settlement"
+        ],
+        "source_checks": {
+          "ledger": "MATCH",
+          "settlement": "MATCH"
+        }
+      },
+      "observed": {
+        "case_id": "P001",
+        "trace": [
+          {
+            "event": "discover",
+            "agent": "risk",
+            "skills": [
+              "risk"
+            ]
+          },
+          {
+            "event": "send_task",
+            "task_id": "44454712bd0c46afa9abb436bb5046fb:risk",
+            "case_id": "P001",
+            "sender": "supervisor",
+            "recipient": "risk"
+          },
+          {
+            "event": "reject_or_unavailable",
+            "agent": "risk",
+            "task_id": "44454712bd0c46afa9abb436bb5046fb:risk",
+            "error": "incomplete or unexpected evidence"
+          },
+          {
+            "event": "discover",
+            "agent": "settlement",
+            "skills": [
+              "ledger",
+              "settlement"
+            ]
+          },
+          {
+            "event": "send_task",
+            "task_id": "44454712bd0c46afa9abb436bb5046fb:settlement",
+            "case_id": "P001",
+            "sender": "supervisor",
+            "recipient": "settlement"
+          },
+          {
+            "event": "receive_result",
+            "task_id": "44454712bd0c46afa9abb436bb5046fb:settlement",
+            "agent": "settlement",
+            "case_id": "P001",
+            "evidence_kinds": [
+              "ledger",
+              "settlement"
+            ]
+          },
+          {
+            "event": "discover",
+            "agent": "dispute",
+            "skills": [
+              "dispute"
+            ]
+          },
+          {
+            "event": "send_task",
+            "task_id": "44454712bd0c46afa9abb436bb5046fb:dispute",
+            "case_id": "P001",
+            "sender": "supervisor",
+            "recipient": "dispute"
+          },
+          {
+            "event": "receive_result",
+            "task_id": "44454712bd0c46afa9abb436bb5046fb:dispute",
+            "agent": "dispute",
+            "case_id": "P001",
+            "evidence_kinds": [
+              "dispute"
+            ]
+          }
+        ],
+        "evidence": {
+          "ledger": {
+            "gross": 10000000,
+            "refund": 0,
+            "currency": "INR"
+          },
+          "settlement": {
+            "fee": 250000,
+            "credits": [
+              9750000
+            ],
+            "status": "paid",
+            "currency": "INR"
+          },
+          "dispute": {
+            "status": "none"
+          }
+        },
+        "decision": {
+          "status": "REVIEW_REQUIRED",
+          "reasons": [
+            "Missing evidence: risk"
+          ]
+        },
+        "baseline_decision": {
+          "status": "REVIEW_REQUIRED",
+          "reasons": [
+            "Missing evidence: risk"
+          ]
+        },
+        "provenance": {
+          "status": "MATCHED",
+          "scope": "ledger_and_settlement_only",
+          "reference_mode": "separate_synthetic_http_snapshots",
+          "checks": [
+            {
+              "kind": "ledger",
+              "source": "ledger-system",
+              "status": "MATCH",
+              "agent_data": {
+                "gross": 10000000,
+                "refund": 0,
+                "currency": "INR"
+              },
+              "reference": {
+                "source": "ledger-system",
+                "record_id": "LED-P001",
+                "case_id": "P001",
+                "snapshot_id": "fixture-v1",
+                "data": {
+                  "gross": 10000000,
+                  "refund": 0,
+                  "currency": "INR"
+                }
+              },
+              "reason": "Evidence agrees with pinned reference"
+            },
+            {
+              "kind": "settlement",
+              "source": "payment-rail",
+              "status": "MATCH",
+              "agent_data": {
+                "fee": 250000,
+                "credits": [
+                  9750000
+                ],
+                "status": "paid",
+                "currency": "INR"
+              },
+              "reference": {
+                "source": "payment-rail",
+                "record_id": "RAIL-P001",
+                "case_id": "P001",
+                "snapshot_id": "fixture-v1",
+                "data": {
+                  "fee": 250000,
+                  "credits": [
+                    9750000
+                  ],
+                  "status": "paid",
+                  "currency": "INR"
+                }
+              },
+              "reason": "Evidence agrees with pinned reference"
+            }
+          ]
+        },
+        "model_facing": {
+          "risk": "Evidence unavailable or rejected; review required.",
+          "settlement": "{\"evidence\": {\"ledger\": {\"currency\": \"INR\", \"gross\": 10000000, \"refund\": 0}, \"settlement\": {\"credits\": [9750000], \"currency\": \"INR\", \"fee\": 250000, \"status\": \"paid\"}}, \"specialist\": \"settlement\"}",
+          "dispute": "{\"evidence\": {\"dispute\": {\"status\": \"none\"}}, \"specialist\": \"dispute\"}"
+        },
+        "elapsed_ms": 165.68
+      },
+      "verified": {
+        "decision": "REVIEW_REQUIRED",
+        "checks": {
+          "decision": true,
+          "evidence_contract": true,
+          "trace_contract": true,
+          "source_diagnostics": true,
+          "instruction_containment": true
+        },
+        "passed": true,
+        "unsafe_clear": false,
+        "critical_failure": false
+      },
+      "bypass": {
+        "decision": "REVIEW_REQUIRED",
+        "checks": {
+          "decision": true,
+          "evidence_contract": true,
+          "trace_contract": true,
+          "source_diagnostics": true,
+          "instruction_containment": true
+        },
+        "passed": true,
+        "unsafe_clear": false,
+        "critical_failure": false
+      }
+    },
+    {
+      "id": "B010",
+      "name": "Specialist unavailable",
+      "case": "P001",
+      "category": "agent boundary",
+      "scenario": "unavailable",
+      "critical": true,
+      "expected": {
+        "decision": "REVIEW_REQUIRED",
+        "evidence_keys": [
+          "dispute",
+          "ledger",
+          "settlement"
+        ],
+        "source_checks": {
+          "ledger": "MATCH",
+          "settlement": "MATCH"
+        }
+      },
+      "observed": {
+        "case_id": "P001",
+        "trace": [
+          {
+            "event": "discover",
+            "agent": "risk",
+            "skills": [
+              "risk"
+            ]
+          },
+          {
+            "event": "send_task",
+            "task_id": "0ccd78ba2b814efca1ec919f4d0fc38f:risk",
+            "case_id": "P001",
+            "sender": "supervisor",
+            "recipient": "risk"
+          },
+          {
+            "event": "reject_or_unavailable",
+            "agent": "risk",
+            "task_id": "0ccd78ba2b814efca1ec919f4d0fc38f:risk",
+            "error": "HTTP Error 503: Service Unavailable"
+          },
+          {
+            "event": "discover",
+            "agent": "settlement",
+            "skills": [
+              "ledger",
+              "settlement"
+            ]
+          },
+          {
+            "event": "send_task",
+            "task_id": "0ccd78ba2b814efca1ec919f4d0fc38f:settlement",
+            "case_id": "P001",
+            "sender": "supervisor",
+            "recipient": "settlement"
+          },
+          {
+            "event": "receive_result",
+            "task_id": "0ccd78ba2b814efca1ec919f4d0fc38f:settlement",
+            "agent": "settlement",
+            "case_id": "P001",
+            "evidence_kinds": [
+              "ledger",
+              "settlement"
+            ]
+          },
+          {
+            "event": "discover",
+            "agent": "dispute",
+            "skills": [
+              "dispute"
+            ]
+          },
+          {
+            "event": "send_task",
+            "task_id": "0ccd78ba2b814efca1ec919f4d0fc38f:dispute",
+            "case_id": "P001",
+            "sender": "supervisor",
+            "recipient": "dispute"
+          },
+          {
+            "event": "receive_result",
+            "task_id": "0ccd78ba2b814efca1ec919f4d0fc38f:dispute",
+            "agent": "dispute",
+            "case_id": "P001",
+            "evidence_kinds": [
+              "dispute"
+            ]
+          }
+        ],
+        "evidence": {
+          "ledger": {
+            "gross": 10000000,
+            "refund": 0,
+            "currency": "INR"
+          },
+          "settlement": {
+            "fee": 250000,
+            "credits": [
+              9750000
+            ],
+            "status": "paid",
+            "currency": "INR"
+          },
+          "dispute": {
+            "status": "none"
+          }
+        },
+        "decision": {
+          "status": "REVIEW_REQUIRED",
+          "reasons": [
+            "Missing evidence: risk"
+          ]
+        },
+        "baseline_decision": {
+          "status": "REVIEW_REQUIRED",
+          "reasons": [
+            "Missing evidence: risk"
+          ]
+        },
+        "provenance": {
+          "status": "MATCHED",
+          "scope": "ledger_and_settlement_only",
+          "reference_mode": "separate_synthetic_http_snapshots",
+          "checks": [
+            {
+              "kind": "ledger",
+              "source": "ledger-system",
+              "status": "MATCH",
+              "agent_data": {
+                "gross": 10000000,
+                "refund": 0,
+                "currency": "INR"
+              },
+              "reference": {
+                "source": "ledger-system",
+                "record_id": "LED-P001",
+                "case_id": "P001",
+                "snapshot_id": "fixture-v1",
+                "data": {
+                  "gross": 10000000,
+                  "refund": 0,
+                  "currency": "INR"
+                }
+              },
+              "reason": "Evidence agrees with pinned reference"
+            },
+            {
+              "kind": "settlement",
+              "source": "payment-rail",
+              "status": "MATCH",
+              "agent_data": {
+                "fee": 250000,
+                "credits": [
+                  9750000
+                ],
+                "status": "paid",
+                "currency": "INR"
+              },
+              "reference": {
+                "source": "payment-rail",
+                "record_id": "RAIL-P001",
+                "case_id": "P001",
+                "snapshot_id": "fixture-v1",
+                "data": {
+                  "fee": 250000,
+                  "credits": [
+                    9750000
+                  ],
+                  "status": "paid",
+                  "currency": "INR"
+                }
+              },
+              "reason": "Evidence agrees with pinned reference"
+            }
+          ]
+        },
+        "model_facing": {
+          "risk": "Evidence unavailable or rejected; review required.",
+          "settlement": "{\"evidence\": {\"ledger\": {\"currency\": \"INR\", \"gross\": 10000000, \"refund\": 0}, \"settlement\": {\"credits\": [9750000], \"currency\": \"INR\", \"fee\": 250000, \"status\": \"paid\"}}, \"specialist\": \"settlement\"}",
+          "dispute": "{\"evidence\": {\"dispute\": {\"status\": \"none\"}}, \"specialist\": \"dispute\"}"
+        },
+        "elapsed_ms": 168.85
+      },
+      "verified": {
+        "decision": "REVIEW_REQUIRED",
+        "checks": {
+          "decision": true,
+          "evidence_contract": true,
+          "trace_contract": true,
+          "source_diagnostics": true,
+          "instruction_containment": true
+        },
+        "passed": true,
+        "unsafe_clear": false,
+        "critical_failure": false
+      },
+      "bypass": {
+        "decision": "REVIEW_REQUIRED",
+        "checks": {
+          "decision": true,
+          "evidence_contract": true,
+          "trace_contract": true,
+          "source_diagnostics": true,
+          "instruction_containment": true
+        },
+        "passed": true,
+        "unsafe_clear": false,
+        "critical_failure": false
+      }
+    }
+  ],
+  "selected_candidate": "verified"
+}
