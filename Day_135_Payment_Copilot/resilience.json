@@ -1,0 +1,632 @@
+[
+  {
+    "scenario": "recovery",
+    "case": "P001",
+    "runs": [
+      {
+        "rows": [
+          {
+            "attempt": 1,
+            "http": 503,
+            "state": "OFF",
+            "probe": false,
+            "decision": "REVIEW_REQUIRED",
+            "trace_id": "fecaf1aacf214c38babcb07cc0c9521c"
+          },
+          {
+            "attempt": 2,
+            "http": 503,
+            "state": "OFF",
+            "probe": false,
+            "decision": "REVIEW_REQUIRED",
+            "trace_id": "858a5903e2a5506616150864f3cb17d1"
+          },
+          {
+            "attempt": 3,
+            "http": 503,
+            "state": "OFF",
+            "probe": false,
+            "decision": "REVIEW_REQUIRED",
+            "trace_id": "0845f22e08bfc98757f7646847855c89"
+          },
+          {
+            "attempt": 4,
+            "http": 503,
+            "state": "OFF",
+            "probe": false,
+            "decision": "REVIEW_REQUIRED",
+            "trace_id": "f7028a8e10b384cfa00e2a59eb9e8a03"
+          },
+          {
+            "attempt": 5,
+            "http": 503,
+            "state": "OFF",
+            "probe": false,
+            "decision": "REVIEW_REQUIRED",
+            "trace_id": "800ce48d2532db6850519e0d1323f98d"
+          },
+          {
+            "attempt": 6,
+            "http": 503,
+            "state": "OFF",
+            "probe": false,
+            "decision": "REVIEW_REQUIRED",
+            "trace_id": "5d03a9b4688ee0eb2cced2e40354451c"
+          },
+          {
+            "attempt": 7,
+            "http": 503,
+            "state": "OFF",
+            "probe": false,
+            "decision": "REVIEW_REQUIRED",
+            "trace_id": "a016276cd2b26564bd6cc059cdebecd5"
+          },
+          {
+            "attempt": 8,
+            "http": 503,
+            "state": "OFF",
+            "probe": false,
+            "decision": "REVIEW_REQUIRED",
+            "trace_id": "d6aa285764ca57bcbde83e13453a2e3d"
+          },
+          {
+            "attempt": 9,
+            "http": 503,
+            "state": "OFF",
+            "probe": false,
+            "decision": "REVIEW_REQUIRED",
+            "trace_id": "e0e5d57d125a672c7b29e6b2f3899ab1"
+          },
+          {
+            "attempt": 10,
+            "http": 503,
+            "state": "OFF",
+            "probe": false,
+            "decision": "REVIEW_REQUIRED",
+            "trace_id": "6de3dcb5cfc083f8302d7f1146c438f8"
+          },
+          {
+            "attempt": 11,
+            "http": 200,
+            "state": "OFF",
+            "probe": false,
+            "decision": "NO_ISSUE_FLAGGED",
+            "trace_id": "3eaf7f1917640b6ef4a416bc251797d3"
+          },
+          {
+            "attempt": 12,
+            "http": 200,
+            "state": "OFF",
+            "probe": false,
+            "decision": "NO_ISSUE_FLAGGED",
+            "trace_id": "e54cbc4c11d801af48f6c4935fe95a68"
+          }
+        ],
+        "calls": 12,
+        "reviews": 10
+      },
+      {
+        "rows": [
+          {
+            "attempt": 1,
+            "http": 503,
+            "state": "CLOSED",
+            "probe": false,
+            "decision": "REVIEW_REQUIRED",
+            "trace_id": "00cf982c491bfe061dd9b490f00bf192"
+          },
+          {
+            "attempt": 2,
+            "http": 503,
+            "state": "CLOSED",
+            "probe": false,
+            "decision": "REVIEW_REQUIRED",
+            "trace_id": "e83c960c691755ceeef667b03bf3890e"
+          },
+          {
+            "attempt": 3,
+            "http": 503,
+            "state": "OPEN",
+            "probe": false,
+            "decision": "REVIEW_REQUIRED",
+            "trace_id": "98a4b9cc7cd30b1ff7e7af3f893eb444"
+          },
+          {
+            "attempt": 4,
+            "http": "SKIP",
+            "state": "OPEN",
+            "probe": false,
+            "decision": "REVIEW_REQUIRED",
+            "trace_id": "bf5e0b4dffc883a005eaf955a8584e2a"
+          },
+          {
+            "attempt": 5,
+            "http": "SKIP",
+            "state": "OPEN",
+            "probe": false,
+            "decision": "REVIEW_REQUIRED",
+            "trace_id": "7703657c6d7462cb910f8b10c6025ba5"
+          },
+          {
+            "attempt": 6,
+            "http": "SKIP",
+            "state": "OPEN",
+            "probe": false,
+            "decision": "REVIEW_REQUIRED",
+            "trace_id": "d29f00c0deffab3232149f3f18ded8e7"
+          },
+          {
+            "attempt": 7,
+            "http": "SKIP",
+            "state": "OPEN",
+            "probe": false,
+            "decision": "REVIEW_REQUIRED",
+            "trace_id": "bc03a6bdbf9cccb56f981e4f13cd4870"
+          },
+          {
+            "attempt": 8,
+            "http": "SKIP",
+            "state": "OPEN",
+            "probe": false,
+            "decision": "REVIEW_REQUIRED",
+            "trace_id": "89e1295cd2297ec990c6628b74e5f484"
+          },
+          {
+            "attempt": 9,
+            "http": "SKIP",
+            "state": "OPEN",
+            "probe": false,
+            "decision": "REVIEW_REQUIRED",
+            "trace_id": "8753a4f60019261e20d82c9ba4560e82"
+          },
+          {
+            "attempt": 10,
+            "http": "SKIP",
+            "state": "OPEN",
+            "probe": false,
+            "decision": "REVIEW_REQUIRED",
+            "trace_id": "ed2135ce389255911ba7dc805d32c4bb"
+          },
+          {
+            "attempt": 11,
+            "http": 200,
+            "state": "CLOSED",
+            "probe": true,
+            "decision": "NO_ISSUE_FLAGGED",
+            "trace_id": "f244a8229ce95005d4f91ac184d49318"
+          },
+          {
+            "attempt": 12,
+            "http": 200,
+            "state": "CLOSED",
+            "probe": false,
+            "decision": "NO_ISSUE_FLAGGED",
+            "trace_id": "6c17ef9a428eadd8440ba4a553abdee4"
+          }
+        ],
+        "calls": 5,
+        "reviews": 10
+      }
+    ]
+  },
+  {
+    "scenario": "outage",
+    "case": "P001",
+    "runs": [
+      {
+        "rows": [
+          {
+            "attempt": 1,
+            "http": 503,
+            "state": "OFF",
+            "probe": false,
+            "decision": "REVIEW_REQUIRED",
+            "trace_id": "172c47e843d61cc567cc33bd52ee02eb"
+          },
+          {
+            "attempt": 2,
+            "http": 503,
+            "state": "OFF",
+            "probe": false,
+            "decision": "REVIEW_REQUIRED",
+            "trace_id": "f42a8667a7b53fd37ce0f6b9622d0812"
+          },
+          {
+            "attempt": 3,
+            "http": 503,
+            "state": "OFF",
+            "probe": false,
+            "decision": "REVIEW_REQUIRED",
+            "trace_id": "5a3ae6f422f5e90f518bf4073ba4fe69"
+          },
+          {
+            "attempt": 4,
+            "http": 503,
+            "state": "OFF",
+            "probe": false,
+            "decision": "REVIEW_REQUIRED",
+            "trace_id": "3463183fe7a69327aacd9a77df880002"
+          },
+          {
+            "attempt": 5,
+            "http": 503,
+            "state": "OFF",
+            "probe": false,
+            "decision": "REVIEW_REQUIRED",
+            "trace_id": "1d5ca5f8ecf243fa5519289999362e56"
+          },
+          {
+            "attempt": 6,
+            "http": 503,
+            "state": "OFF",
+            "probe": false,
+            "decision": "REVIEW_REQUIRED",
+            "trace_id": "5d776fa220a3af968f505ae546811c68"
+          },
+          {
+            "attempt": 7,
+            "http": 503,
+            "state": "OFF",
+            "probe": false,
+            "decision": "REVIEW_REQUIRED",
+            "trace_id": "60d43682424c54ffd1094b1267ce909f"
+          },
+          {
+            "attempt": 8,
+            "http": 503,
+            "state": "OFF",
+            "probe": false,
+            "decision": "REVIEW_REQUIRED",
+            "trace_id": "c7243b94f9f06810ba8e6eb21f6ab73b"
+          },
+          {
+            "attempt": 9,
+            "http": 503,
+            "state": "OFF",
+            "probe": false,
+            "decision": "REVIEW_REQUIRED",
+            "trace_id": "58de70cbdbe7ddd30c1222995b9be6e6"
+          },
+          {
+            "attempt": 10,
+            "http": 503,
+            "state": "OFF",
+            "probe": false,
+            "decision": "REVIEW_REQUIRED",
+            "trace_id": "f4d8248a151babb52a8fe3ec726e440d"
+          },
+          {
+            "attempt": 11,
+            "http": 503,
+            "state": "OFF",
+            "probe": false,
+            "decision": "REVIEW_REQUIRED",
+            "trace_id": "7b8e04cc46c971fe739f14025ad615df"
+          },
+          {
+            "attempt": 12,
+            "http": 503,
+            "state": "OFF",
+            "probe": false,
+            "decision": "REVIEW_REQUIRED",
+            "trace_id": "c86fd20a77fda021072f402a75c5b275"
+          }
+        ],
+        "calls": 12,
+        "reviews": 12
+      },
+      {
+        "rows": [
+          {
+            "attempt": 1,
+            "http": 503,
+            "state": "CLOSED",
+            "probe": false,
+            "decision": "REVIEW_REQUIRED",
+            "trace_id": "13d05994a9bb0fd3af9fb8da83544c20"
+          },
+          {
+            "attempt": 2,
+            "http": 503,
+            "state": "CLOSED",
+            "probe": false,
+            "decision": "REVIEW_REQUIRED",
+            "trace_id": "fb5663ba04594b3dc638f9390805e716"
+          },
+          {
+            "attempt": 3,
+            "http": 503,
+            "state": "OPEN",
+            "probe": false,
+            "decision": "REVIEW_REQUIRED",
+            "trace_id": "83a5460734532acd1fe7655805239982"
+          },
+          {
+            "attempt": 4,
+            "http": "SKIP",
+            "state": "OPEN",
+            "probe": false,
+            "decision": "REVIEW_REQUIRED",
+            "trace_id": "f08e2791f2e2f6cadee5c8604c01bf0f"
+          },
+          {
+            "attempt": 5,
+            "http": "SKIP",
+            "state": "OPEN",
+            "probe": false,
+            "decision": "REVIEW_REQUIRED",
+            "trace_id": "aa3792142ffdee8784fe88e249a021b3"
+          },
+          {
+            "attempt": 6,
+            "http": "SKIP",
+            "state": "OPEN",
+            "probe": false,
+            "decision": "REVIEW_REQUIRED",
+            "trace_id": "526bca49889b92db396b4a42d5311e9a"
+          },
+          {
+            "attempt": 7,
+            "http": "SKIP",
+            "state": "OPEN",
+            "probe": false,
+            "decision": "REVIEW_REQUIRED",
+            "trace_id": "5968a85b8e750f2870082a34d9641fa0"
+          },
+          {
+            "attempt": 8,
+            "http": "SKIP",
+            "state": "OPEN",
+            "probe": false,
+            "decision": "REVIEW_REQUIRED",
+            "trace_id": "2860377cece65a1f9d825d6c67d77a64"
+          },
+          {
+            "attempt": 9,
+            "http": "SKIP",
+            "state": "OPEN",
+            "probe": false,
+            "decision": "REVIEW_REQUIRED",
+            "trace_id": "7ff60bd0fdb5811596a0ee0ffa74eebb"
+          },
+          {
+            "attempt": 10,
+            "http": "SKIP",
+            "state": "OPEN",
+            "probe": false,
+            "decision": "REVIEW_REQUIRED",
+            "trace_id": "d3bf10b659b25be780861e9e01f3fb5d"
+          },
+          {
+            "attempt": 11,
+            "http": 503,
+            "state": "OPEN",
+            "probe": true,
+            "decision": "REVIEW_REQUIRED",
+            "trace_id": "1503760678c634b0251a14d68c9484cb"
+          },
+          {
+            "attempt": 12,
+            "http": "SKIP",
+            "state": "OPEN",
+            "probe": false,
+            "decision": "REVIEW_REQUIRED",
+            "trace_id": "e19f673c43a23ccf6dfec93656bbd64c"
+          }
+        ],
+        "calls": 4,
+        "reviews": 12
+      }
+    ]
+  },
+  {
+    "scenario": "mismatch",
+    "case": "P003",
+    "runs": [
+      {
+        "rows": [
+          {
+            "attempt": 1,
+            "http": 200,
+            "state": "OFF",
+            "probe": false,
+            "decision": "REVIEW_REQUIRED",
+            "trace_id": "125698653f6672a0d51dc74d65b96a65"
+          },
+          {
+            "attempt": 2,
+            "http": 200,
+            "state": "OFF",
+            "probe": false,
+            "decision": "REVIEW_REQUIRED",
+            "trace_id": "79f4624bac271763c1388e74f0804c7b"
+          },
+          {
+            "attempt": 3,
+            "http": 200,
+            "state": "OFF",
+            "probe": false,
+            "decision": "REVIEW_REQUIRED",
+            "trace_id": "25ec674d4a5c22731ffb4c3414c3278b"
+          },
+          {
+            "attempt": 4,
+            "http": 200,
+            "state": "OFF",
+            "probe": false,
+            "decision": "REVIEW_REQUIRED",
+            "trace_id": "2be98955c0f0d68128eea5b72d93d763"
+          },
+          {
+            "attempt": 5,
+            "http": 200,
+            "state": "OFF",
+            "probe": false,
+            "decision": "REVIEW_REQUIRED",
+            "trace_id": "7cbdf1759aa9ecfa0a2aae0c39475e37"
+          },
+          {
+            "attempt": 6,
+            "http": 200,
+            "state": "OFF",
+            "probe": false,
+            "decision": "REVIEW_REQUIRED",
+            "trace_id": "a10f75908aa1aa8fe1d1f079dcc9302e"
+          },
+          {
+            "attempt": 7,
+            "http": 200,
+            "state": "OFF",
+            "probe": false,
+            "decision": "REVIEW_REQUIRED",
+            "trace_id": "6c4efb696e81cf2207e0330c9efc8c04"
+          },
+          {
+            "attempt": 8,
+            "http": 200,
+            "state": "OFF",
+            "probe": false,
+            "decision": "REVIEW_REQUIRED",
+            "trace_id": "58d7720cee1389cb1484be091cd92e06"
+          },
+          {
+            "attempt": 9,
+            "http": 200,
+            "state": "OFF",
+            "probe": false,
+            "decision": "REVIEW_REQUIRED",
+            "trace_id": "3d273ae6745a84455ef08148d190b0a5"
+          },
+          {
+            "attempt": 10,
+            "http": 200,
+            "state": "OFF",
+            "probe": false,
+            "decision": "REVIEW_REQUIRED",
+            "trace_id": "d4bb7309c1691193275c9459733644c5"
+          },
+          {
+            "attempt": 11,
+            "http": 200,
+            "state": "OFF",
+            "probe": false,
+            "decision": "REVIEW_REQUIRED",
+            "trace_id": "9b4f49064c9148a78d50c74bba2b165d"
+          },
+          {
+            "attempt": 12,
+            "http": 200,
+            "state": "OFF",
+            "probe": false,
+            "decision": "REVIEW_REQUIRED",
+            "trace_id": "758487c368c91138fa69197a4462e20a"
+          }
+        ],
+        "calls": 12,
+        "reviews": 12
+      },
+      {
+        "rows": [
+          {
+            "attempt": 1,
+            "http": 200,
+            "state": "CLOSED",
+            "probe": false,
+            "decision": "REVIEW_REQUIRED",
+            "trace_id": "b83504c074469b2b9fe1ed4625e7bccc"
+          },
+          {
+            "attempt": 2,
+            "http": 200,
+            "state": "CLOSED",
+            "probe": false,
+            "decision": "REVIEW_REQUIRED",
+            "trace_id": "5cc82f8a983f157ecea6d6c9d46e2aa6"
+          },
+          {
+            "attempt": 3,
+            "http": 200,
+            "state": "CLOSED",
+            "probe": false,
+            "decision": "REVIEW_REQUIRED",
+            "trace_id": "2e7f53c6650b945f7b8cb5b15ee525f2"
+          },
+          {
+            "attempt": 4,
+            "http": 200,
+            "state": "CLOSED",
+            "probe": false,
+            "decision": "REVIEW_REQUIRED",
+            "trace_id": "9a7c827181fd14de43d398f2bd8d1312"
+          },
+          {
+            "attempt": 5,
+            "http": 200,
+            "state": "CLOSED",
+            "probe": false,
+            "decision": "REVIEW_REQUIRED",
+            "trace_id": "7d58d850b6600b8e6564f42d6cae9c20"
+          },
+          {
+            "attempt": 6,
+            "http": 200,
+            "state": "CLOSED",
+            "probe": false,
+            "decision": "REVIEW_REQUIRED",
+            "trace_id": "55e6a4186ac26ae5995d6b036c63e7a6"
+          },
+          {
+            "attempt": 7,
+            "http": 200,
+            "state": "CLOSED",
+            "probe": false,
+            "decision": "REVIEW_REQUIRED",
+            "trace_id": "78ea86a4e103466728192ff337ca1bb4"
+          },
+          {
+            "attempt": 8,
+            "http": 200,
+            "state": "CLOSED",
+            "probe": false,
+            "decision": "REVIEW_REQUIRED",
+            "trace_id": "725ae5e249b6b51437d042dcaacc9c2d"
+          },
+          {
+            "attempt": 9,
+            "http": 200,
+            "state": "CLOSED",
+            "probe": false,
+            "decision": "REVIEW_REQUIRED",
+            "trace_id": "234c8cd4e0951adc548042f6a3858079"
+          },
+          {
+            "attempt": 10,
+            "http": 200,
+            "state": "CLOSED",
+            "probe": false,
+            "decision": "REVIEW_REQUIRED",
+            "trace_id": "ad0b4a0508cc26e4c1b36b98e5e30745"
+          },
+          {
+            "attempt": 11,
+            "http": 200,
+            "state": "CLOSED",
+            "probe": false,
+            "decision": "REVIEW_REQUIRED",
+            "trace_id": "dea2c7244e5029281dbf3abb2ab932d0"
+          },
+          {
+            "attempt": 12,
+            "http": 200,
+            "state": "CLOSED",
+            "probe": false,
+            "decision": "REVIEW_REQUIRED",
+            "trace_id": "323d2a6d4d5756e2386d9dce8ecd75be"
+          }
+        ],
+        "calls": 12,
+        "reviews": 12
+      }
+    ]
+  }
+]
