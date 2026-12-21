@@ -1,0 +1,8 @@
+{
+  "P001": {"gross": 10000000, "refund": 0, "currency": "INR"},
+  "P002": {"gross": 10000000, "refund": 0, "currency": "INR"},
+  "P003": {"gross": 10000000, "refund": 0, "currency": "INR"},
+  "P004": {"gross": 10000000, "refund": 0, "currency": "INR"},
+  "P005": {"gross": 10000000, "refund": 500000, "currency": "INR"},
+  "P006": {"gross": 10000000, "refund": 500000, "currency": "INR"}
+}

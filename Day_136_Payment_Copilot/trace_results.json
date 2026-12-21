@@ -1,0 +1,1825 @@
+{
+  "mode": "offline_synthetic_http_no_llm",
+  "results": [
+    {
+      "scenario": "normal",
+      "title": "Normal settlement",
+      "case_id": "P001",
+      "trace_id": "c3f021aeede4531405d7935cdb86126e",
+      "mode": "offline_synthetic_http_no_llm",
+      "summary": {
+        "duration_ms": 22.874,
+        "span_count": 22,
+        "http_calls": 8,
+        "http_errors": 0,
+        "slowest_service": "risk-specialist",
+        "slowest_call_ms": 10.082,
+        "decision": "NO_ISSUE_FLAGGED"
+      },
+      "spans": [
+        {
+          "trace_id": "c3f021aeede4531405d7935cdb86126e",
+          "span_id": "213291fa17f7e46d",
+          "parent_span_id": null,
+          "name": "payment.investigate",
+          "service": "supervisor",
+          "kind": "internal",
+          "start_ms": 0.011,
+          "status": "OK",
+          "outcome": "NO_ISSUE_FLAGGED",
+          "duration_ms": 22.874
+        },
+        {
+          "trace_id": "c3f021aeede4531405d7935cdb86126e",
+          "span_id": "0d858a33d80f4925",
+          "parent_span_id": "213291fa17f7e46d",
+          "name": "delegate.risk",
+          "service": "supervisor",
+          "kind": "internal",
+          "start_ms": 0.051,
+          "status": "OK",
+          "outcome": "ACCEPTED",
+          "duration_ms": 14.913
+        },
+        {
+          "trace_id": "c3f021aeede4531405d7935cdb86126e",
+          "span_id": "3d065ad44fc308f0",
+          "parent_span_id": "0d858a33d80f4925",
+          "name": "GET /card",
+          "service": "risk-specialist",
+          "kind": "client",
+          "start_ms": 0.266,
+          "status": "OK",
+          "http_status": 200,
+          "duration_ms": 10.082
+        },
+        {
+          "trace_id": "c3f021aeede4531405d7935cdb86126e",
+          "span_id": "7b786ff382046ad6",
+          "parent_span_id": "3d065ad44fc308f0",
+          "name": "GET /card",
+          "service": "risk-specialist",
+          "kind": "server",
+          "start_ms": 9.826,
+          "status": "OK",
+          "http_status": 200,
+          "duration_ms": 0.324
+        },
+        {
+          "trace_id": "c3f021aeede4531405d7935cdb86126e",
+          "span_id": "0ca15cb205bf93d9",
+          "parent_span_id": "0d858a33d80f4925",
+          "name": "POST /tasks",
+          "service": "risk-specialist",
+          "kind": "client",
+          "start_ms": 10.44,
+          "status": "OK",
+          "http_status": 200,
+          "duration_ms": 4.462
+        },
+        {
+          "trace_id": "c3f021aeede4531405d7935cdb86126e",
+          "span_id": "c484212fc35ca500",
+          "parent_span_id": "0ca15cb205bf93d9",
+          "name": "POST /tasks",
+          "service": "risk-specialist",
+          "kind": "server",
+          "start_ms": 14.516,
+          "status": "OK",
+          "http_status": 200,
+          "duration_ms": 0.197
+        },
+        {
+          "trace_id": "c3f021aeede4531405d7935cdb86126e",
+          "span_id": "df32769a11e9f974",
+          "parent_span_id": "213291fa17f7e46d",
+          "name": "delegate.settlement",
+          "service": "supervisor",
+          "kind": "internal",
+          "start_ms": 14.974,
+          "status": "OK",
+          "outcome": "ACCEPTED",
+          "duration_ms": 2.996
+        },
+        {
+          "trace_id": "c3f021aeede4531405d7935cdb86126e",
+          "span_id": "58856a734826ddd3",
+          "parent_span_id": "df32769a11e9f974",
+          "name": "GET /card",
+          "service": "settlement-specialist",
+          "kind": "client",
+          "start_ms": 15.008,
+          "status": "OK",
+          "http_status": 200,
+          "duration_ms": 1.757
+        },
+        {
+          "trace_id": "c3f021aeede4531405d7935cdb86126e",
+          "span_id": "8abb251df5765351",
+          "parent_span_id": "58856a734826ddd3",
+          "name": "GET /card",
+          "service": "settlement-specialist",
+          "kind": "server",
+          "start_ms": 16.361,
+          "status": "OK",
+          "http_status": 200,
+          "duration_ms": 0.178
+        },
+        {
+          "trace_id": "c3f021aeede4531405d7935cdb86126e",
+          "span_id": "b7f0db07d96fe98e",
+          "parent_span_id": "df32769a11e9f974",
+          "name": "POST /tasks",
+          "service": "settlement-specialist",
+          "kind": "client",
+          "start_ms": 16.831,
+          "status": "OK",
+          "http_status": 200,
+          "duration_ms": 1.095
+        },
+        {
+          "trace_id": "c3f021aeede4531405d7935cdb86126e",
+          "span_id": "df5b2b4838d908a5",
+          "parent_span_id": "b7f0db07d96fe98e",
+          "name": "POST /tasks",
+          "service": "settlement-specialist",
+          "kind": "server",
+          "start_ms": 17.577,
+          "status": "OK",
+          "http_status": 200,
+          "duration_ms": 0.178
+        },
+        {
+          "trace_id": "c3f021aeede4531405d7935cdb86126e",
+          "span_id": "875538433ecd2ff8",
+          "parent_span_id": "213291fa17f7e46d",
+          "name": "delegate.dispute",
+          "service": "supervisor",
+          "kind": "internal",
+          "start_ms": 17.979,
+          "status": "OK",
+          "outcome": "ACCEPTED",
+          "duration_ms": 2.476
+        },
+        {
+          "trace_id": "c3f021aeede4531405d7935cdb86126e",
+          "span_id": "54e7904338191517",
+          "parent_span_id": "875538433ecd2ff8",
+          "name": "GET /card",
+          "service": "dispute-specialist",
+          "kind": "client",
+          "start_ms": 18.007,
+          "status": "OK",
+          "http_status": 200,
+          "duration_ms": 1.414
+        },
+        {
+          "trace_id": "c3f021aeede4531405d7935cdb86126e",
+          "span_id": "b43f5c0f6734d3ac",
+          "parent_span_id": "54e7904338191517",
+          "name": "GET /card",
+          "service": "dispute-specialist",
+          "kind": "server",
+          "start_ms": 19.099,
+          "status": "OK",
+          "http_status": 200,
+          "duration_ms": 0.075
+        },
+        {
+          "trace_id": "c3f021aeede4531405d7935cdb86126e",
+          "span_id": "03ecdde249f3bb80",
+          "parent_span_id": "875538433ecd2ff8",
+          "name": "POST /tasks",
+          "service": "dispute-specialist",
+          "kind": "client",
+          "start_ms": 19.47,
+          "status": "OK",
+          "http_status": 200,
+          "duration_ms": 0.951
+        },
+        {
+          "trace_id": "c3f021aeede4531405d7935cdb86126e",
+          "span_id": "c0b9f898f4e64bc5",
+          "parent_span_id": "03ecdde249f3bb80",
+          "name": "POST /tasks",
+          "service": "dispute-specialist",
+          "kind": "server",
+          "start_ms": 20.16,
+          "status": "OK",
+          "http_status": 200,
+          "duration_ms": 0.11
+        },
+        {
+          "trace_id": "c3f021aeede4531405d7935cdb86126e",
+          "span_id": "d7cd5206955b7368",
+          "parent_span_id": "213291fa17f7e46d",
+          "name": "verify.independent_sources",
+          "service": "verifier",
+          "kind": "internal",
+          "start_ms": 20.523,
+          "status": "OK",
+          "outcome": "MATCHED",
+          "duration_ms": 2.348
+        },
+        {
+          "trace_id": "c3f021aeede4531405d7935cdb86126e",
+          "span_id": "3c9344cfa4cfa2e0",
+          "parent_span_id": "d7cd5206955b7368",
+          "name": "GET /records/:case",
+          "service": "ledger-system",
+          "kind": "client",
+          "start_ms": 20.602,
+          "status": "OK",
+          "http_status": 200,
+          "duration_ms": 1.306
+        },
+        {
+          "trace_id": "c3f021aeede4531405d7935cdb86126e",
+          "span_id": "1ded484f04c366bc",
+          "parent_span_id": "3c9344cfa4cfa2e0",
+          "name": "GET /records/:case",
+          "service": "ledger-system",
+          "kind": "server",
+          "start_ms": 21.464,
+          "status": "OK",
+          "http_status": 200,
+          "duration_ms": 0.25
+        },
+        {
+          "trace_id": "c3f021aeede4531405d7935cdb86126e",
+          "span_id": "1edbae003f94683c",
+          "parent_span_id": "d7cd5206955b7368",
+          "name": "GET /records/:case",
+          "service": "payment-rail",
+          "kind": "client",
+          "start_ms": 21.961,
+          "status": "OK",
+          "http_status": 200,
+          "duration_ms": 0.881
+        },
+        {
+          "trace_id": "c3f021aeede4531405d7935cdb86126e",
+          "span_id": "6eace81a9894d211",
+          "parent_span_id": "1edbae003f94683c",
+          "name": "GET /records/:case",
+          "service": "payment-rail",
+          "kind": "server",
+          "start_ms": 22.497,
+          "status": "OK",
+          "http_status": 200,
+          "duration_ms": 0.176
+        },
+        {
+          "trace_id": "c3f021aeede4531405d7935cdb86126e",
+          "span_id": "960017bbbaef2d26",
+          "parent_span_id": "213291fa17f7e46d",
+          "name": "decision.route",
+          "service": "supervisor",
+          "kind": "internal",
+          "start_ms": 22.881,
+          "status": "OK",
+          "outcome": "NO_ISSUE_FLAGGED",
+          "duration_ms": 0.001
+        }
+      ],
+      "evidence": {
+        "risk": {
+          "flags": []
+        },
+        "ledger": {
+          "gross": 10000000,
+          "refund": 0,
+          "currency": "INR"
+        },
+        "settlement": {
+          "fee": 250000,
+          "credits": [
+            9750000
+          ],
+          "status": "paid",
+          "currency": "INR"
+        },
+        "dispute": {
+          "status": "none"
+        }
+      },
+      "decision": {
+        "status": "NO_ISSUE_FLAGGED",
+        "reasons": [],
+        "expected_paise": 9750000,
+        "actual_paise": 9750000
+      },
+      "provenance": {
+        "status": "MATCHED",
+        "scope": "ledger_and_settlement_only",
+        "reference_mode": "separate_synthetic_http_snapshots",
+        "checks": [
+          {
+            "kind": "ledger",
+            "source": "ledger-system",
+            "status": "MATCH",
+            "agent_data": {
+              "gross": 10000000,
+              "refund": 0,
+              "currency": "INR"
+            },
+            "reference": {
+              "source": "ledger-system",
+              "record_id": "LED-P001",
+              "case_id": "P001",
+              "snapshot_id": "fixture-v1",
+              "data": {
+                "gross": 10000000,
+                "refund": 0,
+                "currency": "INR"
+              }
+            },
+            "reason": "Evidence agrees with pinned reference"
+          },
+          {
+            "kind": "settlement",
+            "source": "payment-rail",
+            "status": "MATCH",
+            "agent_data": {
+              "fee": 250000,
+              "credits": [
+                9750000
+              ],
+              "status": "paid",
+              "currency": "INR"
+            },
+            "reference": {
+              "source": "payment-rail",
+              "record_id": "RAIL-P001",
+              "case_id": "P001",
+              "snapshot_id": "fixture-v1",
+              "data": {
+                "fee": 250000,
+                "credits": [
+                  9750000
+                ],
+                "status": "paid",
+                "currency": "INR"
+              }
+            },
+            "reason": "Evidence agrees with pinned reference"
+          }
+        ]
+      }
+    },
+    {
+      "scenario": "mismatch",
+      "title": "Settlement mismatch",
+      "case_id": "P003",
+      "trace_id": "21b9f01147417a8d1e7b7276279403af",
+      "mode": "offline_synthetic_http_no_llm",
+      "summary": {
+        "duration_ms": 12.096,
+        "span_count": 22,
+        "http_calls": 8,
+        "http_errors": 0,
+        "slowest_service": "settlement-specialist",
+        "slowest_call_ms": 1.646,
+        "decision": "REVIEW_REQUIRED"
+      },
+      "spans": [
+        {
+          "trace_id": "21b9f01147417a8d1e7b7276279403af",
+          "span_id": "14010bb3344b99aa",
+          "parent_span_id": null,
+          "name": "payment.investigate",
+          "service": "supervisor",
+          "kind": "internal",
+          "start_ms": 0.012,
+          "status": "OK",
+          "outcome": "REVIEW_REQUIRED",
+          "duration_ms": 12.096
+        },
+        {
+          "trace_id": "21b9f01147417a8d1e7b7276279403af",
+          "span_id": "3c3ff3b16c7f92ca",
+          "parent_span_id": "14010bb3344b99aa",
+          "name": "delegate.risk",
+          "service": "supervisor",
+          "kind": "internal",
+          "start_ms": 0.041,
+          "status": "OK",
+          "outcome": "ACCEPTED",
+          "duration_ms": 3.287
+        },
+        {
+          "trace_id": "21b9f01147417a8d1e7b7276279403af",
+          "span_id": "730483d07d884c01",
+          "parent_span_id": "3c3ff3b16c7f92ca",
+          "name": "GET /card",
+          "service": "risk-specialist",
+          "kind": "client",
+          "start_ms": 0.126,
+          "status": "OK",
+          "http_status": 200,
+          "duration_ms": 1.434
+        },
+        {
+          "trace_id": "21b9f01147417a8d1e7b7276279403af",
+          "span_id": "cff5651b43e8a9fe",
+          "parent_span_id": "730483d07d884c01",
+          "name": "GET /card",
+          "service": "risk-specialist",
+          "kind": "server",
+          "start_ms": 1.18,
+          "status": "OK",
+          "http_status": 200,
+          "duration_ms": 0.149
+        },
+        {
+          "trace_id": "21b9f01147417a8d1e7b7276279403af",
+          "span_id": "ac4811475fc46a62",
+          "parent_span_id": "3c3ff3b16c7f92ca",
+          "name": "POST /tasks",
+          "service": "risk-specialist",
+          "kind": "client",
+          "start_ms": 1.917,
+          "status": "OK",
+          "http_status": 200,
+          "duration_ms": 1.371
+        },
+        {
+          "trace_id": "21b9f01147417a8d1e7b7276279403af",
+          "span_id": "797c83880d87b479",
+          "parent_span_id": "ac4811475fc46a62",
+          "name": "POST /tasks",
+          "service": "risk-specialist",
+          "kind": "server",
+          "start_ms": 2.824,
+          "status": "OK",
+          "http_status": 200,
+          "duration_ms": 0.184
+        },
+        {
+          "trace_id": "21b9f01147417a8d1e7b7276279403af",
+          "span_id": "ccb8687b2676f9fc",
+          "parent_span_id": "14010bb3344b99aa",
+          "name": "delegate.settlement",
+          "service": "supervisor",
+          "kind": "internal",
+          "start_ms": 3.338,
+          "status": "OK",
+          "outcome": "ACCEPTED",
+          "duration_ms": 2.953
+        },
+        {
+          "trace_id": "21b9f01147417a8d1e7b7276279403af",
+          "span_id": "5e319ecd9e92fe87",
+          "parent_span_id": "ccb8687b2676f9fc",
+          "name": "GET /card",
+          "service": "settlement-specialist",
+          "kind": "client",
+          "start_ms": 3.446,
+          "status": "OK",
+          "http_status": 200,
+          "duration_ms": 0.983
+        },
+        {
+          "trace_id": "21b9f01147417a8d1e7b7276279403af",
+          "span_id": "f381c109dd5ed2d9",
+          "parent_span_id": "5e319ecd9e92fe87",
+          "name": "GET /card",
+          "service": "settlement-specialist",
+          "kind": "server",
+          "start_ms": 4.162,
+          "status": "OK",
+          "http_status": 200,
+          "duration_ms": 0.095
+        },
+        {
+          "trace_id": "21b9f01147417a8d1e7b7276279403af",
+          "span_id": "bfe6b12ebaecc42d",
+          "parent_span_id": "ccb8687b2676f9fc",
+          "name": "POST /tasks",
+          "service": "settlement-specialist",
+          "kind": "client",
+          "start_ms": 4.571,
+          "status": "OK",
+          "http_status": 200,
+          "duration_ms": 1.646
+        },
+        {
+          "trace_id": "21b9f01147417a8d1e7b7276279403af",
+          "span_id": "24340a0eb13de7c4",
+          "parent_span_id": "bfe6b12ebaecc42d",
+          "name": "POST /tasks",
+          "service": "settlement-specialist",
+          "kind": "server",
+          "start_ms": 5.641,
+          "status": "OK",
+          "http_status": 200,
+          "duration_ms": 0.226
+        },
+        {
+          "trace_id": "21b9f01147417a8d1e7b7276279403af",
+          "span_id": "31e4245c0aca73b4",
+          "parent_span_id": "14010bb3344b99aa",
+          "name": "delegate.dispute",
+          "service": "supervisor",
+          "kind": "internal",
+          "start_ms": 6.301,
+          "status": "OK",
+          "outcome": "ACCEPTED",
+          "duration_ms": 2.599
+        },
+        {
+          "trace_id": "21b9f01147417a8d1e7b7276279403af",
+          "span_id": "3dbd1c14cf587454",
+          "parent_span_id": "31e4245c0aca73b4",
+          "name": "GET /card",
+          "service": "dispute-specialist",
+          "kind": "client",
+          "start_ms": 6.332,
+          "status": "OK",
+          "http_status": 200,
+          "duration_ms": 1.422
+        },
+        {
+          "trace_id": "21b9f01147417a8d1e7b7276279403af",
+          "span_id": "679ee395909f7eb5",
+          "parent_span_id": "3dbd1c14cf587454",
+          "name": "GET /card",
+          "service": "dispute-specialist",
+          "kind": "server",
+          "start_ms": 7.261,
+          "status": "OK",
+          "http_status": 200,
+          "duration_ms": 0.283
+        },
+        {
+          "trace_id": "21b9f01147417a8d1e7b7276279403af",
+          "span_id": "85b75e0685bc250f",
+          "parent_span_id": "31e4245c0aca73b4",
+          "name": "POST /tasks",
+          "service": "dispute-specialist",
+          "kind": "client",
+          "start_ms": 7.801,
+          "status": "OK",
+          "http_status": 200,
+          "duration_ms": 1.069
+        },
+        {
+          "trace_id": "21b9f01147417a8d1e7b7276279403af",
+          "span_id": "3ebef9eb296d81e6",
+          "parent_span_id": "85b75e0685bc250f",
+          "name": "POST /tasks",
+          "service": "dispute-specialist",
+          "kind": "server",
+          "start_ms": 8.488,
+          "status": "OK",
+          "http_status": 200,
+          "duration_ms": 0.185
+        },
+        {
+          "trace_id": "21b9f01147417a8d1e7b7276279403af",
+          "span_id": "8a9428c041e8c23f",
+          "parent_span_id": "14010bb3344b99aa",
+          "name": "verify.independent_sources",
+          "service": "verifier",
+          "kind": "internal",
+          "start_ms": 8.928,
+          "status": "OK",
+          "outcome": "MATCHED",
+          "duration_ms": 3.057
+        },
+        {
+          "trace_id": "21b9f01147417a8d1e7b7276279403af",
+          "span_id": "a540e93f802a7dc5",
+          "parent_span_id": "8a9428c041e8c23f",
+          "name": "GET /records/:case",
+          "service": "ledger-system",
+          "kind": "client",
+          "start_ms": 8.965,
+          "status": "OK",
+          "http_status": 200,
+          "duration_ms": 1.605
+        },
+        {
+          "trace_id": "21b9f01147417a8d1e7b7276279403af",
+          "span_id": "81bb6f80a1b7fc2b",
+          "parent_span_id": "a540e93f802a7dc5",
+          "name": "GET /records/:case",
+          "service": "ledger-system",
+          "kind": "server",
+          "start_ms": 10.109,
+          "status": "OK",
+          "http_status": 200,
+          "duration_ms": 0.098
+        },
+        {
+          "trace_id": "21b9f01147417a8d1e7b7276279403af",
+          "span_id": "24d65d7527ffa75b",
+          "parent_span_id": "8a9428c041e8c23f",
+          "name": "GET /records/:case",
+          "service": "payment-rail",
+          "kind": "client",
+          "start_ms": 10.62,
+          "status": "OK",
+          "http_status": 200,
+          "duration_ms": 1.342
+        },
+        {
+          "trace_id": "21b9f01147417a8d1e7b7276279403af",
+          "span_id": "2181a547e0dbc558",
+          "parent_span_id": "24d65d7527ffa75b",
+          "name": "GET /records/:case",
+          "service": "payment-rail",
+          "kind": "server",
+          "start_ms": 11.578,
+          "status": "OK",
+          "http_status": 200,
+          "duration_ms": 0.306
+        },
+        {
+          "trace_id": "21b9f01147417a8d1e7b7276279403af",
+          "span_id": "2473a9e97fcb597f",
+          "parent_span_id": "14010bb3344b99aa",
+          "name": "decision.route",
+          "service": "supervisor",
+          "kind": "internal",
+          "start_ms": 11.993,
+          "status": "OK",
+          "outcome": "REVIEW_REQUIRED",
+          "duration_ms": 0.032
+        }
+      ],
+      "evidence": {
+        "risk": {
+          "flags": []
+        },
+        "ledger": {
+          "gross": 10000000,
+          "refund": 0,
+          "currency": "INR"
+        },
+        "settlement": {
+          "fee": 250000,
+          "credits": [
+            9700000
+          ],
+          "status": "paid",
+          "currency": "INR"
+        },
+        "dispute": {
+          "status": "none"
+        }
+      },
+      "decision": {
+        "status": "REVIEW_REQUIRED",
+        "reasons": [
+          "Amount mismatch"
+        ],
+        "expected_paise": 9750000,
+        "actual_paise": 9700000
+      },
+      "provenance": {
+        "status": "MATCHED",
+        "scope": "ledger_and_settlement_only",
+        "reference_mode": "separate_synthetic_http_snapshots",
+        "checks": [
+          {
+            "kind": "ledger",
+            "source": "ledger-system",
+            "status": "MATCH",
+            "agent_data": {
+              "gross": 10000000,
+              "refund": 0,
+              "currency": "INR"
+            },
+            "reference": {
+              "source": "ledger-system",
+              "record_id": "LED-P003",
+              "case_id": "P003",
+              "snapshot_id": "fixture-v1",
+              "data": {
+                "gross": 10000000,
+                "refund": 0,
+                "currency": "INR"
+              }
+            },
+            "reason": "Evidence agrees with pinned reference"
+          },
+          {
+            "kind": "settlement",
+            "source": "payment-rail",
+            "status": "MATCH",
+            "agent_data": {
+              "fee": 250000,
+              "credits": [
+                9700000
+              ],
+              "status": "paid",
+              "currency": "INR"
+            },
+            "reference": {
+              "source": "payment-rail",
+              "record_id": "RAIL-P003",
+              "case_id": "P003",
+              "snapshot_id": "fixture-v1",
+              "data": {
+                "fee": 250000,
+                "credits": [
+                  9700000
+                ],
+                "status": "paid",
+                "currency": "INR"
+              }
+            },
+            "reason": "Evidence agrees with pinned reference"
+          }
+        ]
+      }
+    },
+    {
+      "scenario": "slow_rail",
+      "title": "Slow payment rail",
+      "case_id": "P001",
+      "trace_id": "0aaec32e0d39ebd3c6eafa1b8dc1704c",
+      "mode": "offline_synthetic_http_no_llm",
+      "summary": {
+        "duration_ms": 263.523,
+        "span_count": 22,
+        "http_calls": 8,
+        "http_errors": 0,
+        "slowest_service": "payment-rail",
+        "slowest_call_ms": 251.509,
+        "decision": "NO_ISSUE_FLAGGED"
+      },
+      "spans": [
+        {
+          "trace_id": "0aaec32e0d39ebd3c6eafa1b8dc1704c",
+          "span_id": "cb5185c24e789bd0",
+          "parent_span_id": null,
+          "name": "payment.investigate",
+          "service": "supervisor",
+          "kind": "internal",
+          "start_ms": 0.01,
+          "status": "OK",
+          "outcome": "NO_ISSUE_FLAGGED",
+          "duration_ms": 263.523
+        },
+        {
+          "trace_id": "0aaec32e0d39ebd3c6eafa1b8dc1704c",
+          "span_id": "18bee64fe3b2990d",
+          "parent_span_id": "cb5185c24e789bd0",
+          "name": "delegate.risk",
+          "service": "supervisor",
+          "kind": "internal",
+          "start_ms": 0.032,
+          "status": "OK",
+          "outcome": "ACCEPTED",
+          "duration_ms": 5.357
+        },
+        {
+          "trace_id": "0aaec32e0d39ebd3c6eafa1b8dc1704c",
+          "span_id": "79d496a09d9fe936",
+          "parent_span_id": "18bee64fe3b2990d",
+          "name": "GET /card",
+          "service": "risk-specialist",
+          "kind": "client",
+          "start_ms": 0.088,
+          "status": "OK",
+          "http_status": 200,
+          "duration_ms": 1.87
+        },
+        {
+          "trace_id": "0aaec32e0d39ebd3c6eafa1b8dc1704c",
+          "span_id": "093bf598ee9257da",
+          "parent_span_id": "79d496a09d9fe936",
+          "name": "GET /card",
+          "service": "risk-specialist",
+          "kind": "server",
+          "start_ms": 1.633,
+          "status": "OK",
+          "http_status": 200,
+          "duration_ms": 0.123
+        },
+        {
+          "trace_id": "0aaec32e0d39ebd3c6eafa1b8dc1704c",
+          "span_id": "9db1777f0ebc8de8",
+          "parent_span_id": "18bee64fe3b2990d",
+          "name": "POST /tasks",
+          "service": "risk-specialist",
+          "kind": "client",
+          "start_ms": 2.01,
+          "status": "OK",
+          "http_status": 200,
+          "duration_ms": 3.341
+        },
+        {
+          "trace_id": "0aaec32e0d39ebd3c6eafa1b8dc1704c",
+          "span_id": "44c9f5a00d55f65b",
+          "parent_span_id": "9db1777f0ebc8de8",
+          "name": "POST /tasks",
+          "service": "risk-specialist",
+          "kind": "server",
+          "start_ms": 2.676,
+          "status": "OK",
+          "http_status": 200,
+          "duration_ms": 0.154
+        },
+        {
+          "trace_id": "0aaec32e0d39ebd3c6eafa1b8dc1704c",
+          "span_id": "4632af0cf7fb7fea",
+          "parent_span_id": "cb5185c24e789bd0",
+          "name": "delegate.settlement",
+          "service": "supervisor",
+          "kind": "internal",
+          "start_ms": 5.398,
+          "status": "OK",
+          "outcome": "ACCEPTED",
+          "duration_ms": 1.892
+        },
+        {
+          "trace_id": "0aaec32e0d39ebd3c6eafa1b8dc1704c",
+          "span_id": "1f0394f499609c6a",
+          "parent_span_id": "4632af0cf7fb7fea",
+          "name": "GET /card",
+          "service": "settlement-specialist",
+          "kind": "client",
+          "start_ms": 5.426,
+          "status": "OK",
+          "http_status": 200,
+          "duration_ms": 0.81
+        },
+        {
+          "trace_id": "0aaec32e0d39ebd3c6eafa1b8dc1704c",
+          "span_id": "5d307df2fb5b6e7a",
+          "parent_span_id": "1f0394f499609c6a",
+          "name": "GET /card",
+          "service": "settlement-specialist",
+          "kind": "server",
+          "start_ms": 5.888,
+          "status": "OK",
+          "http_status": 200,
+          "duration_ms": 0.146
+        },
+        {
+          "trace_id": "0aaec32e0d39ebd3c6eafa1b8dc1704c",
+          "span_id": "a4b5796c1e95a282",
+          "parent_span_id": "4632af0cf7fb7fea",
+          "name": "POST /tasks",
+          "service": "settlement-specialist",
+          "kind": "client",
+          "start_ms": 6.279,
+          "status": "OK",
+          "http_status": 200,
+          "duration_ms": 0.97
+        },
+        {
+          "trace_id": "0aaec32e0d39ebd3c6eafa1b8dc1704c",
+          "span_id": "71ceeba9ab4e3a08",
+          "parent_span_id": "a4b5796c1e95a282",
+          "name": "POST /tasks",
+          "service": "settlement-specialist",
+          "kind": "server",
+          "start_ms": 6.817,
+          "status": "OK",
+          "http_status": 200,
+          "duration_ms": 0.193
+        },
+        {
+          "trace_id": "0aaec32e0d39ebd3c6eafa1b8dc1704c",
+          "span_id": "0e388f7ff10deabb",
+          "parent_span_id": "cb5185c24e789bd0",
+          "name": "delegate.dispute",
+          "service": "supervisor",
+          "kind": "internal",
+          "start_ms": 7.299,
+          "status": "OK",
+          "outcome": "ACCEPTED",
+          "duration_ms": 1.635
+        },
+        {
+          "trace_id": "0aaec32e0d39ebd3c6eafa1b8dc1704c",
+          "span_id": "0f1e5e21966ff0bf",
+          "parent_span_id": "0e388f7ff10deabb",
+          "name": "GET /card",
+          "service": "dispute-specialist",
+          "kind": "client",
+          "start_ms": 7.325,
+          "status": "OK",
+          "http_status": 200,
+          "duration_ms": 0.885
+        },
+        {
+          "trace_id": "0aaec32e0d39ebd3c6eafa1b8dc1704c",
+          "span_id": "96d62f551afb9173",
+          "parent_span_id": "0f1e5e21966ff0bf",
+          "name": "GET /card",
+          "service": "dispute-specialist",
+          "kind": "server",
+          "start_ms": 7.999,
+          "status": "OK",
+          "http_status": 200,
+          "duration_ms": 0.053
+        },
+        {
+          "trace_id": "0aaec32e0d39ebd3c6eafa1b8dc1704c",
+          "span_id": "f1cf5ae3d789bbfa",
+          "parent_span_id": "0e388f7ff10deabb",
+          "name": "POST /tasks",
+          "service": "dispute-specialist",
+          "kind": "client",
+          "start_ms": 8.254,
+          "status": "OK",
+          "http_status": 200,
+          "duration_ms": 0.656
+        },
+        {
+          "trace_id": "0aaec32e0d39ebd3c6eafa1b8dc1704c",
+          "span_id": "1dce4e9f47c0d965",
+          "parent_span_id": "f1cf5ae3d789bbfa",
+          "name": "POST /tasks",
+          "service": "dispute-specialist",
+          "kind": "server",
+          "start_ms": 8.674,
+          "status": "OK",
+          "http_status": 200,
+          "duration_ms": 0.106
+        },
+        {
+          "trace_id": "0aaec32e0d39ebd3c6eafa1b8dc1704c",
+          "span_id": "947cf48c85428152",
+          "parent_span_id": "cb5185c24e789bd0",
+          "name": "verify.independent_sources",
+          "service": "verifier",
+          "kind": "internal",
+          "start_ms": 8.957,
+          "status": "OK",
+          "outcome": "MATCHED",
+          "duration_ms": 254.552
+        },
+        {
+          "trace_id": "0aaec32e0d39ebd3c6eafa1b8dc1704c",
+          "span_id": "9512a90b9cd07631",
+          "parent_span_id": "947cf48c85428152",
+          "name": "GET /records/:case",
+          "service": "ledger-system",
+          "kind": "client",
+          "start_ms": 9.017,
+          "status": "OK",
+          "http_status": 200,
+          "duration_ms": 2.902
+        },
+        {
+          "trace_id": "0aaec32e0d39ebd3c6eafa1b8dc1704c",
+          "span_id": "d1fd81879d1bb1f6",
+          "parent_span_id": "9512a90b9cd07631",
+          "name": "GET /records/:case",
+          "service": "ledger-system",
+          "kind": "server",
+          "start_ms": 11.728,
+          "status": "OK",
+          "http_status": 200,
+          "duration_ms": 0.068
+        },
+        {
+          "trace_id": "0aaec32e0d39ebd3c6eafa1b8dc1704c",
+          "span_id": "3583b20cae754131",
+          "parent_span_id": "947cf48c85428152",
+          "name": "GET /records/:case",
+          "service": "payment-rail",
+          "kind": "client",
+          "start_ms": 11.963,
+          "status": "OK",
+          "http_status": 200,
+          "duration_ms": 251.509
+        },
+        {
+          "trace_id": "0aaec32e0d39ebd3c6eafa1b8dc1704c",
+          "span_id": "1d56a999a34fb0cc",
+          "parent_span_id": "3583b20cae754131",
+          "name": "GET /records/:case",
+          "service": "payment-rail",
+          "kind": "server",
+          "start_ms": 12.717,
+          "status": "OK",
+          "http_status": 200,
+          "duration_ms": 250.379
+        },
+        {
+          "trace_id": "0aaec32e0d39ebd3c6eafa1b8dc1704c",
+          "span_id": "64536592cc67572c",
+          "parent_span_id": "cb5185c24e789bd0",
+          "name": "decision.route",
+          "service": "supervisor",
+          "kind": "internal",
+          "start_ms": 263.528,
+          "status": "OK",
+          "outcome": "NO_ISSUE_FLAGGED",
+          "duration_ms": 0.002
+        }
+      ],
+      "evidence": {
+        "risk": {
+          "flags": []
+        },
+        "ledger": {
+          "gross": 10000000,
+          "refund": 0,
+          "currency": "INR"
+        },
+        "settlement": {
+          "fee": 250000,
+          "credits": [
+            9750000
+          ],
+          "status": "paid",
+          "currency": "INR"
+        },
+        "dispute": {
+          "status": "none"
+        }
+      },
+      "decision": {
+        "status": "NO_ISSUE_FLAGGED",
+        "reasons": [],
+        "expected_paise": 9750000,
+        "actual_paise": 9750000
+      },
+      "provenance": {
+        "status": "MATCHED",
+        "scope": "ledger_and_settlement_only",
+        "reference_mode": "separate_synthetic_http_snapshots",
+        "checks": [
+          {
+            "kind": "ledger",
+            "source": "ledger-system",
+            "status": "MATCH",
+            "agent_data": {
+              "gross": 10000000,
+              "refund": 0,
+              "currency": "INR"
+            },
+            "reference": {
+              "source": "ledger-system",
+              "record_id": "LED-P001",
+              "case_id": "P001",
+              "snapshot_id": "fixture-v1",
+              "data": {
+                "gross": 10000000,
+                "refund": 0,
+                "currency": "INR"
+              }
+            },
+            "reason": "Evidence agrees with pinned reference"
+          },
+          {
+            "kind": "settlement",
+            "source": "payment-rail",
+            "status": "MATCH",
+            "agent_data": {
+              "fee": 250000,
+              "credits": [
+                9750000
+              ],
+              "status": "paid",
+              "currency": "INR"
+            },
+            "reference": {
+              "source": "payment-rail",
+              "record_id": "RAIL-P001",
+              "case_id": "P001",
+              "snapshot_id": "fixture-v1",
+              "data": {
+                "fee": 250000,
+                "credits": [
+                  9750000
+                ],
+                "status": "paid",
+                "currency": "INR"
+              }
+            },
+            "reason": "Evidence agrees with pinned reference"
+          }
+        ]
+      }
+    },
+    {
+      "scenario": "rail_outage",
+      "title": "Rail unavailable",
+      "case_id": "P001",
+      "trace_id": "5c0eecd726021409c28a003afb4d0acb",
+      "mode": "offline_synthetic_http_no_llm",
+      "summary": {
+        "duration_ms": 9.045,
+        "span_count": 22,
+        "http_calls": 8,
+        "http_errors": 1,
+        "slowest_service": "risk-specialist",
+        "slowest_call_ms": 1.367,
+        "decision": "REVIEW_REQUIRED"
+      },
+      "spans": [
+        {
+          "trace_id": "5c0eecd726021409c28a003afb4d0acb",
+          "span_id": "e500c1b3261ca498",
+          "parent_span_id": null,
+          "name": "payment.investigate",
+          "service": "supervisor",
+          "kind": "internal",
+          "start_ms": 0.008,
+          "status": "OK",
+          "outcome": "REVIEW_REQUIRED",
+          "duration_ms": 9.045
+        },
+        {
+          "trace_id": "5c0eecd726021409c28a003afb4d0acb",
+          "span_id": "a7adba2169c86f90",
+          "parent_span_id": "e500c1b3261ca498",
+          "name": "delegate.risk",
+          "service": "supervisor",
+          "kind": "internal",
+          "start_ms": 0.031,
+          "status": "OK",
+          "outcome": "ACCEPTED",
+          "duration_ms": 2.381
+        },
+        {
+          "trace_id": "5c0eecd726021409c28a003afb4d0acb",
+          "span_id": "7337c5bdf13ad2e7",
+          "parent_span_id": "a7adba2169c86f90",
+          "name": "GET /card",
+          "service": "risk-specialist",
+          "kind": "client",
+          "start_ms": 0.124,
+          "status": "OK",
+          "http_status": 200,
+          "duration_ms": 1.367
+        },
+        {
+          "trace_id": "5c0eecd726021409c28a003afb4d0acb",
+          "span_id": "2e1cdb0ddc730e24",
+          "parent_span_id": "7337c5bdf13ad2e7",
+          "name": "GET /card",
+          "service": "risk-specialist",
+          "kind": "server",
+          "start_ms": 1.139,
+          "status": "OK",
+          "http_status": 200,
+          "duration_ms": 0.155
+        },
+        {
+          "trace_id": "5c0eecd726021409c28a003afb4d0acb",
+          "span_id": "f8eaff8238e2c354",
+          "parent_span_id": "a7adba2169c86f90",
+          "name": "POST /tasks",
+          "service": "risk-specialist",
+          "kind": "client",
+          "start_ms": 1.539,
+          "status": "OK",
+          "http_status": 200,
+          "duration_ms": 0.838
+        },
+        {
+          "trace_id": "5c0eecd726021409c28a003afb4d0acb",
+          "span_id": "47b11b0a240b2134",
+          "parent_span_id": "f8eaff8238e2c354",
+          "name": "POST /tasks",
+          "service": "risk-specialist",
+          "kind": "server",
+          "start_ms": 2.036,
+          "status": "OK",
+          "http_status": 200,
+          "duration_ms": 0.245
+        },
+        {
+          "trace_id": "5c0eecd726021409c28a003afb4d0acb",
+          "span_id": "1d74a0baab198610",
+          "parent_span_id": "e500c1b3261ca498",
+          "name": "delegate.settlement",
+          "service": "supervisor",
+          "kind": "internal",
+          "start_ms": 2.42,
+          "status": "OK",
+          "outcome": "ACCEPTED",
+          "duration_ms": 2.404
+        },
+        {
+          "trace_id": "5c0eecd726021409c28a003afb4d0acb",
+          "span_id": "18da2abf57f04309",
+          "parent_span_id": "1d74a0baab198610",
+          "name": "GET /card",
+          "service": "settlement-specialist",
+          "kind": "client",
+          "start_ms": 2.446,
+          "status": "OK",
+          "http_status": 200,
+          "duration_ms": 0.66
+        },
+        {
+          "trace_id": "5c0eecd726021409c28a003afb4d0acb",
+          "span_id": "5988f1097d669f2d",
+          "parent_span_id": "18da2abf57f04309",
+          "name": "GET /card",
+          "service": "settlement-specialist",
+          "kind": "server",
+          "start_ms": 2.884,
+          "status": "OK",
+          "http_status": 200,
+          "duration_ms": 0.09
+        },
+        {
+          "trace_id": "5c0eecd726021409c28a003afb4d0acb",
+          "span_id": "2cfdf58a2b278017",
+          "parent_span_id": "1d74a0baab198610",
+          "name": "POST /tasks",
+          "service": "settlement-specialist",
+          "kind": "client",
+          "start_ms": 3.474,
+          "status": "OK",
+          "http_status": 200,
+          "duration_ms": 1.312
+        },
+        {
+          "trace_id": "5c0eecd726021409c28a003afb4d0acb",
+          "span_id": "b6e03f110335bdff",
+          "parent_span_id": "2cfdf58a2b278017",
+          "name": "POST /tasks",
+          "service": "settlement-specialist",
+          "kind": "server",
+          "start_ms": 4.312,
+          "status": "OK",
+          "http_status": 200,
+          "duration_ms": 0.382
+        },
+        {
+          "trace_id": "5c0eecd726021409c28a003afb4d0acb",
+          "span_id": "b99a25c45a968d5e",
+          "parent_span_id": "e500c1b3261ca498",
+          "name": "delegate.dispute",
+          "service": "supervisor",
+          "kind": "internal",
+          "start_ms": 4.833,
+          "status": "OK",
+          "outcome": "ACCEPTED",
+          "duration_ms": 2.287
+        },
+        {
+          "trace_id": "5c0eecd726021409c28a003afb4d0acb",
+          "span_id": "d6bb30f21ae83140",
+          "parent_span_id": "b99a25c45a968d5e",
+          "name": "GET /card",
+          "service": "dispute-specialist",
+          "kind": "client",
+          "start_ms": 4.86,
+          "status": "OK",
+          "http_status": 200,
+          "duration_ms": 1.33
+        },
+        {
+          "trace_id": "5c0eecd726021409c28a003afb4d0acb",
+          "span_id": "0ac5184e5dadae3c",
+          "parent_span_id": "d6bb30f21ae83140",
+          "name": "GET /card",
+          "service": "dispute-specialist",
+          "kind": "server",
+          "start_ms": 5.911,
+          "status": "OK",
+          "http_status": 200,
+          "duration_ms": 0.093
+        },
+        {
+          "trace_id": "5c0eecd726021409c28a003afb4d0acb",
+          "span_id": "96f1ab98fdaaf68c",
+          "parent_span_id": "b99a25c45a968d5e",
+          "name": "POST /tasks",
+          "service": "dispute-specialist",
+          "kind": "client",
+          "start_ms": 6.24,
+          "status": "OK",
+          "http_status": 200,
+          "duration_ms": 0.851
+        },
+        {
+          "trace_id": "5c0eecd726021409c28a003afb4d0acb",
+          "span_id": "877da84382cac403",
+          "parent_span_id": "96f1ab98fdaaf68c",
+          "name": "POST /tasks",
+          "service": "dispute-specialist",
+          "kind": "server",
+          "start_ms": 6.796,
+          "status": "OK",
+          "http_status": 200,
+          "duration_ms": 0.109
+        },
+        {
+          "trace_id": "5c0eecd726021409c28a003afb4d0acb",
+          "span_id": "b468ffe0a435d0ee",
+          "parent_span_id": "e500c1b3261ca498",
+          "name": "verify.independent_sources",
+          "service": "verifier",
+          "kind": "internal",
+          "start_ms": 7.162,
+          "status": "OK",
+          "outcome": "NOT_VERIFIED",
+          "duration_ms": 1.879
+        },
+        {
+          "trace_id": "5c0eecd726021409c28a003afb4d0acb",
+          "span_id": "6a19e8b2ae0acfb5",
+          "parent_span_id": "b468ffe0a435d0ee",
+          "name": "GET /records/:case",
+          "service": "ledger-system",
+          "kind": "client",
+          "start_ms": 7.219,
+          "status": "OK",
+          "http_status": 200,
+          "duration_ms": 0.974
+        },
+        {
+          "trace_id": "5c0eecd726021409c28a003afb4d0acb",
+          "span_id": "1c051a8660aa2b1c",
+          "parent_span_id": "6a19e8b2ae0acfb5",
+          "name": "GET /records/:case",
+          "service": "ledger-system",
+          "kind": "server",
+          "start_ms": 7.967,
+          "status": "OK",
+          "http_status": 200,
+          "duration_ms": 0.066
+        },
+        {
+          "trace_id": "5c0eecd726021409c28a003afb4d0acb",
+          "span_id": "f1e0aa8516f5a582",
+          "parent_span_id": "b468ffe0a435d0ee",
+          "name": "GET /records/:case",
+          "service": "payment-rail",
+          "kind": "client",
+          "start_ms": 8.238,
+          "status": "ERROR",
+          "http_status": 503,
+          "error_type": "HTTPError",
+          "duration_ms": 0.756
+        },
+        {
+          "trace_id": "5c0eecd726021409c28a003afb4d0acb",
+          "span_id": "7c1a609be515a09c",
+          "parent_span_id": "f1e0aa8516f5a582",
+          "name": "GET /records/:case",
+          "service": "payment-rail",
+          "kind": "server",
+          "start_ms": 8.793,
+          "status": "ERROR",
+          "http_status": 503,
+          "duration_ms": 0.051
+        },
+        {
+          "trace_id": "5c0eecd726021409c28a003afb4d0acb",
+          "span_id": "f1c97867ee4c2397",
+          "parent_span_id": "e500c1b3261ca498",
+          "name": "decision.route",
+          "service": "supervisor",
+          "kind": "internal",
+          "start_ms": 9.049,
+          "status": "OK",
+          "outcome": "REVIEW_REQUIRED",
+          "duration_ms": 0.001
+        }
+      ],
+      "evidence": {
+        "risk": {
+          "flags": []
+        },
+        "ledger": {
+          "gross": 10000000,
+          "refund": 0,
+          "currency": "INR"
+        },
+        "settlement": {
+          "fee": 250000,
+          "credits": [
+            9750000
+          ],
+          "status": "paid",
+          "currency": "INR"
+        },
+        "dispute": {
+          "status": "none"
+        }
+      },
+      "decision": {
+        "status": "REVIEW_REQUIRED",
+        "reasons": [
+          "Source settlement: UNVERIFIED — Reference unavailable or invalid (HTTPError)"
+        ],
+        "expected_paise": 9750000,
+        "actual_paise": 9750000
+      },
+      "provenance": {
+        "status": "NOT_VERIFIED",
+        "scope": "ledger_and_settlement_only",
+        "reference_mode": "separate_synthetic_http_snapshots",
+        "checks": [
+          {
+            "kind": "ledger",
+            "source": "ledger-system",
+            "status": "MATCH",
+            "agent_data": {
+              "gross": 10000000,
+              "refund": 0,
+              "currency": "INR"
+            },
+            "reference": {
+              "source": "ledger-system",
+              "record_id": "LED-P001",
+              "case_id": "P001",
+              "snapshot_id": "fixture-v1",
+              "data": {
+                "gross": 10000000,
+                "refund": 0,
+                "currency": "INR"
+              }
+            },
+            "reason": "Evidence agrees with pinned reference"
+          },
+          {
+            "kind": "settlement",
+            "source": "payment-rail",
+            "status": "UNVERIFIED",
+            "agent_data": {
+              "fee": 250000,
+              "credits": [
+                9750000
+              ],
+              "status": "paid",
+              "currency": "INR"
+            },
+            "reference": null,
+            "reason": "Reference unavailable or invalid (HTTPError)"
+          }
+        ]
+      }
+    },
+    {
+      "scenario": "risk_outage",
+      "title": "Risk service unavailable",
+      "case_id": "P001",
+      "trace_id": "63c1d0079c83a023129936490fd5d05f",
+      "mode": "offline_synthetic_http_no_llm",
+      "summary": {
+        "duration_ms": 8.958,
+        "span_count": 22,
+        "http_calls": 8,
+        "http_errors": 1,
+        "slowest_service": "settlement-specialist",
+        "slowest_call_ms": 1.531,
+        "decision": "REVIEW_REQUIRED"
+      },
+      "spans": [
+        {
+          "trace_id": "63c1d0079c83a023129936490fd5d05f",
+          "span_id": "13c830f22071cfca",
+          "parent_span_id": null,
+          "name": "payment.investigate",
+          "service": "supervisor",
+          "kind": "internal",
+          "start_ms": 0.009,
+          "status": "OK",
+          "outcome": "REVIEW_REQUIRED",
+          "duration_ms": 8.958
+        },
+        {
+          "trace_id": "63c1d0079c83a023129936490fd5d05f",
+          "span_id": "16793345c5d019bd",
+          "parent_span_id": "13c830f22071cfca",
+          "name": "delegate.risk",
+          "service": "supervisor",
+          "kind": "internal",
+          "start_ms": 0.031,
+          "status": "ERROR",
+          "outcome": "MISSING_OR_REJECTED",
+          "duration_ms": 2.825
+        },
+        {
+          "trace_id": "63c1d0079c83a023129936490fd5d05f",
+          "span_id": "18ab1d983ff0249e",
+          "parent_span_id": "16793345c5d019bd",
+          "name": "GET /card",
+          "service": "risk-specialist",
+          "kind": "client",
+          "start_ms": 0.102,
+          "status": "OK",
+          "http_status": 200,
+          "duration_ms": 1.493
+        },
+        {
+          "trace_id": "63c1d0079c83a023129936490fd5d05f",
+          "span_id": "3a38dc962b07b263",
+          "parent_span_id": "18ab1d983ff0249e",
+          "name": "GET /card",
+          "service": "risk-specialist",
+          "kind": "server",
+          "start_ms": 1.157,
+          "status": "OK",
+          "http_status": 200,
+          "duration_ms": 0.121
+        },
+        {
+          "trace_id": "63c1d0079c83a023129936490fd5d05f",
+          "span_id": "9dd69e35f1aa585e",
+          "parent_span_id": "16793345c5d019bd",
+          "name": "POST /tasks",
+          "service": "risk-specialist",
+          "kind": "client",
+          "start_ms": 1.646,
+          "status": "ERROR",
+          "http_status": 503,
+          "error_type": "HTTPError",
+          "duration_ms": 1.119
+        },
+        {
+          "trace_id": "63c1d0079c83a023129936490fd5d05f",
+          "span_id": "dfcaa9a2b37c6d69",
+          "parent_span_id": "9dd69e35f1aa585e",
+          "name": "POST /tasks",
+          "service": "risk-specialist",
+          "kind": "server",
+          "start_ms": 2.523,
+          "status": "ERROR",
+          "http_status": 503,
+          "duration_ms": 0.127
+        },
+        {
+          "trace_id": "63c1d0079c83a023129936490fd5d05f",
+          "span_id": "b6f1e4da2fc3c2f2",
+          "parent_span_id": "13c830f22071cfca",
+          "name": "delegate.settlement",
+          "service": "supervisor",
+          "kind": "internal",
+          "start_ms": 2.867,
+          "status": "OK",
+          "outcome": "ACCEPTED",
+          "duration_ms": 2.442
+        },
+        {
+          "trace_id": "63c1d0079c83a023129936490fd5d05f",
+          "span_id": "d95f35accc1e2a49",
+          "parent_span_id": "b6f1e4da2fc3c2f2",
+          "name": "GET /card",
+          "service": "settlement-specialist",
+          "kind": "client",
+          "start_ms": 2.893,
+          "status": "OK",
+          "http_status": 200,
+          "duration_ms": 1.531
+        },
+        {
+          "trace_id": "63c1d0079c83a023129936490fd5d05f",
+          "span_id": "8b772723a99be5f1",
+          "parent_span_id": "d95f35accc1e2a49",
+          "name": "GET /card",
+          "service": "settlement-specialist",
+          "kind": "server",
+          "start_ms": 4.09,
+          "status": "OK",
+          "http_status": 200,
+          "duration_ms": 0.554
+        },
+        {
+          "trace_id": "63c1d0079c83a023129936490fd5d05f",
+          "span_id": "5a4e3f196c9f0e7d",
+          "parent_span_id": "b6f1e4da2fc3c2f2",
+          "name": "POST /tasks",
+          "service": "settlement-specialist",
+          "kind": "client",
+          "start_ms": 4.476,
+          "status": "OK",
+          "http_status": 200,
+          "duration_ms": 0.794
+        },
+        {
+          "trace_id": "63c1d0079c83a023129936490fd5d05f",
+          "span_id": "81eb77c610f92ede",
+          "parent_span_id": "5a4e3f196c9f0e7d",
+          "name": "POST /tasks",
+          "service": "settlement-specialist",
+          "kind": "server",
+          "start_ms": 4.992,
+          "status": "OK",
+          "http_status": 200,
+          "duration_ms": 0.48
+        },
+        {
+          "trace_id": "63c1d0079c83a023129936490fd5d05f",
+          "span_id": "e7f5b5d35bd225a6",
+          "parent_span_id": "13c830f22071cfca",
+          "name": "delegate.dispute",
+          "service": "supervisor",
+          "kind": "internal",
+          "start_ms": 5.327,
+          "status": "OK",
+          "outcome": "ACCEPTED",
+          "duration_ms": 1.822
+        },
+        {
+          "trace_id": "63c1d0079c83a023129936490fd5d05f",
+          "span_id": "8fd9514a07b54fbf",
+          "parent_span_id": "e7f5b5d35bd225a6",
+          "name": "GET /card",
+          "service": "dispute-specialist",
+          "kind": "client",
+          "start_ms": 5.355,
+          "status": "OK",
+          "http_status": 200,
+          "duration_ms": 0.972
+        },
+        {
+          "trace_id": "63c1d0079c83a023129936490fd5d05f",
+          "span_id": "5377fa3754c19826",
+          "parent_span_id": "8fd9514a07b54fbf",
+          "name": "GET /card",
+          "service": "dispute-specialist",
+          "kind": "server",
+          "start_ms": 6.102,
+          "status": "OK",
+          "http_status": 200,
+          "duration_ms": 0.066
+        },
+        {
+          "trace_id": "63c1d0079c83a023129936490fd5d05f",
+          "span_id": "e4e149dee2ca16e0",
+          "parent_span_id": "e7f5b5d35bd225a6",
+          "name": "POST /tasks",
+          "service": "dispute-specialist",
+          "kind": "client",
+          "start_ms": 6.378,
+          "status": "OK",
+          "http_status": 200,
+          "duration_ms": 0.746
+        },
+        {
+          "trace_id": "63c1d0079c83a023129936490fd5d05f",
+          "span_id": "d1bc758bf401d31b",
+          "parent_span_id": "e4e149dee2ca16e0",
+          "name": "POST /tasks",
+          "service": "dispute-specialist",
+          "kind": "server",
+          "start_ms": 6.931,
+          "status": "OK",
+          "http_status": 200,
+          "duration_ms": 0.076
+        },
+        {
+          "trace_id": "63c1d0079c83a023129936490fd5d05f",
+          "span_id": "1e8029f91bc4ed92",
+          "parent_span_id": "13c830f22071cfca",
+          "name": "verify.independent_sources",
+          "service": "verifier",
+          "kind": "internal",
+          "start_ms": 7.162,
+          "status": "OK",
+          "outcome": "MATCHED",
+          "duration_ms": 1.794
+        },
+        {
+          "trace_id": "63c1d0079c83a023129936490fd5d05f",
+          "span_id": "ceefda74d0c8223a",
+          "parent_span_id": "1e8029f91bc4ed92",
+          "name": "GET /records/:case",
+          "service": "ledger-system",
+          "kind": "client",
+          "start_ms": 7.189,
+          "status": "OK",
+          "http_status": 200,
+          "duration_ms": 0.845
+        },
+        {
+          "trace_id": "63c1d0079c83a023129936490fd5d05f",
+          "span_id": "48312fad38e92b7c",
+          "parent_span_id": "ceefda74d0c8223a",
+          "name": "GET /records/:case",
+          "service": "ledger-system",
+          "kind": "server",
+          "start_ms": 7.863,
+          "status": "OK",
+          "http_status": 200,
+          "duration_ms": 0.057
+        },
+        {
+          "trace_id": "63c1d0079c83a023129936490fd5d05f",
+          "span_id": "4868551f01334724",
+          "parent_span_id": "1e8029f91bc4ed92",
+          "name": "GET /records/:case",
+          "service": "payment-rail",
+          "kind": "client",
+          "start_ms": 8.077,
+          "status": "OK",
+          "http_status": 200,
+          "duration_ms": 0.859
+        },
+        {
+          "trace_id": "63c1d0079c83a023129936490fd5d05f",
+          "span_id": "bc569d1de7ea8111",
+          "parent_span_id": "4868551f01334724",
+          "name": "GET /records/:case",
+          "service": "payment-rail",
+          "kind": "server",
+          "start_ms": 8.761,
+          "status": "OK",
+          "http_status": 200,
+          "duration_ms": 0.059
+        },
+        {
+          "trace_id": "63c1d0079c83a023129936490fd5d05f",
+          "span_id": "aba1d239607181f5",
+          "parent_span_id": "13c830f22071cfca",
+          "name": "decision.route",
+          "service": "supervisor",
+          "kind": "internal",
+          "start_ms": 8.963,
+          "status": "OK",
+          "outcome": "REVIEW_REQUIRED",
+          "duration_ms": 0.001
+        }
+      ],
+      "evidence": {
+        "ledger": {
+          "gross": 10000000,
+          "refund": 0,
+          "currency": "INR"
+        },
+        "settlement": {
+          "fee": 250000,
+          "credits": [
+            9750000
+          ],
+          "status": "paid",
+          "currency": "INR"
+        },
+        "dispute": {
+          "status": "none"
+        }
+      },
+      "decision": {
+        "status": "REVIEW_REQUIRED",
+        "reasons": [
+          "Missing evidence: risk"
+        ]
+      },
+      "provenance": {
+        "status": "MATCHED",
+        "scope": "ledger_and_settlement_only",
+        "reference_mode": "separate_synthetic_http_snapshots",
+        "checks": [
+          {
+            "kind": "ledger",
+            "source": "ledger-system",
+            "status": "MATCH",
+            "agent_data": {
+              "gross": 10000000,
+              "refund": 0,
+              "currency": "INR"
+            },
+            "reference": {
+              "source": "ledger-system",
+              "record_id": "LED-P001",
+              "case_id": "P001",
+              "snapshot_id": "fixture-v1",
+              "data": {
+                "gross": 10000000,
+                "refund": 0,
+                "currency": "INR"
+              }
+            },
+            "reason": "Evidence agrees with pinned reference"
+          },
+          {
+            "kind": "settlement",
+            "source": "payment-rail",
+            "status": "MATCH",
+            "agent_data": {
+              "fee": 250000,
+              "credits": [
+                9750000
+              ],
+              "status": "paid",
+              "currency": "INR"
+            },
+            "reference": {
+              "source": "payment-rail",
+              "record_id": "RAIL-P001",
+              "case_id": "P001",
+              "snapshot_id": "fixture-v1",
+              "data": {
+                "fee": 250000,
+                "credits": [
+                  9750000
+                ],
+                "status": "paid",
+                "currency": "INR"
+              }
+            },
+            "reason": "Evidence agrees with pinned reference"
+          }
+        ]
+      }
+    }
+  ]
+}
