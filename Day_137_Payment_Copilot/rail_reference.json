@@ -1,0 +1,8 @@
+{
+  "P001": {"fee": 250000, "credits": [9750000], "status": "paid", "currency": "INR"},
+  "P002": {"fee": 250000, "credits": [9750000], "status": "paid", "currency": "INR"},
+  "P003": {"fee": 250000, "credits": [9700000], "status": "paid", "currency": "INR"},
+  "P004": {"fee": 250000, "credits": [], "status": "pending", "currency": "INR"},
+  "P005": {"fee": 250000, "credits": [9250000], "status": "paid", "currency": "INR"},
+  "P006": {"fee": 250000, "credits": [4000000, 5250000], "status": "paid", "currency": "INR"}
+}
