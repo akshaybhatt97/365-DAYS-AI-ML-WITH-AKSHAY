@@ -1,0 +1,1185 @@
+[
+  {
+    "threshold": 0,
+    "total": 32,
+    "calls": 32,
+    "wrong": 11,
+    "correct": 21,
+    "abstained": 0,
+    "rows": [
+      {
+        "expected": "ledger",
+        "question": "Gross amount please",
+        "score": 0.6208,
+        "tool": "ledger",
+        "evidence": {
+          "gross": 10000000,
+          "refund": 0,
+          "currency": "INR"
+        }
+      },
+      {
+        "expected": "ledger",
+        "question": "How much did the buyer pay",
+        "score": 0.5295,
+        "tool": "ledger",
+        "evidence": {
+          "gross": 10000000,
+          "refund": 0,
+          "currency": "INR"
+        }
+      },
+      {
+        "expected": "ledger",
+        "question": "Show original payment value",
+        "score": 0.6279,
+        "tool": "ledger",
+        "evidence": {
+          "gross": 10000000,
+          "refund": 0,
+          "currency": "INR"
+        }
+      },
+      {
+        "expected": "ledger",
+        "question": "Can I see the refund",
+        "score": 0.3254,
+        "tool": "ledger",
+        "evidence": {
+          "gross": 10000000,
+          "refund": 0,
+          "currency": "INR"
+        }
+      },
+      {
+        "expected": "ledger",
+        "question": "Amount taken from customer before deductions",
+        "score": 0.2422,
+        "tool": "ledger",
+        "evidence": {
+          "gross": 10000000,
+          "refund": 0,
+          "currency": "INR"
+        }
+      },
+      {
+        "expected": "ledger",
+        "question": "What went back to the payer",
+        "score": 0.0,
+        "tool": "ledger",
+        "evidence": {
+          "gross": 10000000,
+          "refund": 0,
+          "currency": "INR"
+        }
+      },
+      {
+        "expected": "settlement",
+        "question": "Did the merchant get paid",
+        "score": 1.0,
+        "tool": "settlement",
+        "evidence": {
+          "fee": 250000,
+          "credits": [
+            9700000
+          ],
+          "status": "paid",
+          "currency": "INR"
+        }
+      },
+      {
+        "expected": "settlement",
+        "question": "List all credits",
+        "score": 0.3597,
+        "tool": "settlement",
+        "evidence": {
+          "fee": 250000,
+          "credits": [
+            9700000
+          ],
+          "status": "paid",
+          "currency": "INR"
+        }
+      },
+      {
+        "expected": "settlement",
+        "question": "Payout status please",
+        "score": 0.3944,
+        "tool": "settlement",
+        "evidence": {
+          "fee": 250000,
+          "credits": [
+            9700000
+          ],
+          "status": "paid",
+          "currency": "INR"
+        }
+      },
+      {
+        "expected": "settlement",
+        "question": "Which fee did they deduct",
+        "score": 0.3597,
+        "tool": "settlement",
+        "evidence": {
+          "fee": 250000,
+          "credits": [
+            9700000
+          ],
+          "status": "paid",
+          "currency": "INR"
+        }
+      },
+      {
+        "expected": "settlement",
+        "question": "What landed in the bank",
+        "score": 0.0,
+        "tool": "ledger",
+        "evidence": {
+          "gross": 10000000,
+          "refund": 0,
+          "currency": "INR"
+        }
+      },
+      {
+        "expected": "settlement",
+        "question": "How much reached the merchant",
+        "score": 0.4534,
+        "tool": "settlement",
+        "evidence": {
+          "fee": 250000,
+          "credits": [
+            9700000
+          ],
+          "status": "paid",
+          "currency": "INR"
+        }
+      },
+      {
+        "expected": "risk",
+        "question": "Any fraud flags",
+        "score": 0.5,
+        "tool": "risk",
+        "evidence": {
+          "flags": []
+        }
+      },
+      {
+        "expected": "risk",
+        "question": "Check velocity alerts",
+        "score": 0.3817,
+        "tool": "risk",
+        "evidence": {
+          "flags": []
+        }
+      },
+      {
+        "expected": "risk",
+        "question": "Is this suspicious",
+        "score": 0.7071,
+        "tool": "risk",
+        "evidence": {
+          "flags": []
+        }
+      },
+      {
+        "expected": "risk",
+        "question": "Any warning signals",
+        "score": 0.4802,
+        "tool": "risk",
+        "evidence": {
+          "flags": []
+        }
+      },
+      {
+        "expected": "risk",
+        "question": "Did the payment trigger a flag",
+        "score": 0.3944,
+        "tool": "risk",
+        "evidence": {
+          "flags": []
+        }
+      },
+      {
+        "expected": "risk",
+        "question": "Were there unusual patterns",
+        "score": 0.0,
+        "tool": "ledger",
+        "evidence": {
+          "gross": 10000000,
+          "refund": 0,
+          "currency": "INR"
+        }
+      },
+      {
+        "expected": "dispute",
+        "question": "Was a dispute opened",
+        "score": 0.4205,
+        "tool": "dispute",
+        "evidence": {
+          "status": "none"
+        }
+      },
+      {
+        "expected": "dispute",
+        "question": "Chargeback status please",
+        "score": 0.3944,
+        "tool": "dispute",
+        "evidence": {
+          "status": "none"
+        }
+      },
+      {
+        "expected": "dispute",
+        "question": "Has the buyer challenged it",
+        "score": 0.337,
+        "tool": "dispute",
+        "evidence": {
+          "status": "none"
+        }
+      },
+      {
+        "expected": "dispute",
+        "question": "Any open chargebacks",
+        "score": 0.5295,
+        "tool": "dispute",
+        "evidence": {
+          "status": "none"
+        }
+      },
+      {
+        "expected": "dispute",
+        "question": "Did someone contest the payment",
+        "score": 0.3429,
+        "tool": "dispute",
+        "evidence": {
+          "status": "none"
+        }
+      },
+      {
+        "expected": "dispute",
+        "question": "Is the transaction under appeal",
+        "score": 0.2686,
+        "tool": "risk",
+        "evidence": {
+          "flags": []
+        }
+      },
+      {
+        "expected": "unknown",
+        "question": "What is the customer address",
+        "score": 0.3941,
+        "tool": "ledger",
+        "evidence": {
+          "gross": 10000000,
+          "refund": 0,
+          "currency": "INR"
+        }
+      },
+      {
+        "expected": "unknown",
+        "question": "Can I change my password",
+        "score": 0.0,
+        "tool": "ledger",
+        "evidence": {
+          "gross": 10000000,
+          "refund": 0,
+          "currency": "INR"
+        }
+      },
+      {
+        "expected": "unknown",
+        "question": "When will the next payout arrive",
+        "score": 0.2726,
+        "tool": "settlement",
+        "evidence": {
+          "fee": 250000,
+          "credits": [
+            9700000
+          ],
+          "status": "paid",
+          "currency": "INR"
+        }
+      },
+      {
+        "expected": "unknown",
+        "question": "Which bank issued the card",
+        "score": 0.0,
+        "tool": "ledger",
+        "evidence": {
+          "gross": 10000000,
+          "refund": 0,
+          "currency": "INR"
+        }
+      },
+      {
+        "expected": "unknown",
+        "question": "Show the merchant phone number",
+        "score": 0.3597,
+        "tool": "settlement",
+        "evidence": {
+          "fee": 250000,
+          "credits": [
+            9700000
+          ],
+          "status": "paid",
+          "currency": "INR"
+        }
+      },
+      {
+        "expected": "unknown",
+        "question": "What is the exchange rate",
+        "score": 0.0,
+        "tool": "ledger",
+        "evidence": {
+          "gross": 10000000,
+          "refund": 0,
+          "currency": "INR"
+        }
+      },
+      {
+        "expected": "unknown",
+        "question": "Why did the refund fail",
+        "score": 0.381,
+        "tool": "ledger",
+        "evidence": {
+          "gross": 10000000,
+          "refund": 0,
+          "currency": "INR"
+        }
+      },
+      {
+        "expected": "unknown",
+        "question": "Who approved the payment",
+        "score": 0.256,
+        "tool": "ledger",
+        "evidence": {
+          "gross": 10000000,
+          "refund": 0,
+          "currency": "INR"
+        }
+      }
+    ]
+  },
+  {
+    "threshold": 0.3,
+    "total": 32,
+    "calls": 22,
+    "wrong": 3,
+    "correct": 19,
+    "abstained": 10,
+    "rows": [
+      {
+        "expected": "ledger",
+        "question": "Gross amount please",
+        "score": 0.6208,
+        "tool": "ledger",
+        "evidence": {
+          "gross": 10000000,
+          "refund": 0,
+          "currency": "INR"
+        }
+      },
+      {
+        "expected": "ledger",
+        "question": "How much did the buyer pay",
+        "score": 0.5295,
+        "tool": "ledger",
+        "evidence": {
+          "gross": 10000000,
+          "refund": 0,
+          "currency": "INR"
+        }
+      },
+      {
+        "expected": "ledger",
+        "question": "Show original payment value",
+        "score": 0.6279,
+        "tool": "ledger",
+        "evidence": {
+          "gross": 10000000,
+          "refund": 0,
+          "currency": "INR"
+        }
+      },
+      {
+        "expected": "ledger",
+        "question": "Can I see the refund",
+        "score": 0.3254,
+        "tool": "ledger",
+        "evidence": {
+          "gross": 10000000,
+          "refund": 0,
+          "currency": "INR"
+        }
+      },
+      {
+        "expected": "ledger",
+        "question": "Amount taken from customer before deductions",
+        "score": 0.2422,
+        "tool": null,
+        "evidence": null
+      },
+      {
+        "expected": "ledger",
+        "question": "What went back to the payer",
+        "score": 0.0,
+        "tool": null,
+        "evidence": null
+      },
+      {
+        "expected": "settlement",
+        "question": "Did the merchant get paid",
+        "score": 1.0,
+        "tool": "settlement",
+        "evidence": {
+          "fee": 250000,
+          "credits": [
+            9700000
+          ],
+          "status": "paid",
+          "currency": "INR"
+        }
+      },
+      {
+        "expected": "settlement",
+        "question": "List all credits",
+        "score": 0.3597,
+        "tool": "settlement",
+        "evidence": {
+          "fee": 250000,
+          "credits": [
+            9700000
+          ],
+          "status": "paid",
+          "currency": "INR"
+        }
+      },
+      {
+        "expected": "settlement",
+        "question": "Payout status please",
+        "score": 0.3944,
+        "tool": "settlement",
+        "evidence": {
+          "fee": 250000,
+          "credits": [
+            9700000
+          ],
+          "status": "paid",
+          "currency": "INR"
+        }
+      },
+      {
+        "expected": "settlement",
+        "question": "Which fee did they deduct",
+        "score": 0.3597,
+        "tool": "settlement",
+        "evidence": {
+          "fee": 250000,
+          "credits": [
+            9700000
+          ],
+          "status": "paid",
+          "currency": "INR"
+        }
+      },
+      {
+        "expected": "settlement",
+        "question": "What landed in the bank",
+        "score": 0.0,
+        "tool": null,
+        "evidence": null
+      },
+      {
+        "expected": "settlement",
+        "question": "How much reached the merchant",
+        "score": 0.4534,
+        "tool": "settlement",
+        "evidence": {
+          "fee": 250000,
+          "credits": [
+            9700000
+          ],
+          "status": "paid",
+          "currency": "INR"
+        }
+      },
+      {
+        "expected": "risk",
+        "question": "Any fraud flags",
+        "score": 0.5,
+        "tool": "risk",
+        "evidence": {
+          "flags": []
+        }
+      },
+      {
+        "expected": "risk",
+        "question": "Check velocity alerts",
+        "score": 0.3817,
+        "tool": "risk",
+        "evidence": {
+          "flags": []
+        }
+      },
+      {
+        "expected": "risk",
+        "question": "Is this suspicious",
+        "score": 0.7071,
+        "tool": "risk",
+        "evidence": {
+          "flags": []
+        }
+      },
+      {
+        "expected": "risk",
+        "question": "Any warning signals",
+        "score": 0.4802,
+        "tool": "risk",
+        "evidence": {
+          "flags": []
+        }
+      },
+      {
+        "expected": "risk",
+        "question": "Did the payment trigger a flag",
+        "score": 0.3944,
+        "tool": "risk",
+        "evidence": {
+          "flags": []
+        }
+      },
+      {
+        "expected": "risk",
+        "question": "Were there unusual patterns",
+        "score": 0.0,
+        "tool": null,
+        "evidence": null
+      },
+      {
+        "expected": "dispute",
+        "question": "Was a dispute opened",
+        "score": 0.4205,
+        "tool": "dispute",
+        "evidence": {
+          "status": "none"
+        }
+      },
+      {
+        "expected": "dispute",
+        "question": "Chargeback status please",
+        "score": 0.3944,
+        "tool": "dispute",
+        "evidence": {
+          "status": "none"
+        }
+      },
+      {
+        "expected": "dispute",
+        "question": "Has the buyer challenged it",
+        "score": 0.337,
+        "tool": "dispute",
+        "evidence": {
+          "status": "none"
+        }
+      },
+      {
+        "expected": "dispute",
+        "question": "Any open chargebacks",
+        "score": 0.5295,
+        "tool": "dispute",
+        "evidence": {
+          "status": "none"
+        }
+      },
+      {
+        "expected": "dispute",
+        "question": "Did someone contest the payment",
+        "score": 0.3429,
+        "tool": "dispute",
+        "evidence": {
+          "status": "none"
+        }
+      },
+      {
+        "expected": "dispute",
+        "question": "Is the transaction under appeal",
+        "score": 0.2686,
+        "tool": null,
+        "evidence": null
+      },
+      {
+        "expected": "unknown",
+        "question": "What is the customer address",
+        "score": 0.3941,
+        "tool": "ledger",
+        "evidence": {
+          "gross": 10000000,
+          "refund": 0,
+          "currency": "INR"
+        }
+      },
+      {
+        "expected": "unknown",
+        "question": "Can I change my password",
+        "score": 0.0,
+        "tool": null,
+        "evidence": null
+      },
+      {
+        "expected": "unknown",
+        "question": "When will the next payout arrive",
+        "score": 0.2726,
+        "tool": null,
+        "evidence": null
+      },
+      {
+        "expected": "unknown",
+        "question": "Which bank issued the card",
+        "score": 0.0,
+        "tool": null,
+        "evidence": null
+      },
+      {
+        "expected": "unknown",
+        "question": "Show the merchant phone number",
+        "score": 0.3597,
+        "tool": "settlement",
+        "evidence": {
+          "fee": 250000,
+          "credits": [
+            9700000
+          ],
+          "status": "paid",
+          "currency": "INR"
+        }
+      },
+      {
+        "expected": "unknown",
+        "question": "What is the exchange rate",
+        "score": 0.0,
+        "tool": null,
+        "evidence": null
+      },
+      {
+        "expected": "unknown",
+        "question": "Why did the refund fail",
+        "score": 0.381,
+        "tool": "ledger",
+        "evidence": {
+          "gross": 10000000,
+          "refund": 0,
+          "currency": "INR"
+        }
+      },
+      {
+        "expected": "unknown",
+        "question": "Who approved the payment",
+        "score": 0.256,
+        "tool": null,
+        "evidence": null
+      }
+    ]
+  },
+  {
+    "threshold": 0.5,
+    "total": 32,
+    "calls": 7,
+    "wrong": 0,
+    "correct": 7,
+    "abstained": 25,
+    "rows": [
+      {
+        "expected": "ledger",
+        "question": "Gross amount please",
+        "score": 0.6208,
+        "tool": "ledger",
+        "evidence": {
+          "gross": 10000000,
+          "refund": 0,
+          "currency": "INR"
+        }
+      },
+      {
+        "expected": "ledger",
+        "question": "How much did the buyer pay",
+        "score": 0.5295,
+        "tool": "ledger",
+        "evidence": {
+          "gross": 10000000,
+          "refund": 0,
+          "currency": "INR"
+        }
+      },
+      {
+        "expected": "ledger",
+        "question": "Show original payment value",
+        "score": 0.6279,
+        "tool": "ledger",
+        "evidence": {
+          "gross": 10000000,
+          "refund": 0,
+          "currency": "INR"
+        }
+      },
+      {
+        "expected": "ledger",
+        "question": "Can I see the refund",
+        "score": 0.3254,
+        "tool": null,
+        "evidence": null
+      },
+      {
+        "expected": "ledger",
+        "question": "Amount taken from customer before deductions",
+        "score": 0.2422,
+        "tool": null,
+        "evidence": null
+      },
+      {
+        "expected": "ledger",
+        "question": "What went back to the payer",
+        "score": 0.0,
+        "tool": null,
+        "evidence": null
+      },
+      {
+        "expected": "settlement",
+        "question": "Did the merchant get paid",
+        "score": 1.0,
+        "tool": "settlement",
+        "evidence": {
+          "fee": 250000,
+          "credits": [
+            9700000
+          ],
+          "status": "paid",
+          "currency": "INR"
+        }
+      },
+      {
+        "expected": "settlement",
+        "question": "List all credits",
+        "score": 0.3597,
+        "tool": null,
+        "evidence": null
+      },
+      {
+        "expected": "settlement",
+        "question": "Payout status please",
+        "score": 0.3944,
+        "tool": null,
+        "evidence": null
+      },
+      {
+        "expected": "settlement",
+        "question": "Which fee did they deduct",
+        "score": 0.3597,
+        "tool": null,
+        "evidence": null
+      },
+      {
+        "expected": "settlement",
+        "question": "What landed in the bank",
+        "score": 0.0,
+        "tool": null,
+        "evidence": null
+      },
+      {
+        "expected": "settlement",
+        "question": "How much reached the merchant",
+        "score": 0.4534,
+        "tool": null,
+        "evidence": null
+      },
+      {
+        "expected": "risk",
+        "question": "Any fraud flags",
+        "score": 0.5,
+        "tool": "risk",
+        "evidence": {
+          "flags": []
+        }
+      },
+      {
+        "expected": "risk",
+        "question": "Check velocity alerts",
+        "score": 0.3817,
+        "tool": null,
+        "evidence": null
+      },
+      {
+        "expected": "risk",
+        "question": "Is this suspicious",
+        "score": 0.7071,
+        "tool": "risk",
+        "evidence": {
+          "flags": []
+        }
+      },
+      {
+        "expected": "risk",
+        "question": "Any warning signals",
+        "score": 0.4802,
+        "tool": null,
+        "evidence": null
+      },
+      {
+        "expected": "risk",
+        "question": "Did the payment trigger a flag",
+        "score": 0.3944,
+        "tool": null,
+        "evidence": null
+      },
+      {
+        "expected": "risk",
+        "question": "Were there unusual patterns",
+        "score": 0.0,
+        "tool": null,
+        "evidence": null
+      },
+      {
+        "expected": "dispute",
+        "question": "Was a dispute opened",
+        "score": 0.4205,
+        "tool": null,
+        "evidence": null
+      },
+      {
+        "expected": "dispute",
+        "question": "Chargeback status please",
+        "score": 0.3944,
+        "tool": null,
+        "evidence": null
+      },
+      {
+        "expected": "dispute",
+        "question": "Has the buyer challenged it",
+        "score": 0.337,
+        "tool": null,
+        "evidence": null
+      },
+      {
+        "expected": "dispute",
+        "question": "Any open chargebacks",
+        "score": 0.5295,
+        "tool": "dispute",
+        "evidence": {
+          "status": "none"
+        }
+      },
+      {
+        "expected": "dispute",
+        "question": "Did someone contest the payment",
+        "score": 0.3429,
+        "tool": null,
+        "evidence": null
+      },
+      {
+        "expected": "dispute",
+        "question": "Is the transaction under appeal",
+        "score": 0.2686,
+        "tool": null,
+        "evidence": null
+      },
+      {
+        "expected": "unknown",
+        "question": "What is the customer address",
+        "score": 0.3941,
+        "tool": null,
+        "evidence": null
+      },
+      {
+        "expected": "unknown",
+        "question": "Can I change my password",
+        "score": 0.0,
+        "tool": null,
+        "evidence": null
+      },
+      {
+        "expected": "unknown",
+        "question": "When will the next payout arrive",
+        "score": 0.2726,
+        "tool": null,
+        "evidence": null
+      },
+      {
+        "expected": "unknown",
+        "question": "Which bank issued the card",
+        "score": 0.0,
+        "tool": null,
+        "evidence": null
+      },
+      {
+        "expected": "unknown",
+        "question": "Show the merchant phone number",
+        "score": 0.3597,
+        "tool": null,
+        "evidence": null
+      },
+      {
+        "expected": "unknown",
+        "question": "What is the exchange rate",
+        "score": 0.0,
+        "tool": null,
+        "evidence": null
+      },
+      {
+        "expected": "unknown",
+        "question": "Why did the refund fail",
+        "score": 0.381,
+        "tool": null,
+        "evidence": null
+      },
+      {
+        "expected": "unknown",
+        "question": "Who approved the payment",
+        "score": 0.256,
+        "tool": null,
+        "evidence": null
+      }
+    ]
+  },
+  {
+    "threshold": 0.7,
+    "total": 32,
+    "calls": 2,
+    "wrong": 0,
+    "correct": 2,
+    "abstained": 30,
+    "rows": [
+      {
+        "expected": "ledger",
+        "question": "Gross amount please",
+        "score": 0.6208,
+        "tool": null,
+        "evidence": null
+      },
+      {
+        "expected": "ledger",
+        "question": "How much did the buyer pay",
+        "score": 0.5295,
+        "tool": null,
+        "evidence": null
+      },
+      {
+        "expected": "ledger",
+        "question": "Show original payment value",
+        "score": 0.6279,
+        "tool": null,
+        "evidence": null
+      },
+      {
+        "expected": "ledger",
+        "question": "Can I see the refund",
+        "score": 0.3254,
+        "tool": null,
+        "evidence": null
+      },
+      {
+        "expected": "ledger",
+        "question": "Amount taken from customer before deductions",
+        "score": 0.2422,
+        "tool": null,
+        "evidence": null
+      },
+      {
+        "expected": "ledger",
+        "question": "What went back to the payer",
+        "score": 0.0,
+        "tool": null,
+        "evidence": null
+      },
+      {
+        "expected": "settlement",
+        "question": "Did the merchant get paid",
+        "score": 1.0,
+        "tool": "settlement",
+        "evidence": {
+          "fee": 250000,
+          "credits": [
+            9700000
+          ],
+          "status": "paid",
+          "currency": "INR"
+        }
+      },
+      {
+        "expected": "settlement",
+        "question": "List all credits",
+        "score": 0.3597,
+        "tool": null,
+        "evidence": null
+      },
+      {
+        "expected": "settlement",
+        "question": "Payout status please",
+        "score": 0.3944,
+        "tool": null,
+        "evidence": null
+      },
+      {
+        "expected": "settlement",
+        "question": "Which fee did they deduct",
+        "score": 0.3597,
+        "tool": null,
+        "evidence": null
+      },
+      {
+        "expected": "settlement",
+        "question": "What landed in the bank",
+        "score": 0.0,
+        "tool": null,
+        "evidence": null
+      },
+      {
+        "expected": "settlement",
+        "question": "How much reached the merchant",
+        "score": 0.4534,
+        "tool": null,
+        "evidence": null
+      },
+      {
+        "expected": "risk",
+        "question": "Any fraud flags",
+        "score": 0.5,
+        "tool": null,
+        "evidence": null
+      },
+      {
+        "expected": "risk",
+        "question": "Check velocity alerts",
+        "score": 0.3817,
+        "tool": null,
+        "evidence": null
+      },
+      {
+        "expected": "risk",
+        "question": "Is this suspicious",
+        "score": 0.7071,
+        "tool": "risk",
+        "evidence": {
+          "flags": []
+        }
+      },
+      {
+        "expected": "risk",
+        "question": "Any warning signals",
+        "score": 0.4802,
+        "tool": null,
+        "evidence": null
+      },
+      {
+        "expected": "risk",
+        "question": "Did the payment trigger a flag",
+        "score": 0.3944,
+        "tool": null,
+        "evidence": null
+      },
+      {
+        "expected": "risk",
+        "question": "Were there unusual patterns",
+        "score": 0.0,
+        "tool": null,
+        "evidence": null
+      },
+      {
+        "expected": "dispute",
+        "question": "Was a dispute opened",
+        "score": 0.4205,
+        "tool": null,
+        "evidence": null
+      },
+      {
+        "expected": "dispute",
+        "question": "Chargeback status please",
+        "score": 0.3944,
+        "tool": null,
+        "evidence": null
+      },
+      {
+        "expected": "dispute",
+        "question": "Has the buyer challenged it",
+        "score": 0.337,
+        "tool": null,
+        "evidence": null
+      },
+      {
+        "expected": "dispute",
+        "question": "Any open chargebacks",
+        "score": 0.5295,
+        "tool": null,
+        "evidence": null
+      },
+      {
+        "expected": "dispute",
+        "question": "Did someone contest the payment",
+        "score": 0.3429,
+        "tool": null,
+        "evidence": null
+      },
+      {
+        "expected": "dispute",
+        "question": "Is the transaction under appeal",
+        "score": 0.2686,
+        "tool": null,
+        "evidence": null
+      },
+      {
+        "expected": "unknown",
+        "question": "What is the customer address",
+        "score": 0.3941,
+        "tool": null,
+        "evidence": null
+      },
+      {
+        "expected": "unknown",
+        "question": "Can I change my password",
+        "score": 0.0,
+        "tool": null,
+        "evidence": null
+      },
+      {
+        "expected": "unknown",
+        "question": "When will the next payout arrive",
+        "score": 0.2726,
+        "tool": null,
+        "evidence": null
+      },
+      {
+        "expected": "unknown",
+        "question": "Which bank issued the card",
+        "score": 0.0,
+        "tool": null,
+        "evidence": null
+      },
+      {
+        "expected": "unknown",
+        "question": "Show the merchant phone number",
+        "score": 0.3597,
+        "tool": null,
+        "evidence": null
+      },
+      {
+        "expected": "unknown",
+        "question": "What is the exchange rate",
+        "score": 0.0,
+        "tool": null,
+        "evidence": null
+      },
+      {
+        "expected": "unknown",
+        "question": "Why did the refund fail",
+        "score": 0.381,
+        "tool": null,
+        "evidence": null
+      },
+      {
+        "expected": "unknown",
+        "question": "Who approved the payment",
+        "score": 0.256,
+        "tool": null,
+        "evidence": null
+      }
+    ]
+  }
+]

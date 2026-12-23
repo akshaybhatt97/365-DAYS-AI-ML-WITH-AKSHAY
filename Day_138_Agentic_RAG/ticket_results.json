@@ -1,0 +1,186 @@
+[
+  {
+    "case": "P003",
+    "scenario": "lost",
+    "results": [
+      {
+        "policy": "Fresh key per call",
+        "tickets": 3,
+        "events": [
+          {
+            "ticket": 1,
+            "outcome": "Created",
+            "response": "Lost"
+          },
+          {
+            "ticket": 2,
+            "outcome": "Created",
+            "response": "Lost"
+          },
+          {
+            "ticket": 3,
+            "outcome": "Created",
+            "response": "Received"
+          }
+        ]
+      },
+      {
+        "policy": "Stable key",
+        "tickets": 1,
+        "events": [
+          {
+            "ticket": 1,
+            "outcome": "Created",
+            "response": "Lost"
+          },
+          {
+            "ticket": 1,
+            "outcome": "Replayed",
+            "response": "Lost"
+          },
+          {
+            "ticket": 1,
+            "outcome": "Replayed",
+            "response": "Received"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case": "P003",
+    "scenario": "parallel",
+    "results": [
+      {
+        "policy": "Fresh key per call",
+        "tickets": 8,
+        "events": [
+          {
+            "ticket": 3,
+            "outcome": "Created",
+            "response": "Received"
+          },
+          {
+            "ticket": 1,
+            "outcome": "Created",
+            "response": "Received"
+          },
+          {
+            "ticket": 8,
+            "outcome": "Created",
+            "response": "Received"
+          },
+          {
+            "ticket": 7,
+            "outcome": "Created",
+            "response": "Received"
+          },
+          {
+            "ticket": 2,
+            "outcome": "Created",
+            "response": "Received"
+          },
+          {
+            "ticket": 6,
+            "outcome": "Created",
+            "response": "Received"
+          },
+          {
+            "ticket": 4,
+            "outcome": "Created",
+            "response": "Received"
+          },
+          {
+            "ticket": 5,
+            "outcome": "Created",
+            "response": "Received"
+          }
+        ]
+      },
+      {
+        "policy": "Stable key",
+        "tickets": 1,
+        "events": [
+          {
+            "ticket": 1,
+            "outcome": "Created",
+            "response": "Received"
+          },
+          {
+            "ticket": 1,
+            "outcome": "Replayed",
+            "response": "Received"
+          },
+          {
+            "ticket": 1,
+            "outcome": "Replayed",
+            "response": "Received"
+          },
+          {
+            "ticket": 1,
+            "outcome": "Replayed",
+            "response": "Received"
+          },
+          {
+            "ticket": 1,
+            "outcome": "Replayed",
+            "response": "Received"
+          },
+          {
+            "ticket": 1,
+            "outcome": "Replayed",
+            "response": "Received"
+          },
+          {
+            "ticket": 1,
+            "outcome": "Replayed",
+            "response": "Received"
+          },
+          {
+            "ticket": 1,
+            "outcome": "Replayed",
+            "response": "Received"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case": "P003",
+    "scenario": "changed",
+    "results": [
+      {
+        "policy": "Fresh key per call",
+        "tickets": 2,
+        "events": [
+          {
+            "ticket": 1,
+            "outcome": "Created",
+            "response": "Received"
+          },
+          {
+            "ticket": 2,
+            "outcome": "Created",
+            "response": "Received"
+          }
+        ]
+      },
+      {
+        "policy": "Stable key",
+        "tickets": 1,
+        "events": [
+          {
+            "ticket": 1,
+            "outcome": "Created",
+            "response": "Received"
+          },
+          {
+            "ticket": null,
+            "outcome": "Conflict",
+            "response": "Rejected"
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,92 @@
+[
+  {
+    "case": "P003",
+    "question": "Does the paid settlement match the expected net amount?",
+    "steps": [
+      {
+        "query": "Does the paid settlement match the expected net amount?",
+        "id": "RAIL-P003",
+        "text": "Settlement status paid. Paid credits in paise [9700000]. Fee 250000 paise. For gross and refunds see LED-P003."
+      },
+      {
+        "query": "LED-P003",
+        "id": "LED-P003",
+        "text": "Ledger gross 10000000 paise. Refund 0 paise. Net equals gross minus refund minus fee."
+      }
+    ],
+    "answer": "Expected ₹97,500.00 · Credited ₹97,000.00 · ₹500.00 short",
+    "status": "Answered",
+    "draft": null
+  },
+  {
+    "case": "P003",
+    "question": "What is the settlement status?",
+    "steps": [
+      {
+        "query": "What is the settlement status?",
+        "id": "RAIL-P003",
+        "text": "Settlement status paid. Paid credits in paise [9700000]. Fee 250000 paise. For gross and refunds see LED-P003."
+      }
+    ],
+    "answer": "Settlement status: paid",
+    "status": "Answered",
+    "draft": null
+  },
+  {
+    "case": "P003",
+    "question": "What caused the settlement difference?",
+    "steps": [
+      {
+        "query": "What caused the settlement difference?",
+        "id": "RAIL-P003",
+        "text": "Settlement status paid. Paid credits in paise [9700000]. Fee 250000 paise. For gross and refunds see LED-P003."
+      },
+      {
+        "query": "LED-P003",
+        "id": "LED-P003",
+        "text": "Ledger gross 10000000 paise. Refund 0 paise. Net equals gross minus refund minus fee."
+      }
+    ],
+    "answer": "The records show amounts but give no reason for a difference.",
+    "status": "Abstained",
+    "draft": null
+  },
+  {
+    "case": "P003",
+    "question": "Does the paid settlement match the expected net amount?",
+    "steps": [
+      {
+        "query": "Does the paid settlement match the expected net amount?",
+        "id": "RAIL-P003",
+        "text": "Settlement status paid. Paid credits in paise [9700000]. Fee 250000 paise. For gross and refunds see LED-P003."
+      },
+      {
+        "query": "LED-P003",
+        "id": null,
+        "text": "No new evidence"
+      }
+    ],
+    "answer": "No new evidence. Request manual review.",
+    "status": "Abstained",
+    "draft": null
+  },
+  {
+    "case": "P006",
+    "question": "Does the paid settlement match the expected net amount?",
+    "steps": [
+      {
+        "query": "Does the paid settlement match the expected net amount?",
+        "id": "RAIL-P006",
+        "text": "Settlement status paid. Paid credits in paise [4000000, 5250000]. Fee 250000 paise. For gross and refunds see LED-P006."
+      },
+      {
+        "query": "LED-P006",
+        "id": "LED-P006",
+        "text": "Ledger gross 10000000 paise. Refund 500000 paise. Net equals gross minus refund minus fee."
+      }
+    ],
+    "answer": "Expected ₹92,500.00 · Credited ₹92,500.00 · Matched",
+    "status": "Answered",
+    "draft": null
+  }
+]
