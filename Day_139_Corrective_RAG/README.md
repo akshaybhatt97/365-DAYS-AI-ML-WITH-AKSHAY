@@ -14,7 +14,6 @@ Background reading: https://arxiv.org/abs/2401.15884
 
 ## Dashboard screenshots
 
-- [Investigation controls](screenshots/01-investigation-controls.png)
-- [Case summary](screenshots/02-case-summary.png)
-- [Evidence trail](screenshots/03-evidence-trail.png)
-- [Reconciliation](screenshots/04-reconciliation.png)
+- [Dashboard overview](screenshots/01-dashboard-overview.png)
+- [Evidence trail](screenshots/02-evidence-trail.png)
+- [Reconciliation](screenshots/03-reconciliation.png)
