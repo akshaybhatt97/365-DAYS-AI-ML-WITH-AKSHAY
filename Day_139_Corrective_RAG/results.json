@@ -1,0 +1,1079 @@
+[
+  {
+    "case": "P001",
+    "scenario": "expired",
+    "query": "Net settlement reconciliation refunds fees credits effective 2026-12-25",
+    "trace": [
+      {
+        "source": "Search index",
+        "query": "Does the paid settlement match the expected net amount?",
+        "ref": "SET-01",
+        "reason": "Outside effective dates",
+        "document": "Does the paid settlement match the expected net amount? Compare gross minus fees only."
+      },
+      {
+        "source": "Policy registry",
+        "query": "Net settlement reconciliation refunds fees credits effective 2026-12-25",
+        "ref": "SET-02",
+        "reason": "",
+        "document": "Net settlement reconciliation. Deduct refunds and fees from gross. Sum all paid credits."
+      }
+    ],
+    "policy": {
+      "text": "Net settlement reconciliation. Deduct refunds and fees from gross. Sum all paid credits.",
+      "topic": "settlement",
+      "from": "2026-01-01",
+      "until": "2027-01-01",
+      "formula": "gross-refund-fee"
+    },
+    "ref": "SET-02",
+    "reason": "",
+    "status": "Answered",
+    "answer": "Amounts match",
+    "sources": [
+      "SET-02",
+      "RAIL-P001",
+      "LED-P001"
+    ],
+    "amounts": {
+      "expected": 9750000,
+      "credited": 9750000
+    }
+  },
+  {
+    "case": "P001",
+    "scenario": "irrelevant",
+    "query": "Net settlement reconciliation refunds fees credits effective 2026-12-25",
+    "trace": [
+      {
+        "source": "Search index",
+        "query": "Does the paid settlement match the expected net amount?",
+        "ref": "REF-03",
+        "reason": "Wrong topic",
+        "document": "Does the paid settlement match the expected net amount? Refund routing FAQ."
+      },
+      {
+        "source": "Policy registry",
+        "query": "Net settlement reconciliation refunds fees credits effective 2026-12-25",
+        "ref": "SET-02",
+        "reason": "",
+        "document": "Net settlement reconciliation. Deduct refunds and fees from gross. Sum all paid credits."
+      }
+    ],
+    "policy": {
+      "text": "Net settlement reconciliation. Deduct refunds and fees from gross. Sum all paid credits.",
+      "topic": "settlement",
+      "from": "2026-01-01",
+      "until": "2027-01-01",
+      "formula": "gross-refund-fee"
+    },
+    "ref": "SET-02",
+    "reason": "",
+    "status": "Answered",
+    "answer": "Amounts match",
+    "sources": [
+      "SET-02",
+      "RAIL-P001",
+      "LED-P001"
+    ],
+    "amounts": {
+      "expected": 9750000,
+      "credited": 9750000
+    }
+  },
+  {
+    "case": "P001",
+    "scenario": "missing",
+    "query": "Net settlement reconciliation refunds fees credits effective 2026-12-25",
+    "trace": [
+      {
+        "source": "Search index",
+        "query": "Does the paid settlement match the expected net amount?",
+        "ref": "SET-01",
+        "reason": "Outside effective dates",
+        "document": "Does the paid settlement match the expected net amount? Compare gross minus fees only."
+      },
+      {
+        "source": "Policy registry",
+        "query": "Net settlement reconciliation refunds fees credits effective 2026-12-25",
+        "ref": "SET-02",
+        "reason": "",
+        "document": "Net settlement reconciliation. Deduct refunds and fees from gross. Sum all paid credits."
+      }
+    ],
+    "policy": {
+      "text": "Net settlement reconciliation. Deduct refunds and fees from gross. Sum all paid credits.",
+      "topic": "settlement",
+      "from": "2026-01-01",
+      "until": "2027-01-01",
+      "formula": "gross-refund-fee"
+    },
+    "ref": "SET-02",
+    "reason": "Ledger record unavailable",
+    "status": "Human review",
+    "answer": "Ledger record unavailable",
+    "sources": [
+      "SET-02",
+      "RAIL-P001"
+    ],
+    "amounts": {}
+  },
+  {
+    "case": "P001",
+    "scenario": "unavailable",
+    "query": "Net settlement reconciliation refunds fees credits effective 2026-12-25",
+    "trace": [
+      {
+        "source": "Search index",
+        "query": "Does the paid settlement match the expected net amount?",
+        "ref": "SET-01",
+        "reason": "Outside effective dates",
+        "document": "Does the paid settlement match the expected net amount? Compare gross minus fees only."
+      },
+      {
+        "source": "Policy registry",
+        "query": "Net settlement reconciliation refunds fees credits effective 2026-12-25",
+        "ref": "",
+        "reason": "No policy available",
+        "document": ""
+      }
+    ],
+    "policy": {},
+    "ref": "",
+    "reason": "No policy available",
+    "status": "Human review",
+    "answer": "No policy available",
+    "sources": [],
+    "amounts": {}
+  },
+  {
+    "case": "P001",
+    "scenario": "current",
+    "query": "Does the paid settlement match the expected net amount?",
+    "trace": [
+      {
+        "source": "Search index",
+        "query": "Does the paid settlement match the expected net amount?",
+        "ref": "SET-02",
+        "reason": "",
+        "document": "Net settlement reconciliation. Deduct refunds and fees from gross. Sum all paid credits."
+      }
+    ],
+    "policy": {
+      "text": "Net settlement reconciliation. Deduct refunds and fees from gross. Sum all paid credits.",
+      "topic": "settlement",
+      "from": "2026-01-01",
+      "until": "2027-01-01",
+      "formula": "gross-refund-fee"
+    },
+    "ref": "SET-02",
+    "reason": "",
+    "status": "Answered",
+    "answer": "Amounts match",
+    "sources": [
+      "SET-02",
+      "RAIL-P001",
+      "LED-P001"
+    ],
+    "amounts": {
+      "expected": 9750000,
+      "credited": 9750000
+    }
+  },
+  {
+    "case": "P002",
+    "scenario": "expired",
+    "query": "Net settlement reconciliation refunds fees credits effective 2026-12-25",
+    "trace": [
+      {
+        "source": "Search index",
+        "query": "Does the paid settlement match the expected net amount?",
+        "ref": "SET-01",
+        "reason": "Outside effective dates",
+        "document": "Does the paid settlement match the expected net amount? Compare gross minus fees only."
+      },
+      {
+        "source": "Policy registry",
+        "query": "Net settlement reconciliation refunds fees credits effective 2026-12-25",
+        "ref": "SET-02",
+        "reason": "",
+        "document": "Net settlement reconciliation. Deduct refunds and fees from gross. Sum all paid credits."
+      }
+    ],
+    "policy": {
+      "text": "Net settlement reconciliation. Deduct refunds and fees from gross. Sum all paid credits.",
+      "topic": "settlement",
+      "from": "2026-01-01",
+      "until": "2027-01-01",
+      "formula": "gross-refund-fee"
+    },
+    "ref": "SET-02",
+    "reason": "",
+    "status": "Answered",
+    "answer": "Amounts match",
+    "sources": [
+      "SET-02",
+      "RAIL-P002",
+      "LED-P002"
+    ],
+    "amounts": {
+      "expected": 9750000,
+      "credited": 9750000
+    }
+  },
+  {
+    "case": "P002",
+    "scenario": "irrelevant",
+    "query": "Net settlement reconciliation refunds fees credits effective 2026-12-25",
+    "trace": [
+      {
+        "source": "Search index",
+        "query": "Does the paid settlement match the expected net amount?",
+        "ref": "REF-03",
+        "reason": "Wrong topic",
+        "document": "Does the paid settlement match the expected net amount? Refund routing FAQ."
+      },
+      {
+        "source": "Policy registry",
+        "query": "Net settlement reconciliation refunds fees credits effective 2026-12-25",
+        "ref": "SET-02",
+        "reason": "",
+        "document": "Net settlement reconciliation. Deduct refunds and fees from gross. Sum all paid credits."
+      }
+    ],
+    "policy": {
+      "text": "Net settlement reconciliation. Deduct refunds and fees from gross. Sum all paid credits.",
+      "topic": "settlement",
+      "from": "2026-01-01",
+      "until": "2027-01-01",
+      "formula": "gross-refund-fee"
+    },
+    "ref": "SET-02",
+    "reason": "",
+    "status": "Answered",
+    "answer": "Amounts match",
+    "sources": [
+      "SET-02",
+      "RAIL-P002",
+      "LED-P002"
+    ],
+    "amounts": {
+      "expected": 9750000,
+      "credited": 9750000
+    }
+  },
+  {
+    "case": "P002",
+    "scenario": "missing",
+    "query": "Net settlement reconciliation refunds fees credits effective 2026-12-25",
+    "trace": [
+      {
+        "source": "Search index",
+        "query": "Does the paid settlement match the expected net amount?",
+        "ref": "SET-01",
+        "reason": "Outside effective dates",
+        "document": "Does the paid settlement match the expected net amount? Compare gross minus fees only."
+      },
+      {
+        "source": "Policy registry",
+        "query": "Net settlement reconciliation refunds fees credits effective 2026-12-25",
+        "ref": "SET-02",
+        "reason": "",
+        "document": "Net settlement reconciliation. Deduct refunds and fees from gross. Sum all paid credits."
+      }
+    ],
+    "policy": {
+      "text": "Net settlement reconciliation. Deduct refunds and fees from gross. Sum all paid credits.",
+      "topic": "settlement",
+      "from": "2026-01-01",
+      "until": "2027-01-01",
+      "formula": "gross-refund-fee"
+    },
+    "ref": "SET-02",
+    "reason": "Ledger record unavailable",
+    "status": "Human review",
+    "answer": "Ledger record unavailable",
+    "sources": [
+      "SET-02",
+      "RAIL-P002"
+    ],
+    "amounts": {}
+  },
+  {
+    "case": "P002",
+    "scenario": "unavailable",
+    "query": "Net settlement reconciliation refunds fees credits effective 2026-12-25",
+    "trace": [
+      {
+        "source": "Search index",
+        "query": "Does the paid settlement match the expected net amount?",
+        "ref": "SET-01",
+        "reason": "Outside effective dates",
+        "document": "Does the paid settlement match the expected net amount? Compare gross minus fees only."
+      },
+      {
+        "source": "Policy registry",
+        "query": "Net settlement reconciliation refunds fees credits effective 2026-12-25",
+        "ref": "",
+        "reason": "No policy available",
+        "document": ""
+      }
+    ],
+    "policy": {},
+    "ref": "",
+    "reason": "No policy available",
+    "status": "Human review",
+    "answer": "No policy available",
+    "sources": [],
+    "amounts": {}
+  },
+  {
+    "case": "P002",
+    "scenario": "current",
+    "query": "Does the paid settlement match the expected net amount?",
+    "trace": [
+      {
+        "source": "Search index",
+        "query": "Does the paid settlement match the expected net amount?",
+        "ref": "SET-02",
+        "reason": "",
+        "document": "Net settlement reconciliation. Deduct refunds and fees from gross. Sum all paid credits."
+      }
+    ],
+    "policy": {
+      "text": "Net settlement reconciliation. Deduct refunds and fees from gross. Sum all paid credits.",
+      "topic": "settlement",
+      "from": "2026-01-01",
+      "until": "2027-01-01",
+      "formula": "gross-refund-fee"
+    },
+    "ref": "SET-02",
+    "reason": "",
+    "status": "Answered",
+    "answer": "Amounts match",
+    "sources": [
+      "SET-02",
+      "RAIL-P002",
+      "LED-P002"
+    ],
+    "amounts": {
+      "expected": 9750000,
+      "credited": 9750000
+    }
+  },
+  {
+    "case": "P003",
+    "scenario": "expired",
+    "query": "Net settlement reconciliation refunds fees credits effective 2026-12-25",
+    "trace": [
+      {
+        "source": "Search index",
+        "query": "Does the paid settlement match the expected net amount?",
+        "ref": "SET-01",
+        "reason": "Outside effective dates",
+        "document": "Does the paid settlement match the expected net amount? Compare gross minus fees only."
+      },
+      {
+        "source": "Policy registry",
+        "query": "Net settlement reconciliation refunds fees credits effective 2026-12-25",
+        "ref": "SET-02",
+        "reason": "",
+        "document": "Net settlement reconciliation. Deduct refunds and fees from gross. Sum all paid credits."
+      }
+    ],
+    "policy": {
+      "text": "Net settlement reconciliation. Deduct refunds and fees from gross. Sum all paid credits.",
+      "topic": "settlement",
+      "from": "2026-01-01",
+      "until": "2027-01-01",
+      "formula": "gross-refund-fee"
+    },
+    "ref": "SET-02",
+    "reason": "",
+    "status": "Answered",
+    "answer": "₹500.00 short",
+    "sources": [
+      "SET-02",
+      "RAIL-P003",
+      "LED-P003"
+    ],
+    "amounts": {
+      "expected": 9750000,
+      "credited": 9700000
+    }
+  },
+  {
+    "case": "P003",
+    "scenario": "irrelevant",
+    "query": "Net settlement reconciliation refunds fees credits effective 2026-12-25",
+    "trace": [
+      {
+        "source": "Search index",
+        "query": "Does the paid settlement match the expected net amount?",
+        "ref": "REF-03",
+        "reason": "Wrong topic",
+        "document": "Does the paid settlement match the expected net amount? Refund routing FAQ."
+      },
+      {
+        "source": "Policy registry",
+        "query": "Net settlement reconciliation refunds fees credits effective 2026-12-25",
+        "ref": "SET-02",
+        "reason": "",
+        "document": "Net settlement reconciliation. Deduct refunds and fees from gross. Sum all paid credits."
+      }
+    ],
+    "policy": {
+      "text": "Net settlement reconciliation. Deduct refunds and fees from gross. Sum all paid credits.",
+      "topic": "settlement",
+      "from": "2026-01-01",
+      "until": "2027-01-01",
+      "formula": "gross-refund-fee"
+    },
+    "ref": "SET-02",
+    "reason": "",
+    "status": "Answered",
+    "answer": "₹500.00 short",
+    "sources": [
+      "SET-02",
+      "RAIL-P003",
+      "LED-P003"
+    ],
+    "amounts": {
+      "expected": 9750000,
+      "credited": 9700000
+    }
+  },
+  {
+    "case": "P003",
+    "scenario": "missing",
+    "query": "Net settlement reconciliation refunds fees credits effective 2026-12-25",
+    "trace": [
+      {
+        "source": "Search index",
+        "query": "Does the paid settlement match the expected net amount?",
+        "ref": "SET-01",
+        "reason": "Outside effective dates",
+        "document": "Does the paid settlement match the expected net amount? Compare gross minus fees only."
+      },
+      {
+        "source": "Policy registry",
+        "query": "Net settlement reconciliation refunds fees credits effective 2026-12-25",
+        "ref": "SET-02",
+        "reason": "",
+        "document": "Net settlement reconciliation. Deduct refunds and fees from gross. Sum all paid credits."
+      }
+    ],
+    "policy": {
+      "text": "Net settlement reconciliation. Deduct refunds and fees from gross. Sum all paid credits.",
+      "topic": "settlement",
+      "from": "2026-01-01",
+      "until": "2027-01-01",
+      "formula": "gross-refund-fee"
+    },
+    "ref": "SET-02",
+    "reason": "Ledger record unavailable",
+    "status": "Human review",
+    "answer": "Ledger record unavailable",
+    "sources": [
+      "SET-02",
+      "RAIL-P003"
+    ],
+    "amounts": {}
+  },
+  {
+    "case": "P003",
+    "scenario": "unavailable",
+    "query": "Net settlement reconciliation refunds fees credits effective 2026-12-25",
+    "trace": [
+      {
+        "source": "Search index",
+        "query": "Does the paid settlement match the expected net amount?",
+        "ref": "SET-01",
+        "reason": "Outside effective dates",
+        "document": "Does the paid settlement match the expected net amount? Compare gross minus fees only."
+      },
+      {
+        "source": "Policy registry",
+        "query": "Net settlement reconciliation refunds fees credits effective 2026-12-25",
+        "ref": "",
+        "reason": "No policy available",
+        "document": ""
+      }
+    ],
+    "policy": {},
+    "ref": "",
+    "reason": "No policy available",
+    "status": "Human review",
+    "answer": "No policy available",
+    "sources": [],
+    "amounts": {}
+  },
+  {
+    "case": "P003",
+    "scenario": "current",
+    "query": "Does the paid settlement match the expected net amount?",
+    "trace": [
+      {
+        "source": "Search index",
+        "query": "Does the paid settlement match the expected net amount?",
+        "ref": "SET-02",
+        "reason": "",
+        "document": "Net settlement reconciliation. Deduct refunds and fees from gross. Sum all paid credits."
+      }
+    ],
+    "policy": {
+      "text": "Net settlement reconciliation. Deduct refunds and fees from gross. Sum all paid credits.",
+      "topic": "settlement",
+      "from": "2026-01-01",
+      "until": "2027-01-01",
+      "formula": "gross-refund-fee"
+    },
+    "ref": "SET-02",
+    "reason": "",
+    "status": "Answered",
+    "answer": "₹500.00 short",
+    "sources": [
+      "SET-02",
+      "RAIL-P003",
+      "LED-P003"
+    ],
+    "amounts": {
+      "expected": 9750000,
+      "credited": 9700000
+    }
+  },
+  {
+    "case": "P004",
+    "scenario": "expired",
+    "query": "Net settlement reconciliation refunds fees credits effective 2026-12-25",
+    "trace": [
+      {
+        "source": "Search index",
+        "query": "Does the paid settlement match the expected net amount?",
+        "ref": "SET-01",
+        "reason": "Outside effective dates",
+        "document": "Does the paid settlement match the expected net amount? Compare gross minus fees only."
+      },
+      {
+        "source": "Policy registry",
+        "query": "Net settlement reconciliation refunds fees credits effective 2026-12-25",
+        "ref": "SET-02",
+        "reason": "",
+        "document": "Net settlement reconciliation. Deduct refunds and fees from gross. Sum all paid credits."
+      }
+    ],
+    "policy": {
+      "text": "Net settlement reconciliation. Deduct refunds and fees from gross. Sum all paid credits.",
+      "topic": "settlement",
+      "from": "2026-01-01",
+      "until": "2027-01-01",
+      "formula": "gross-refund-fee"
+    },
+    "ref": "SET-02",
+    "reason": "Settlement pending",
+    "status": "Human review",
+    "answer": "Settlement pending",
+    "sources": [
+      "SET-02",
+      "RAIL-P004",
+      "LED-P004"
+    ],
+    "amounts": {}
+  },
+  {
+    "case": "P004",
+    "scenario": "irrelevant",
+    "query": "Net settlement reconciliation refunds fees credits effective 2026-12-25",
+    "trace": [
+      {
+        "source": "Search index",
+        "query": "Does the paid settlement match the expected net amount?",
+        "ref": "REF-03",
+        "reason": "Wrong topic",
+        "document": "Does the paid settlement match the expected net amount? Refund routing FAQ."
+      },
+      {
+        "source": "Policy registry",
+        "query": "Net settlement reconciliation refunds fees credits effective 2026-12-25",
+        "ref": "SET-02",
+        "reason": "",
+        "document": "Net settlement reconciliation. Deduct refunds and fees from gross. Sum all paid credits."
+      }
+    ],
+    "policy": {
+      "text": "Net settlement reconciliation. Deduct refunds and fees from gross. Sum all paid credits.",
+      "topic": "settlement",
+      "from": "2026-01-01",
+      "until": "2027-01-01",
+      "formula": "gross-refund-fee"
+    },
+    "ref": "SET-02",
+    "reason": "Settlement pending",
+    "status": "Human review",
+    "answer": "Settlement pending",
+    "sources": [
+      "SET-02",
+      "RAIL-P004",
+      "LED-P004"
+    ],
+    "amounts": {}
+  },
+  {
+    "case": "P004",
+    "scenario": "missing",
+    "query": "Net settlement reconciliation refunds fees credits effective 2026-12-25",
+    "trace": [
+      {
+        "source": "Search index",
+        "query": "Does the paid settlement match the expected net amount?",
+        "ref": "SET-01",
+        "reason": "Outside effective dates",
+        "document": "Does the paid settlement match the expected net amount? Compare gross minus fees only."
+      },
+      {
+        "source": "Policy registry",
+        "query": "Net settlement reconciliation refunds fees credits effective 2026-12-25",
+        "ref": "SET-02",
+        "reason": "",
+        "document": "Net settlement reconciliation. Deduct refunds and fees from gross. Sum all paid credits."
+      }
+    ],
+    "policy": {
+      "text": "Net settlement reconciliation. Deduct refunds and fees from gross. Sum all paid credits.",
+      "topic": "settlement",
+      "from": "2026-01-01",
+      "until": "2027-01-01",
+      "formula": "gross-refund-fee"
+    },
+    "ref": "SET-02",
+    "reason": "Ledger record unavailable",
+    "status": "Human review",
+    "answer": "Ledger record unavailable",
+    "sources": [
+      "SET-02",
+      "RAIL-P004"
+    ],
+    "amounts": {}
+  },
+  {
+    "case": "P004",
+    "scenario": "unavailable",
+    "query": "Net settlement reconciliation refunds fees credits effective 2026-12-25",
+    "trace": [
+      {
+        "source": "Search index",
+        "query": "Does the paid settlement match the expected net amount?",
+        "ref": "SET-01",
+        "reason": "Outside effective dates",
+        "document": "Does the paid settlement match the expected net amount? Compare gross minus fees only."
+      },
+      {
+        "source": "Policy registry",
+        "query": "Net settlement reconciliation refunds fees credits effective 2026-12-25",
+        "ref": "",
+        "reason": "No policy available",
+        "document": ""
+      }
+    ],
+    "policy": {},
+    "ref": "",
+    "reason": "No policy available",
+    "status": "Human review",
+    "answer": "No policy available",
+    "sources": [],
+    "amounts": {}
+  },
+  {
+    "case": "P004",
+    "scenario": "current",
+    "query": "Does the paid settlement match the expected net amount?",
+    "trace": [
+      {
+        "source": "Search index",
+        "query": "Does the paid settlement match the expected net amount?",
+        "ref": "SET-02",
+        "reason": "",
+        "document": "Net settlement reconciliation. Deduct refunds and fees from gross. Sum all paid credits."
+      }
+    ],
+    "policy": {
+      "text": "Net settlement reconciliation. Deduct refunds and fees from gross. Sum all paid credits.",
+      "topic": "settlement",
+      "from": "2026-01-01",
+      "until": "2027-01-01",
+      "formula": "gross-refund-fee"
+    },
+    "ref": "SET-02",
+    "reason": "Settlement pending",
+    "status": "Human review",
+    "answer": "Settlement pending",
+    "sources": [
+      "SET-02",
+      "RAIL-P004",
+      "LED-P004"
+    ],
+    "amounts": {}
+  },
+  {
+    "case": "P005",
+    "scenario": "expired",
+    "query": "Net settlement reconciliation refunds fees credits effective 2026-12-25",
+    "trace": [
+      {
+        "source": "Search index",
+        "query": "Does the paid settlement match the expected net amount?",
+        "ref": "SET-01",
+        "reason": "Outside effective dates",
+        "document": "Does the paid settlement match the expected net amount? Compare gross minus fees only."
+      },
+      {
+        "source": "Policy registry",
+        "query": "Net settlement reconciliation refunds fees credits effective 2026-12-25",
+        "ref": "SET-02",
+        "reason": "",
+        "document": "Net settlement reconciliation. Deduct refunds and fees from gross. Sum all paid credits."
+      }
+    ],
+    "policy": {
+      "text": "Net settlement reconciliation. Deduct refunds and fees from gross. Sum all paid credits.",
+      "topic": "settlement",
+      "from": "2026-01-01",
+      "until": "2027-01-01",
+      "formula": "gross-refund-fee"
+    },
+    "ref": "SET-02",
+    "reason": "",
+    "status": "Answered",
+    "answer": "Amounts match",
+    "sources": [
+      "SET-02",
+      "RAIL-P005",
+      "LED-P005"
+    ],
+    "amounts": {
+      "expected": 9250000,
+      "credited": 9250000
+    }
+  },
+  {
+    "case": "P005",
+    "scenario": "irrelevant",
+    "query": "Net settlement reconciliation refunds fees credits effective 2026-12-25",
+    "trace": [
+      {
+        "source": "Search index",
+        "query": "Does the paid settlement match the expected net amount?",
+        "ref": "REF-03",
+        "reason": "Wrong topic",
+        "document": "Does the paid settlement match the expected net amount? Refund routing FAQ."
+      },
+      {
+        "source": "Policy registry",
+        "query": "Net settlement reconciliation refunds fees credits effective 2026-12-25",
+        "ref": "SET-02",
+        "reason": "",
+        "document": "Net settlement reconciliation. Deduct refunds and fees from gross. Sum all paid credits."
+      }
+    ],
+    "policy": {
+      "text": "Net settlement reconciliation. Deduct refunds and fees from gross. Sum all paid credits.",
+      "topic": "settlement",
+      "from": "2026-01-01",
+      "until": "2027-01-01",
+      "formula": "gross-refund-fee"
+    },
+    "ref": "SET-02",
+    "reason": "",
+    "status": "Answered",
+    "answer": "Amounts match",
+    "sources": [
+      "SET-02",
+      "RAIL-P005",
+      "LED-P005"
+    ],
+    "amounts": {
+      "expected": 9250000,
+      "credited": 9250000
+    }
+  },
+  {
+    "case": "P005",
+    "scenario": "missing",
+    "query": "Net settlement reconciliation refunds fees credits effective 2026-12-25",
+    "trace": [
+      {
+        "source": "Search index",
+        "query": "Does the paid settlement match the expected net amount?",
+        "ref": "SET-01",
+        "reason": "Outside effective dates",
+        "document": "Does the paid settlement match the expected net amount? Compare gross minus fees only."
+      },
+      {
+        "source": "Policy registry",
+        "query": "Net settlement reconciliation refunds fees credits effective 2026-12-25",
+        "ref": "SET-02",
+        "reason": "",
+        "document": "Net settlement reconciliation. Deduct refunds and fees from gross. Sum all paid credits."
+      }
+    ],
+    "policy": {
+      "text": "Net settlement reconciliation. Deduct refunds and fees from gross. Sum all paid credits.",
+      "topic": "settlement",
+      "from": "2026-01-01",
+      "until": "2027-01-01",
+      "formula": "gross-refund-fee"
+    },
+    "ref": "SET-02",
+    "reason": "Ledger record unavailable",
+    "status": "Human review",
+    "answer": "Ledger record unavailable",
+    "sources": [
+      "SET-02",
+      "RAIL-P005"
+    ],
+    "amounts": {}
+  },
+  {
+    "case": "P005",
+    "scenario": "unavailable",
+    "query": "Net settlement reconciliation refunds fees credits effective 2026-12-25",
+    "trace": [
+      {
+        "source": "Search index",
+        "query": "Does the paid settlement match the expected net amount?",
+        "ref": "SET-01",
+        "reason": "Outside effective dates",
+        "document": "Does the paid settlement match the expected net amount? Compare gross minus fees only."
+      },
+      {
+        "source": "Policy registry",
+        "query": "Net settlement reconciliation refunds fees credits effective 2026-12-25",
+        "ref": "",
+        "reason": "No policy available",
+        "document": ""
+      }
+    ],
+    "policy": {},
+    "ref": "",
+    "reason": "No policy available",
+    "status": "Human review",
+    "answer": "No policy available",
+    "sources": [],
+    "amounts": {}
+  },
+  {
+    "case": "P005",
+    "scenario": "current",
+    "query": "Does the paid settlement match the expected net amount?",
+    "trace": [
+      {
+        "source": "Search index",
+        "query": "Does the paid settlement match the expected net amount?",
+        "ref": "SET-02",
+        "reason": "",
+        "document": "Net settlement reconciliation. Deduct refunds and fees from gross. Sum all paid credits."
+      }
+    ],
+    "policy": {
+      "text": "Net settlement reconciliation. Deduct refunds and fees from gross. Sum all paid credits.",
+      "topic": "settlement",
+      "from": "2026-01-01",
+      "until": "2027-01-01",
+      "formula": "gross-refund-fee"
+    },
+    "ref": "SET-02",
+    "reason": "",
+    "status": "Answered",
+    "answer": "Amounts match",
+    "sources": [
+      "SET-02",
+      "RAIL-P005",
+      "LED-P005"
+    ],
+    "amounts": {
+      "expected": 9250000,
+      "credited": 9250000
+    }
+  },
+  {
+    "case": "P006",
+    "scenario": "expired",
+    "query": "Net settlement reconciliation refunds fees credits effective 2026-12-25",
+    "trace": [
+      {
+        "source": "Search index",
+        "query": "Does the paid settlement match the expected net amount?",
+        "ref": "SET-01",
+        "reason": "Outside effective dates",
+        "document": "Does the paid settlement match the expected net amount? Compare gross minus fees only."
+      },
+      {
+        "source": "Policy registry",
+        "query": "Net settlement reconciliation refunds fees credits effective 2026-12-25",
+        "ref": "SET-02",
+        "reason": "",
+        "document": "Net settlement reconciliation. Deduct refunds and fees from gross. Sum all paid credits."
+      }
+    ],
+    "policy": {
+      "text": "Net settlement reconciliation. Deduct refunds and fees from gross. Sum all paid credits.",
+      "topic": "settlement",
+      "from": "2026-01-01",
+      "until": "2027-01-01",
+      "formula": "gross-refund-fee"
+    },
+    "ref": "SET-02",
+    "reason": "",
+    "status": "Answered",
+    "answer": "Amounts match",
+    "sources": [
+      "SET-02",
+      "RAIL-P006",
+      "LED-P006"
+    ],
+    "amounts": {
+      "expected": 9250000,
+      "credited": 9250000
+    }
+  },
+  {
+    "case": "P006",
+    "scenario": "irrelevant",
+    "query": "Net settlement reconciliation refunds fees credits effective 2026-12-25",
+    "trace": [
+      {
+        "source": "Search index",
+        "query": "Does the paid settlement match the expected net amount?",
+        "ref": "REF-03",
+        "reason": "Wrong topic",
+        "document": "Does the paid settlement match the expected net amount? Refund routing FAQ."
+      },
+      {
+        "source": "Policy registry",
+        "query": "Net settlement reconciliation refunds fees credits effective 2026-12-25",
+        "ref": "SET-02",
+        "reason": "",
+        "document": "Net settlement reconciliation. Deduct refunds and fees from gross. Sum all paid credits."
+      }
+    ],
+    "policy": {
+      "text": "Net settlement reconciliation. Deduct refunds and fees from gross. Sum all paid credits.",
+      "topic": "settlement",
+      "from": "2026-01-01",
+      "until": "2027-01-01",
+      "formula": "gross-refund-fee"
+    },
+    "ref": "SET-02",
+    "reason": "",
+    "status": "Answered",
+    "answer": "Amounts match",
+    "sources": [
+      "SET-02",
+      "RAIL-P006",
+      "LED-P006"
+    ],
+    "amounts": {
+      "expected": 9250000,
+      "credited": 9250000
+    }
+  },
+  {
+    "case": "P006",
+    "scenario": "missing",
+    "query": "Net settlement reconciliation refunds fees credits effective 2026-12-25",
+    "trace": [
+      {
+        "source": "Search index",
+        "query": "Does the paid settlement match the expected net amount?",
+        "ref": "SET-01",
+        "reason": "Outside effective dates",
+        "document": "Does the paid settlement match the expected net amount? Compare gross minus fees only."
+      },
+      {
+        "source": "Policy registry",
+        "query": "Net settlement reconciliation refunds fees credits effective 2026-12-25",
+        "ref": "SET-02",
+        "reason": "",
+        "document": "Net settlement reconciliation. Deduct refunds and fees from gross. Sum all paid credits."
+      }
+    ],
+    "policy": {
+      "text": "Net settlement reconciliation. Deduct refunds and fees from gross. Sum all paid credits.",
+      "topic": "settlement",
+      "from": "2026-01-01",
+      "until": "2027-01-01",
+      "formula": "gross-refund-fee"
+    },
+    "ref": "SET-02",
+    "reason": "Ledger record unavailable",
+    "status": "Human review",
+    "answer": "Ledger record unavailable",
+    "sources": [
+      "SET-02",
+      "RAIL-P006"
+    ],
+    "amounts": {}
+  },
+  {
+    "case": "P006",
+    "scenario": "unavailable",
+    "query": "Net settlement reconciliation refunds fees credits effective 2026-12-25",
+    "trace": [
+      {
+        "source": "Search index",
+        "query": "Does the paid settlement match the expected net amount?",
+        "ref": "SET-01",
+        "reason": "Outside effective dates",
+        "document": "Does the paid settlement match the expected net amount? Compare gross minus fees only."
+      },
+      {
+        "source": "Policy registry",
+        "query": "Net settlement reconciliation refunds fees credits effective 2026-12-25",
+        "ref": "",
+        "reason": "No policy available",
+        "document": ""
+      }
+    ],
+    "policy": {},
+    "ref": "",
+    "reason": "No policy available",
+    "status": "Human review",
+    "answer": "No policy available",
+    "sources": [],
+    "amounts": {}
+  },
+  {
+    "case": "P006",
+    "scenario": "current",
+    "query": "Does the paid settlement match the expected net amount?",
+    "trace": [
+      {
+        "source": "Search index",
+        "query": "Does the paid settlement match the expected net amount?",
+        "ref": "SET-02",
+        "reason": "",
+        "document": "Net settlement reconciliation. Deduct refunds and fees from gross. Sum all paid credits."
+      }
+    ],
+    "policy": {
+      "text": "Net settlement reconciliation. Deduct refunds and fees from gross. Sum all paid credits.",
+      "topic": "settlement",
+      "from": "2026-01-01",
+      "until": "2027-01-01",
+      "formula": "gross-refund-fee"
+    },
+    "ref": "SET-02",
+    "reason": "",
+    "status": "Answered",
+    "answer": "Amounts match",
+    "sources": [
+      "SET-02",
+      "RAIL-P006",
+      "LED-P006"
+    ],
+    "amounts": {
+      "expected": 9250000,
+      "credited": 9250000
+    }
+  }
+]

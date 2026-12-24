@@ -1,0 +1,5 @@
+{
+ "SET-01":{"text":"Does the paid settlement match the expected net amount? Compare gross minus fees only.","topic":"settlement","from":"2024-01-01","until":"2026-01-01","formula":"gross-fee"},
+ "REF-03":{"text":"Does the paid settlement match the expected net amount? Refund routing FAQ.","topic":"refund routing","from":"2026-01-01","until":"2027-01-01","formula":null},
+ "SET-02":{"text":"Net settlement reconciliation. Deduct refunds and fees from gross. Sum all paid credits.","topic":"settlement","from":"2026-01-01","until":"2027-01-01","formula":"gross-refund-fee"}
+}

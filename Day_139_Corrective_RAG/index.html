@@ -1,0 +1,43 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Payment Copilot</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f6f8;color:#162d40;font:16px/1.5 Arial,sans-serif}main,nav{width:min(1120px,92%);margin:auto}header{background:#102a3d;color:white}nav,.row,form{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}nav{height:70px}nav b{font-size:20px}nav span{color:#9deada}h1{letter-spacing:-1px;margin:0;font-size:34px}h2{font-size:21px;margin:0}form{margin:34px 0 24px}select,button{border:1px solid #d3dee6;padding:12px;background:white;border-radius:9px;font:600 15px Arial;color:inherit}button{background:#076c61;color:white;cursor:pointer;padding:13px 21px;border:none}.grid{display:grid;grid-template-columns:1.25fr 1fr;gap:18px}section{background:white;border:1px solid #dce5eb;border-radius:16px;padding:26px;margin-bottom:18px}small,label{color:#5c7182;font-size:14px}label{display:block;margin-bottom:6px}article{border-top:1px solid #e0e7eb;margin-top:19px;padding-top:18px}p{margin:9px 0;color:#425c6e}em{font:600 13px Arial;background:#def7ee;color:#056153;padding:7px 10px;border-radius:7px}.bad{background:#fff0dd;color:#994709}strong{display:block;font-size:26px;letter-spacing:-.6px}.result{background:#effaf7;color:#056153;padding:16px 20px;border-radius:10px;margin:22px 0}.result.bad{background:#fff4e7;color:#994709}a{color:#086b60;text-decoration:none;font-weight:bold}#sources{font:15px monospace;margin:9px 0}.metrics{display:flex;gap:36px;margin-top:22px}.metrics strong{font-size:23px}details{color:#627889;font-size:14px;cursor:pointer}summary{margin-top:8px}@media(max-width:850px){.grid{grid-template-columns:1fr}section{padding:18px}nav span{display:none}.metrics{flex-wrap:wrap}h1{font-size:28px}}
+</style>
+<header><nav><b>◈ &nbsp; Payment Copilot</b><span>Settlement investigations</span></nav></header>
+<main><form><h1>Corrective retrieval</h1><div class="row"><select name="case" aria-label="Payment"><option>P001<option>P002<option>P003<option>P004<option>P005<option selected>P006</select>
+<select name="scenario" aria-label="Scenario"><option value="expired">Expired policy<option value="irrelevant">Wrong topic<option value="missing">Missing ledger<option value="unavailable">Registry offline<option value="current">Current policy</select><button>Run investigation</button></div></form>
+<section class="row"><div><label id="caseid"></label><h2>Does the paid settlement match the expected net amount?</h2></div><a id="export" target="_blank">View JSON</a></section>
+<div class="grid"><section><div class="row"><h2>Evidence trail</h2><small id="count"></small></div><div id="trail"></div></section>
+<section><div class="row"><h2>Reconciliation</h2><em id="status"></em></div><div id="metrics" class="metrics"></div><div class="result" id="answer"></div><label>Accepted sources</label><div id="sources"></div></section></div></main>
+<script>
+const $=id=>document.getElementById(id),form=document.querySelector('form')
+function text(parent,tag,v,cls=''){let el=document.createElement(tag);el.textContent=v;el.className=cls;parent.append(el);return el}
+async function run(e){
+ e?.preventDefault()
+ let url='/run?'+new URLSearchParams(new FormData(form))
+ const controls=[...form.elements];controls.forEach(x=>x.disabled=true)
+ try{
+ let r=await fetch(url);if(!r.ok)throw Error()
+ let d=await r.json(),bad=d.status!=='Answered'
+ $('caseid').textContent=d.case+'   /   Settlement comparison'
+ $('export').href=url
+ $('count').textContent=d.trace.length+' '+(d.trace.length===1?'search':'searches')
+ $('trail').replaceChildren()
+ d.trace.forEach((x,i)=>{
+ let a=text($('trail'),'article',''),row=text(a,'div','','row')
+ text(row,'b','0'+(i+1)+'   /   '+x.source+'   ·   '+(x.ref||'No match'))
+ text(row,'em',x.reason||'Accepted',x.reason?'bad':'')
+ text(a,'p',x.document)
+ let det=text(a,'details','');text(det,'summary',i?'Rewritten query':'Original query');text(det,'p',x.query)
+ })
+ $('status').textContent=d.status;$('status').className=bad?'bad':''
+ $('metrics').replaceChildren()
+ for(let [k,v] of Object.entries(d.amounts)){
+ let box=text($('metrics'),'div','');text(box,'label',k==='expected'?'Expected':'Credited');text(box,'strong','₹'+(v/100).toLocaleString('en-IN',{minimumFractionDigits:2}))
+ }
+ $('answer').className='result'+(bad?' bad':'');$('answer').replaceChildren();text($('answer'),'strong',d.answer)
+ $('sources').textContent=d.sources.join('  ·  ')||'None'
+ }catch{document.querySelector('.grid').textContent='Investigation unavailable. Reload to retry.'}
+ finally{controls.forEach(x=>x.disabled=false)}
+}
+form.onsubmit=run;form.onchange=run;run()
+</script>
