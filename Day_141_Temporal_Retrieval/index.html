@@ -1,0 +1,45 @@
+<!doctype html><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><title>Payment Copilot | Policy history</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#142e42;background:#f2f5f8;font:16px/1.4 Arial,sans-serif}main,nav{width:min(1050px,93%);margin:auto}header{background:#102b3c;color:white}nav,form,.row,.controls{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}nav{height:68px}nav b{font-size:21px}nav span{color:#a7e1d6}i{display:inline-block;background:#85ecd1;height:17px;width:17px;transform:rotate(45deg);border-radius:4px;margin:0 15px 0 4px}h1,h2,p{margin:0}h1{font-size:32px;letter-spacing:-1px}h2{font-size:20px;letter-spacing:-.4px}form{margin:25px 0 21px}select,button{font:600 15px Arial;padding:12px 14px;border:1px solid #ccd9e3;border-radius:9px;background:white;color:inherit;cursor:pointer}button{background:#046d60;color:white;border-color:#046d60}section,article{background:white;padding:21px 25px;border-radius:15px;border:1px solid #dbe4eb;margin-bottom:17px}label,small{display:block;color:#526b80;font-size:15px}label{margin-bottom:4px}#facts b{font-size:21px}#compare{display:grid;grid-template-columns:1fr 1fr;gap:17px}strong{font-size:36px;letter-spacing:-1.2px}article p{margin:16px 0 7px;color:#556d7f}em{font:600 15px Arial;padding:8px 12px;border-radius:7px;background:#fff0d8;color:#924e04}.ok{background:#dff6ed;color:#006654}.selected{border-color:#61c7ae}table{width:100%;border-collapse:collapse;margin-top:14px;text-align:left}td,th{padding:12px 6px;border-top:1px solid #e2e9ed}th{font-size:14px;color:#5a7082;font-weight:500}td{font-size:16px}.picked{color:#00664f;background:#edfaf5;font-weight:600}a{color:#026c62;text-decoration:none;font-weight:600}.scroll{overflow:auto}.notice{grid-column:1/-1;background:#fff3da;color:#854806}.notice p{margin:9px 0;color:inherit}@media(max-width:850px){#compare{grid-template-columns:1fr}nav span{display:none}table{min-width:690px}section,article{padding:17px}h1{font-size:28px}}
+</style>
+<header><nav><b><i></i>Payment Copilot</b><span>Settlement investigations</span></nav></header>
+<main><form><h1>Policy history</h1><div class=controls>
+<select name=case aria-label="Payment"><option>T031<option>T101<option>T102</select>
+<select name=scenario aria-label="Document set"><option value=valid>Policy amendment<option value=missing>Missing date<option value=conflict>Conflicting dates<option value=overlap>Overlapping dates</select><button>Run investigation</button></div></form>
+<section class=row id=facts></section><div id=compare></div>
+<section><div class=row><h2>Policy documents</h2><a id=json target=_blank>View evidence</a></div><div class=scroll><table><thead><tr><th>Source</th><th>Published</th><th>Effective from</th><th>Valid through</th><th>Fee</th><th>Source page</th></tr></thead><tbody id=rows></tbody></table></div></section></main>
+<script>
+const $=id=>document.getElementById(id),form=document.querySelector('form')
+const money=n=>'₹'+(n/100).toLocaleString('en-IN'),date=s=>new Date(s+'T00:00:00Z').toLocaleDateString('en-GB',{timeZone:'UTC',day:'numeric',month:'short',year:'numeric'})
+function el(to,tag,text='',cls=''){let x=document.createElement(tag);x.textContent=text;x.className=cls;to.append(x);return x}
+async function draw(e){
+ e?.preventDefault()
+ let url='/run?'+new URLSearchParams(new FormData(form))
+ let controls=[...form.elements];controls.forEach(x=>x.disabled=true)
+ try{
+ const r=await fetch(url);if(!r.ok)throw Error()
+ const d=await r.json(),p=d.payment
+ $('json').href=url
+ for(let id of ['facts','compare','rows'])$(id).replaceChildren()
+ for(let [k,v] of [['Payment',d.case],['Captured',date(p.capture)],['Gross',money(p.gross)],['Credited',money(p.credit)],['Reviewed','26 Dec 2026']]){
+ const box=el($('facts'),'div');el(box,'label',k);el(box,'b',v)}
+ if(d.reason){
+ let box=el($('compare'),'article','','notice');el(box,'h2','Human review');el(box,'p',d.reason+' • Comparison withheld')
+ }else{
+ for(let [k,title] of [['current','Latest policy'],['historical','Policy at capture']]){
+ const a=d[k],box=el($('compare'),'article','',k==='historical'?'selected':'')
+ const head=el(box,'div','','row');el(head,'h2',title);el(head,'small',a.policy+'  /  '+a.fee)
+ el(box,'p','Expected credit')
+ let line=el(box,'div','','row');el(line,'strong',money(a.net))
+ el(line,'em',a.gap?money(Math.abs(a.gap))+(a.gap>0?' short':' over'):'Amounts match',a.gap?'':'ok')
+ }}
+ for(let doc of d.catalog.docs){
+ let tr=el($('rows'),'tr','',d.chosen.id===doc.id?'picked':'')
+ for(let value of [doc.id+'.pdf',date(doc.published),date(doc.start),date(doc.end),doc.fee,'Page '+doc.page])el(tr,'td',value)
+ }
+ if(d.catalog.blocked){let tr=el($('rows'),'tr');el(tr,'td',d.catalog.blocked+'.pdf');el(tr,'td','Held for date validation').colSpan=5}
+ }catch{document.querySelector('main').textContent='Investigation unavailable. Reload to retry.'}
+ finally{controls.forEach(x=>x.disabled=false)}
+}
+form.onsubmit=draw;form.onchange=draw;draw()
+</script>

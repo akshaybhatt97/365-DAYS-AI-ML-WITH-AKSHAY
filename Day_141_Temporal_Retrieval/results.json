@@ -1,0 +1,517 @@
+[
+  {
+    "case": "T031",
+    "mode": "valid",
+    "payment": {
+      "capture": "2026-10-31",
+      "gross": 10000000,
+      "credit": 9750000
+    },
+    "catalog": {
+      "docs": [
+        {
+          "id": "FEE-01",
+          "published": "2025-12-15",
+          "start": "2026-01-01",
+          "end": "2026-10-31",
+          "page": 2,
+          "fee": "2.50%",
+          "fee_page": 2,
+          "bps": 250
+        },
+        {
+          "id": "FEE-02",
+          "published": "2026-10-15",
+          "start": "2026-11-01",
+          "end": "2027-03-31",
+          "page": 2,
+          "fee": "2.00%",
+          "fee_page": 2,
+          "bps": 200
+        }
+      ],
+      "problem": "",
+      "blocked": ""
+    },
+    "chosen": {
+      "id": "FEE-01",
+      "published": "2025-12-15",
+      "start": "2026-01-01",
+      "end": "2026-10-31",
+      "page": 2,
+      "fee": "2.50%",
+      "fee_page": 2,
+      "bps": 250
+    },
+    "reason": "",
+    "current": {
+      "policy": "FEE-02",
+      "fee": "2.00%",
+      "net": 9800000,
+      "gap": 50000
+    },
+    "historical": {
+      "policy": "FEE-01",
+      "fee": "2.50%",
+      "net": 9750000,
+      "gap": 0
+    },
+    "status": "Compared"
+  },
+  {
+    "case": "T031",
+    "mode": "missing",
+    "payment": {
+      "capture": "2026-10-31",
+      "gross": 10000000,
+      "credit": 9750000
+    },
+    "catalog": {
+      "docs": [
+        {
+          "id": "FEE-01",
+          "published": "2025-12-15",
+          "start": "2026-01-01",
+          "end": "2026-10-31",
+          "page": 2,
+          "fee": "2.50%",
+          "fee_page": 2,
+          "bps": 250
+        }
+      ],
+      "problem": "Missing effective from fields",
+      "blocked": "MISSING"
+    },
+    "chosen": {},
+    "reason": "Missing effective from fields",
+    "current": {},
+    "historical": {},
+    "status": "Human review"
+  },
+  {
+    "case": "T031",
+    "mode": "conflict",
+    "payment": {
+      "capture": "2026-10-31",
+      "gross": 10000000,
+      "credit": 9750000
+    },
+    "catalog": {
+      "docs": [
+        {
+          "id": "FEE-01",
+          "published": "2025-12-15",
+          "start": "2026-01-01",
+          "end": "2026-10-31",
+          "page": 2,
+          "fee": "2.50%",
+          "fee_page": 2,
+          "bps": 250
+        }
+      ],
+      "problem": "Multiple effective from fields",
+      "blocked": "CONFLICT"
+    },
+    "chosen": {},
+    "reason": "Multiple effective from fields",
+    "current": {},
+    "historical": {},
+    "status": "Human review"
+  },
+  {
+    "case": "T031",
+    "mode": "overlap",
+    "payment": {
+      "capture": "2026-10-31",
+      "gross": 10000000,
+      "credit": 9750000
+    },
+    "catalog": {
+      "docs": [
+        {
+          "id": "FEE-01",
+          "published": "2025-12-15",
+          "start": "2026-01-01",
+          "end": "2026-10-31",
+          "page": 2,
+          "fee": "2.50%",
+          "fee_page": 2,
+          "bps": 250
+        },
+        {
+          "id": "OVERLAP",
+          "published": "2026-10-15",
+          "start": "2026-10-20",
+          "end": "2027-03-31",
+          "page": 2,
+          "fee": "2.00%",
+          "fee_page": 2,
+          "bps": 200
+        }
+      ],
+      "problem": "",
+      "blocked": ""
+    },
+    "chosen": {},
+    "reason": "Overlapping effective dates",
+    "current": {},
+    "historical": {},
+    "status": "Human review"
+  },
+  {
+    "case": "T101",
+    "mode": "valid",
+    "payment": {
+      "capture": "2026-11-01",
+      "gross": 10000000,
+      "credit": 9800000
+    },
+    "catalog": {
+      "docs": [
+        {
+          "id": "FEE-01",
+          "published": "2025-12-15",
+          "start": "2026-01-01",
+          "end": "2026-10-31",
+          "page": 2,
+          "fee": "2.50%",
+          "fee_page": 2,
+          "bps": 250
+        },
+        {
+          "id": "FEE-02",
+          "published": "2026-10-15",
+          "start": "2026-11-01",
+          "end": "2027-03-31",
+          "page": 2,
+          "fee": "2.00%",
+          "fee_page": 2,
+          "bps": 200
+        }
+      ],
+      "problem": "",
+      "blocked": ""
+    },
+    "chosen": {
+      "id": "FEE-02",
+      "published": "2026-10-15",
+      "start": "2026-11-01",
+      "end": "2027-03-31",
+      "page": 2,
+      "fee": "2.00%",
+      "fee_page": 2,
+      "bps": 200
+    },
+    "reason": "",
+    "current": {
+      "policy": "FEE-02",
+      "fee": "2.00%",
+      "net": 9800000,
+      "gap": 0
+    },
+    "historical": {
+      "policy": "FEE-02",
+      "fee": "2.00%",
+      "net": 9800000,
+      "gap": 0
+    },
+    "status": "Compared"
+  },
+  {
+    "case": "T101",
+    "mode": "missing",
+    "payment": {
+      "capture": "2026-11-01",
+      "gross": 10000000,
+      "credit": 9800000
+    },
+    "catalog": {
+      "docs": [
+        {
+          "id": "FEE-01",
+          "published": "2025-12-15",
+          "start": "2026-01-01",
+          "end": "2026-10-31",
+          "page": 2,
+          "fee": "2.50%",
+          "fee_page": 2,
+          "bps": 250
+        }
+      ],
+      "problem": "Missing effective from fields",
+      "blocked": "MISSING"
+    },
+    "chosen": {},
+    "reason": "Missing effective from fields",
+    "current": {},
+    "historical": {},
+    "status": "Human review"
+  },
+  {
+    "case": "T101",
+    "mode": "conflict",
+    "payment": {
+      "capture": "2026-11-01",
+      "gross": 10000000,
+      "credit": 9800000
+    },
+    "catalog": {
+      "docs": [
+        {
+          "id": "FEE-01",
+          "published": "2025-12-15",
+          "start": "2026-01-01",
+          "end": "2026-10-31",
+          "page": 2,
+          "fee": "2.50%",
+          "fee_page": 2,
+          "bps": 250
+        }
+      ],
+      "problem": "Multiple effective from fields",
+      "blocked": "CONFLICT"
+    },
+    "chosen": {},
+    "reason": "Multiple effective from fields",
+    "current": {},
+    "historical": {},
+    "status": "Human review"
+  },
+  {
+    "case": "T101",
+    "mode": "overlap",
+    "payment": {
+      "capture": "2026-11-01",
+      "gross": 10000000,
+      "credit": 9800000
+    },
+    "catalog": {
+      "docs": [
+        {
+          "id": "FEE-01",
+          "published": "2025-12-15",
+          "start": "2026-01-01",
+          "end": "2026-10-31",
+          "page": 2,
+          "fee": "2.50%",
+          "fee_page": 2,
+          "bps": 250
+        },
+        {
+          "id": "OVERLAP",
+          "published": "2026-10-15",
+          "start": "2026-10-20",
+          "end": "2027-03-31",
+          "page": 2,
+          "fee": "2.00%",
+          "fee_page": 2,
+          "bps": 200
+        }
+      ],
+      "problem": "",
+      "blocked": ""
+    },
+    "chosen": {
+      "id": "OVERLAP",
+      "published": "2026-10-15",
+      "start": "2026-10-20",
+      "end": "2027-03-31",
+      "page": 2,
+      "fee": "2.00%",
+      "fee_page": 2,
+      "bps": 200
+    },
+    "reason": "",
+    "current": {
+      "policy": "OVERLAP",
+      "fee": "2.00%",
+      "net": 9800000,
+      "gap": 0
+    },
+    "historical": {
+      "policy": "OVERLAP",
+      "fee": "2.00%",
+      "net": 9800000,
+      "gap": 0
+    },
+    "status": "Compared"
+  },
+  {
+    "case": "T102",
+    "mode": "valid",
+    "payment": {
+      "capture": "2026-11-02",
+      "gross": 10000000,
+      "credit": 9750000
+    },
+    "catalog": {
+      "docs": [
+        {
+          "id": "FEE-01",
+          "published": "2025-12-15",
+          "start": "2026-01-01",
+          "end": "2026-10-31",
+          "page": 2,
+          "fee": "2.50%",
+          "fee_page": 2,
+          "bps": 250
+        },
+        {
+          "id": "FEE-02",
+          "published": "2026-10-15",
+          "start": "2026-11-01",
+          "end": "2027-03-31",
+          "page": 2,
+          "fee": "2.00%",
+          "fee_page": 2,
+          "bps": 200
+        }
+      ],
+      "problem": "",
+      "blocked": ""
+    },
+    "chosen": {
+      "id": "FEE-02",
+      "published": "2026-10-15",
+      "start": "2026-11-01",
+      "end": "2027-03-31",
+      "page": 2,
+      "fee": "2.00%",
+      "fee_page": 2,
+      "bps": 200
+    },
+    "reason": "",
+    "current": {
+      "policy": "FEE-02",
+      "fee": "2.00%",
+      "net": 9800000,
+      "gap": 50000
+    },
+    "historical": {
+      "policy": "FEE-02",
+      "fee": "2.00%",
+      "net": 9800000,
+      "gap": 50000
+    },
+    "status": "Compared"
+  },
+  {
+    "case": "T102",
+    "mode": "missing",
+    "payment": {
+      "capture": "2026-11-02",
+      "gross": 10000000,
+      "credit": 9750000
+    },
+    "catalog": {
+      "docs": [
+        {
+          "id": "FEE-01",
+          "published": "2025-12-15",
+          "start": "2026-01-01",
+          "end": "2026-10-31",
+          "page": 2,
+          "fee": "2.50%",
+          "fee_page": 2,
+          "bps": 250
+        }
+      ],
+      "problem": "Missing effective from fields",
+      "blocked": "MISSING"
+    },
+    "chosen": {},
+    "reason": "Missing effective from fields",
+    "current": {},
+    "historical": {},
+    "status": "Human review"
+  },
+  {
+    "case": "T102",
+    "mode": "conflict",
+    "payment": {
+      "capture": "2026-11-02",
+      "gross": 10000000,
+      "credit": 9750000
+    },
+    "catalog": {
+      "docs": [
+        {
+          "id": "FEE-01",
+          "published": "2025-12-15",
+          "start": "2026-01-01",
+          "end": "2026-10-31",
+          "page": 2,
+          "fee": "2.50%",
+          "fee_page": 2,
+          "bps": 250
+        }
+      ],
+      "problem": "Multiple effective from fields",
+      "blocked": "CONFLICT"
+    },
+    "chosen": {},
+    "reason": "Multiple effective from fields",
+    "current": {},
+    "historical": {},
+    "status": "Human review"
+  },
+  {
+    "case": "T102",
+    "mode": "overlap",
+    "payment": {
+      "capture": "2026-11-02",
+      "gross": 10000000,
+      "credit": 9750000
+    },
+    "catalog": {
+      "docs": [
+        {
+          "id": "FEE-01",
+          "published": "2025-12-15",
+          "start": "2026-01-01",
+          "end": "2026-10-31",
+          "page": 2,
+          "fee": "2.50%",
+          "fee_page": 2,
+          "bps": 250
+        },
+        {
+          "id": "OVERLAP",
+          "published": "2026-10-15",
+          "start": "2026-10-20",
+          "end": "2027-03-31",
+          "page": 2,
+          "fee": "2.00%",
+          "fee_page": 2,
+          "bps": 200
+        }
+      ],
+      "problem": "",
+      "blocked": ""
+    },
+    "chosen": {
+      "id": "OVERLAP",
+      "published": "2026-10-15",
+      "start": "2026-10-20",
+      "end": "2027-03-31",
+      "page": 2,
+      "fee": "2.00%",
+      "fee_page": 2,
+      "bps": 200
+    },
+    "reason": "",
+    "current": {
+      "policy": "OVERLAP",
+      "fee": "2.00%",
+      "net": 9800000,
+      "gap": 50000
+    },
+    "historical": {
+      "policy": "OVERLAP",
+      "fee": "2.00%",
+      "net": 9800000,
+      "gap": 50000
+    },
+    "status": "Compared"
+  }
+]
