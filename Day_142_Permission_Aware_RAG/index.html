@@ -1,0 +1,57 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Payment Copilot | Policy search</title>
+<style>
+*{box-sizing:border-box}body{background:#f2f6f8;margin:0;color:#132f42;font:17px/1.45 Arial,sans-serif}nav,main{width:min(1050px,92%);margin:auto}header{background:#102b3c;color:#fff}nav,.row,form,.tabs{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}nav{height:70px}nav b{font-size:22px}nav span{color:#c6ede6}i{display:inline-block;background:#74e4c2;width:17px;height:17px;border-radius:4px;transform:rotate(45deg);margin:0 15px 0 4px}h1,h2,p{margin:0}h1{font-size:32px;letter-spacing:-1px}h2{font-size:21px;letter-spacing:-.4px}main>.row{margin:26px 0 22px}.tabs{gap:4px;background:#dfe8ed;border-radius:11px;padding:4px}button,select{border:0;border-radius:8px;cursor:pointer;font:600 15px Arial;background:none;padding:11px 16px;color:#486074}.active{background:white;color:#0d514d;box-shadow:0 1px 4px #112b3920}select{border:1px solid #cfdae1;color:#162f40;margin-left:7px}section,article,form{background:white;border:1px solid #dce6eb;border-radius:16px;padding:22px 26px;margin-bottom:18px}label,small{color:#526877;font-size:15px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}em{font:600 14px Arial;background:#fff0dd;color:#944407;padding:8px 10px;border-radius:7px}.ok{background:#dcf6ed;color:#05604c}.stats{display:grid;grid-template-columns:repeat(3,1fr);margin:22px 0}.stats b{display:block;font-size:32px}.stats div+div{padding-left:18px;border-left:1px solid #dee6ee}article>.row:last-child{padding-top:15px;border-top:1px solid #e1e8ec}code{font-size:16px}#answer{border-left:5px solid #0b8576}p{margin-top:9px}a{color:#03695c;text-decoration:none;font-weight:600;font-size:15px}#query{font-weight:600;font-size:18px;max-width:100%;margin:0}#bench .row{margin-bottom:12px}.barrow{display:grid;grid-template-columns:110px 1fr 1fr;align-items:center;gap:22px;border-top:1px solid #e3ebef;padding:17px 0}.track{background:#edf2f5;border-radius:5px;overflow:hidden;flex:1}.fill{background:#637ca1;height:18px}.barrow>div:last-child .fill{background:#138878}.barrow b{font-size:16px}.barrow .row{margin:0!important}.legend{border:0;font-weight:bold;font-size:15px;color:#54697c}.foot{padding-top:15px;border-top:1px solid #e3ebef}#hold{background:#e2f4ef;border-color:#bde4d8;color:#085b50}
+@media(max-width:800px){.grid{grid-template-columns:1fr}.barrow{grid-template-columns:60px 1fr 1fr;gap:10px}nav span{display:none}article,form,section{padding:15px}h1{font-size:27px}#query{font-size:15px;width:100%}.stats{gap:7px}.stats div+div{padding-left:8px}}
+</style>
+<header><nav><b><i></i>Payment Copilot</b><span>Coral &nbsp; / &nbsp; Settlement analyst</span></nav></header>
+<main><div class=row><h1>Permission-aware retrieval</h1><div class=tabs><button id=one class=active>Policy search</button><button id=all>Evaluation</button></div></div>
+<div id=single><form><select name=topic id=query aria-label="Question"></select><label>Result limit<select name=depth id=depth><option>1<option>2<option selected>3<option>5</select></label></form>
+<div id=cards class=grid></div><section id=answer></section></div>
+<div id=bench hidden><section><div class=row><h2>Correct policy found</h2><small>5 answerable questions per limit</small></div><div class="barrow legend"><span>Limit</span><span>Filter after cutoff</span><span>Filter before cutoff</span></div><div id=bars></div>
+<div class="row foot"><small>SQLite BM25 &nbsp; / &nbsp; 15 policy excerpts</small><a href="/report" target=_blank>View all runs</a></div></section>
+<section id=hold></section></div><p id=error role=alert></p></main>
+<script>
+const $=id=>document.getElementById(id)
+function add(parent,tag,text='',cls=''){let el=document.createElement(tag);el.className=cls;el.textContent=text;parent.append(el);return el}
+function card(path,title){
+ const box=add($('cards'),'article'),head=add(box,'div','','row')
+ add(head,'h2',title);add(head,'em',path.source?'Policy found':'No policy',path.source?'ok':'')
+ const stats=add(box,'div','','stats')
+ for(let [k,v] of [['Candidates',path.candidates],['Removed',path.filtered],['Accessible',path.visible.length]]){
+ let col=add(stats,'div');add(col,'small',k);add(col,'b',v)}
+ const f=add(box,'div','','row');add(f,'small','Matching policy');add(f,'code',path.source||'None')
+}
+async function run(){
+ const url='/run?'+new URLSearchParams(new FormData(document.querySelector('form')))
+ $('query').disabled=$('depth').disabled=true
+ try{
+ let r=await fetch(url);if(!r.ok)throw Error()
+ let d=await r.json()
+ $('cards').replaceChildren();$('answer').replaceChildren()
+ card(d.after,'Filter after cutoff');card(d.before,'Filter before cutoff')
+ const head=add($('answer'),'div','','row')
+ add(head,'h2',d.before.source?'Policy excerpt  ·  '+d.before.source:'Answer withheld')
+ add(head,'a','View JSON').href=url;head.lastChild.target='_blank'
+ add($('answer'),'p',d.answer)
+ }finally{$('query').disabled=$('depth').disabled=false}
+}
+async function start(){
+ const d=await (await fetch('/report')).json()
+ for(const s of d.trials.filter(x=>x.depth===1))$('query').add(new Option(s.question,s.topic))
+ for(const s of d.summary){
+ let row=add($('bars'),'div','','barrow');add(row,'b','Top '+s.depth)
+ for(const n of [s.after,s.before]){
+ let box=add(row,'div','','row');add(add(box,'div','','track'),'div','','fill').style.width=n/s.total*100+'%'
+ add(box,'b',n+' / '+s.total)
+ }}
+ let held=d.trials.filter(x=>x.topic==='hold')
+ add($('hold'),'h2','Restricted question  ·  Reserve hold release')
+ add($('hold'),'p','Both methods withheld the answer at '+held.filter(x=>!x.before.source&&!x.after.source).length+' of '+held.length+' result limits.')
+ await run()
+}
+function tab(flag){$('single').hidden=flag;$('bench').hidden=!flag;$('one').classList.toggle('active',!flag);$('all').classList.toggle('active',flag)}
+$('one').onclick=()=>tab(false);$('all').onclick=()=>tab(true)
+function fail(){$('error').textContent='Unable to load this run. Reload the page.';$('cards').replaceChildren();$('answer').replaceChildren()}
+document.querySelector('form').onchange=()=>run().catch(fail)
+start().catch(fail)
+</script>

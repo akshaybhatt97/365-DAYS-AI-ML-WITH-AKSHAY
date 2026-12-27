@@ -1,0 +1,8 @@
+{
+ "split":["How do I reconcile split settlement credits?", "reconcile split settlement credits","SET-06"],
+ "rate":["Which date determines the fee schedule?", "date fee schedule","FEE-02"],
+ "refund":["Do I deduct refunds from the settlement amount?", "deduct refunds settlement amount","REF-17"],
+ "pending":["When can I compare a pending settlement?", "pending settlement","PEN-12"],
+ "dispute":["What receipt belongs in the dispute evidence?", "receipt dispute evidence","DSP-08"],
+ "hold":["Who can release a reserve hold?", "release reserve hold",null]
+}

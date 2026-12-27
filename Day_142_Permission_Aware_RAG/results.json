@@ -1,0 +1,566 @@
+{
+  "summary": [
+    {
+      "depth": 1,
+      "total": 5,
+      "after": 1,
+      "before": 5
+    },
+    {
+      "depth": 2,
+      "total": 5,
+      "after": 2,
+      "before": 5
+    },
+    {
+      "depth": 3,
+      "total": 5,
+      "after": 4,
+      "before": 5
+    },
+    {
+      "depth": 5,
+      "total": 5,
+      "after": 5,
+      "before": 5
+    }
+  ],
+  "trials": [
+    {
+      "topic": "split",
+      "depth": 1,
+      "question": "How do I reconcile split settlement credits?",
+      "after": {
+        "candidates": 1,
+        "filtered": 1,
+        "visible": [],
+        "source": null
+      },
+      "before": {
+        "candidates": 1,
+        "filtered": 0,
+        "visible": [
+          "SET-06"
+        ],
+        "source": "SET-06"
+      },
+      "outcome": "Source found",
+      "answer": "For a settlement paid in multiple credits add the credits for the same reference before comparing the total with the expected net amount."
+    },
+    {
+      "topic": "rate",
+      "depth": 1,
+      "question": "Which date determines the fee schedule?",
+      "after": {
+        "candidates": 1,
+        "filtered": 1,
+        "visible": [],
+        "source": null
+      },
+      "before": {
+        "candidates": 1,
+        "filtered": 0,
+        "visible": [
+          "FEE-02"
+        ],
+        "source": "FEE-02"
+      },
+      "outcome": "Source found",
+      "answer": "Use the payment capture date to select the applicable fee schedule."
+    },
+    {
+      "topic": "refund",
+      "depth": 1,
+      "question": "Do I deduct refunds from the settlement amount?",
+      "after": {
+        "candidates": 1,
+        "filtered": 1,
+        "visible": [],
+        "source": null
+      },
+      "before": {
+        "candidates": 1,
+        "filtered": 0,
+        "visible": [
+          "REF-17"
+        ],
+        "source": "REF-17"
+      },
+      "outcome": "Source found",
+      "answer": "Deduct refunds and fees from gross sales to calculate the settlement amount."
+    },
+    {
+      "topic": "pending",
+      "depth": 1,
+      "question": "When can I compare a pending settlement?",
+      "after": {
+        "candidates": 1,
+        "filtered": 0,
+        "visible": [
+          "PEN-12"
+        ],
+        "source": "PEN-12"
+      },
+      "before": {
+        "candidates": 1,
+        "filtered": 0,
+        "visible": [
+          "PEN-12"
+        ],
+        "source": "PEN-12"
+      },
+      "outcome": "Source found",
+      "answer": "For a pending settlement wait for final confirmation before comparing the credit."
+    },
+    {
+      "topic": "dispute",
+      "depth": 1,
+      "question": "What receipt belongs in the dispute evidence?",
+      "after": {
+        "candidates": 1,
+        "filtered": 1,
+        "visible": [],
+        "source": null
+      },
+      "before": {
+        "candidates": 1,
+        "filtered": 0,
+        "visible": [
+          "DSP-08"
+        ],
+        "source": "DSP-08"
+      },
+      "outcome": "Source found",
+      "answer": "Include the original receipt and the transaction reference in the dispute evidence file."
+    },
+    {
+      "topic": "hold",
+      "depth": 1,
+      "question": "Who can release a reserve hold?",
+      "after": {
+        "candidates": 1,
+        "filtered": 1,
+        "visible": [],
+        "source": null
+      },
+      "before": {
+        "candidates": 0,
+        "filtered": 0,
+        "visible": [],
+        "source": null
+      },
+      "outcome": "Withheld",
+      "answer": "No applicable policy is available for this request."
+    },
+    {
+      "topic": "split",
+      "depth": 2,
+      "question": "How do I reconcile split settlement credits?",
+      "after": {
+        "candidates": 2,
+        "filtered": 2,
+        "visible": [],
+        "source": null
+      },
+      "before": {
+        "candidates": 2,
+        "filtered": 0,
+        "visible": [
+          "SET-06",
+          "PEN-12"
+        ],
+        "source": "SET-06"
+      },
+      "outcome": "Source found",
+      "answer": "For a settlement paid in multiple credits add the credits for the same reference before comparing the total with the expected net amount."
+    },
+    {
+      "topic": "rate",
+      "depth": 2,
+      "question": "Which date determines the fee schedule?",
+      "after": {
+        "candidates": 2,
+        "filtered": 1,
+        "visible": [
+          "FEE-02"
+        ],
+        "source": "FEE-02"
+      },
+      "before": {
+        "candidates": 1,
+        "filtered": 0,
+        "visible": [
+          "FEE-02"
+        ],
+        "source": "FEE-02"
+      },
+      "outcome": "Source found",
+      "answer": "Use the payment capture date to select the applicable fee schedule."
+    },
+    {
+      "topic": "refund",
+      "depth": 2,
+      "question": "Do I deduct refunds from the settlement amount?",
+      "after": {
+        "candidates": 2,
+        "filtered": 2,
+        "visible": [],
+        "source": null
+      },
+      "before": {
+        "candidates": 2,
+        "filtered": 0,
+        "visible": [
+          "REF-17",
+          "SET-06"
+        ],
+        "source": "REF-17"
+      },
+      "outcome": "Source found",
+      "answer": "Deduct refunds and fees from gross sales to calculate the settlement amount."
+    },
+    {
+      "topic": "pending",
+      "depth": 2,
+      "question": "When can I compare a pending settlement?",
+      "after": {
+        "candidates": 2,
+        "filtered": 1,
+        "visible": [
+          "PEN-12"
+        ],
+        "source": "PEN-12"
+      },
+      "before": {
+        "candidates": 2,
+        "filtered": 0,
+        "visible": [
+          "PEN-12",
+          "REF-17"
+        ],
+        "source": "PEN-12"
+      },
+      "outcome": "Source found",
+      "answer": "For a pending settlement wait for final confirmation before comparing the credit."
+    },
+    {
+      "topic": "dispute",
+      "depth": 2,
+      "question": "What receipt belongs in the dispute evidence?",
+      "after": {
+        "candidates": 2,
+        "filtered": 2,
+        "visible": [],
+        "source": null
+      },
+      "before": {
+        "candidates": 1,
+        "filtered": 0,
+        "visible": [
+          "DSP-08"
+        ],
+        "source": "DSP-08"
+      },
+      "outcome": "Source found",
+      "answer": "Include the original receipt and the transaction reference in the dispute evidence file."
+    },
+    {
+      "topic": "hold",
+      "depth": 2,
+      "question": "Who can release a reserve hold?",
+      "after": {
+        "candidates": 2,
+        "filtered": 2,
+        "visible": [],
+        "source": null
+      },
+      "before": {
+        "candidates": 0,
+        "filtered": 0,
+        "visible": [],
+        "source": null
+      },
+      "outcome": "Withheld",
+      "answer": "No applicable policy is available for this request."
+    },
+    {
+      "topic": "split",
+      "depth": 3,
+      "question": "How do I reconcile split settlement credits?",
+      "after": {
+        "candidates": 3,
+        "filtered": 3,
+        "visible": [],
+        "source": null
+      },
+      "before": {
+        "candidates": 3,
+        "filtered": 0,
+        "visible": [
+          "SET-06",
+          "PEN-12",
+          "REF-17"
+        ],
+        "source": "SET-06"
+      },
+      "outcome": "Source found",
+      "answer": "For a settlement paid in multiple credits add the credits for the same reference before comparing the total with the expected net amount."
+    },
+    {
+      "topic": "rate",
+      "depth": 3,
+      "question": "Which date determines the fee schedule?",
+      "after": {
+        "candidates": 2,
+        "filtered": 1,
+        "visible": [
+          "FEE-02"
+        ],
+        "source": "FEE-02"
+      },
+      "before": {
+        "candidates": 1,
+        "filtered": 0,
+        "visible": [
+          "FEE-02"
+        ],
+        "source": "FEE-02"
+      },
+      "outcome": "Source found",
+      "answer": "Use the payment capture date to select the applicable fee schedule."
+    },
+    {
+      "topic": "refund",
+      "depth": 3,
+      "question": "Do I deduct refunds from the settlement amount?",
+      "after": {
+        "candidates": 3,
+        "filtered": 2,
+        "visible": [
+          "REF-17"
+        ],
+        "source": "REF-17"
+      },
+      "before": {
+        "candidates": 3,
+        "filtered": 0,
+        "visible": [
+          "REF-17",
+          "SET-06",
+          "PEN-12"
+        ],
+        "source": "REF-17"
+      },
+      "outcome": "Source found",
+      "answer": "Deduct refunds and fees from gross sales to calculate the settlement amount."
+    },
+    {
+      "topic": "pending",
+      "depth": 3,
+      "question": "When can I compare a pending settlement?",
+      "after": {
+        "candidates": 3,
+        "filtered": 2,
+        "visible": [
+          "PEN-12"
+        ],
+        "source": "PEN-12"
+      },
+      "before": {
+        "candidates": 3,
+        "filtered": 0,
+        "visible": [
+          "PEN-12",
+          "REF-17",
+          "SET-06"
+        ],
+        "source": "PEN-12"
+      },
+      "outcome": "Source found",
+      "answer": "For a pending settlement wait for final confirmation before comparing the credit."
+    },
+    {
+      "topic": "dispute",
+      "depth": 3,
+      "question": "What receipt belongs in the dispute evidence?",
+      "after": {
+        "candidates": 3,
+        "filtered": 2,
+        "visible": [
+          "DSP-08"
+        ],
+        "source": "DSP-08"
+      },
+      "before": {
+        "candidates": 1,
+        "filtered": 0,
+        "visible": [
+          "DSP-08"
+        ],
+        "source": "DSP-08"
+      },
+      "outcome": "Source found",
+      "answer": "Include the original receipt and the transaction reference in the dispute evidence file."
+    },
+    {
+      "topic": "hold",
+      "depth": 3,
+      "question": "Who can release a reserve hold?",
+      "after": {
+        "candidates": 2,
+        "filtered": 2,
+        "visible": [],
+        "source": null
+      },
+      "before": {
+        "candidates": 0,
+        "filtered": 0,
+        "visible": [],
+        "source": null
+      },
+      "outcome": "Withheld",
+      "answer": "No applicable policy is available for this request."
+    },
+    {
+      "topic": "split",
+      "depth": 5,
+      "question": "How do I reconcile split settlement credits?",
+      "after": {
+        "candidates": 5,
+        "filtered": 4,
+        "visible": [
+          "SET-06"
+        ],
+        "source": "SET-06"
+      },
+      "before": {
+        "candidates": 3,
+        "filtered": 0,
+        "visible": [
+          "SET-06",
+          "PEN-12",
+          "REF-17"
+        ],
+        "source": "SET-06"
+      },
+      "outcome": "Source found",
+      "answer": "For a settlement paid in multiple credits add the credits for the same reference before comparing the total with the expected net amount."
+    },
+    {
+      "topic": "rate",
+      "depth": 5,
+      "question": "Which date determines the fee schedule?",
+      "after": {
+        "candidates": 2,
+        "filtered": 1,
+        "visible": [
+          "FEE-02"
+        ],
+        "source": "FEE-02"
+      },
+      "before": {
+        "candidates": 1,
+        "filtered": 0,
+        "visible": [
+          "FEE-02"
+        ],
+        "source": "FEE-02"
+      },
+      "outcome": "Source found",
+      "answer": "Use the payment capture date to select the applicable fee schedule."
+    },
+    {
+      "topic": "refund",
+      "depth": 5,
+      "question": "Do I deduct refunds from the settlement amount?",
+      "after": {
+        "candidates": 5,
+        "filtered": 3,
+        "visible": [
+          "REF-17",
+          "SET-06"
+        ],
+        "source": "REF-17"
+      },
+      "before": {
+        "candidates": 3,
+        "filtered": 0,
+        "visible": [
+          "REF-17",
+          "SET-06",
+          "PEN-12"
+        ],
+        "source": "REF-17"
+      },
+      "outcome": "Source found",
+      "answer": "Deduct refunds and fees from gross sales to calculate the settlement amount."
+    },
+    {
+      "topic": "pending",
+      "depth": 5,
+      "question": "When can I compare a pending settlement?",
+      "after": {
+        "candidates": 5,
+        "filtered": 4,
+        "visible": [
+          "PEN-12"
+        ],
+        "source": "PEN-12"
+      },
+      "before": {
+        "candidates": 3,
+        "filtered": 0,
+        "visible": [
+          "PEN-12",
+          "REF-17",
+          "SET-06"
+        ],
+        "source": "PEN-12"
+      },
+      "outcome": "Source found",
+      "answer": "For a pending settlement wait for final confirmation before comparing the credit."
+    },
+    {
+      "topic": "dispute",
+      "depth": 5,
+      "question": "What receipt belongs in the dispute evidence?",
+      "after": {
+        "candidates": 3,
+        "filtered": 2,
+        "visible": [
+          "DSP-08"
+        ],
+        "source": "DSP-08"
+      },
+      "before": {
+        "candidates": 1,
+        "filtered": 0,
+        "visible": [
+          "DSP-08"
+        ],
+        "source": "DSP-08"
+      },
+      "outcome": "Source found",
+      "answer": "Include the original receipt and the transaction reference in the dispute evidence file."
+    },
+    {
+      "topic": "hold",
+      "depth": 5,
+      "question": "Who can release a reserve hold?",
+      "after": {
+        "candidates": 2,
+        "filtered": 2,
+        "visible": [],
+        "source": null
+      },
+      "before": {
+        "candidates": 0,
+        "filtered": 0,
+        "visible": [],
+        "source": null
+      },
+      "outcome": "Withheld",
+      "answer": "No applicable policy is available for this request."
+    }
+  ]
+}
