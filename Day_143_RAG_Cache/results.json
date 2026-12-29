@@ -1,0 +1,709 @@
+{
+  "trials": [
+    {
+      "topic": "split",
+      "question": "How do I reconcile split settlement credits?",
+      "mode": "revoked",
+      "event": "Access revoked",
+      "lifetime": 300,
+      "elapsed": 90,
+      "initial": "Returned",
+      "ttl": {
+        "cache": "Hit",
+        "result": "Returned",
+        "reason": "Unexpired entry",
+        "revision": 1,
+        "valid": false
+      },
+      "checked": {
+        "cache": "Hit",
+        "result": "Withheld",
+        "reason": "Access denied",
+        "revision": 0,
+        "valid": true
+      }
+    },
+    {
+      "topic": "rate",
+      "question": "Which date determines the fee schedule?",
+      "mode": "revoked",
+      "event": "Access revoked",
+      "lifetime": 300,
+      "elapsed": 90,
+      "initial": "Returned",
+      "ttl": {
+        "cache": "Hit",
+        "result": "Returned",
+        "reason": "Unexpired entry",
+        "revision": 1,
+        "valid": false
+      },
+      "checked": {
+        "cache": "Hit",
+        "result": "Withheld",
+        "reason": "Access denied",
+        "revision": 0,
+        "valid": true
+      }
+    },
+    {
+      "topic": "refund",
+      "question": "Do I deduct refunds from the settlement amount?",
+      "mode": "revoked",
+      "event": "Access revoked",
+      "lifetime": 300,
+      "elapsed": 90,
+      "initial": "Returned",
+      "ttl": {
+        "cache": "Hit",
+        "result": "Returned",
+        "reason": "Unexpired entry",
+        "revision": 1,
+        "valid": false
+      },
+      "checked": {
+        "cache": "Hit",
+        "result": "Withheld",
+        "reason": "Access denied",
+        "revision": 0,
+        "valid": true
+      }
+    },
+    {
+      "topic": "pending",
+      "question": "When can I compare a pending settlement?",
+      "mode": "revoked",
+      "event": "Access revoked",
+      "lifetime": 300,
+      "elapsed": 90,
+      "initial": "Returned",
+      "ttl": {
+        "cache": "Hit",
+        "result": "Returned",
+        "reason": "Unexpired entry",
+        "revision": 1,
+        "valid": false
+      },
+      "checked": {
+        "cache": "Hit",
+        "result": "Withheld",
+        "reason": "Access denied",
+        "revision": 0,
+        "valid": true
+      }
+    },
+    {
+      "topic": "dispute",
+      "question": "What receipt belongs in the dispute evidence?",
+      "mode": "revoked",
+      "event": "Access revoked",
+      "lifetime": 300,
+      "elapsed": 90,
+      "initial": "Returned",
+      "ttl": {
+        "cache": "Hit",
+        "result": "Returned",
+        "reason": "Unexpired entry",
+        "revision": 1,
+        "valid": false
+      },
+      "checked": {
+        "cache": "Hit",
+        "result": "Withheld",
+        "reason": "Access denied",
+        "revision": 0,
+        "valid": true
+      }
+    },
+    {
+      "topic": "split",
+      "question": "How do I reconcile split settlement credits?",
+      "mode": "same",
+      "event": "No change",
+      "lifetime": 300,
+      "elapsed": 90,
+      "initial": "Returned",
+      "ttl": {
+        "cache": "Hit",
+        "result": "Returned",
+        "reason": "Unexpired entry",
+        "revision": 1,
+        "valid": true
+      },
+      "checked": {
+        "cache": "Hit",
+        "result": "Returned",
+        "reason": "Access and version valid",
+        "revision": 1,
+        "valid": true
+      }
+    },
+    {
+      "topic": "rate",
+      "question": "Which date determines the fee schedule?",
+      "mode": "same",
+      "event": "No change",
+      "lifetime": 300,
+      "elapsed": 90,
+      "initial": "Returned",
+      "ttl": {
+        "cache": "Hit",
+        "result": "Returned",
+        "reason": "Unexpired entry",
+        "revision": 1,
+        "valid": true
+      },
+      "checked": {
+        "cache": "Hit",
+        "result": "Returned",
+        "reason": "Access and version valid",
+        "revision": 1,
+        "valid": true
+      }
+    },
+    {
+      "topic": "refund",
+      "question": "Do I deduct refunds from the settlement amount?",
+      "mode": "same",
+      "event": "No change",
+      "lifetime": 300,
+      "elapsed": 90,
+      "initial": "Returned",
+      "ttl": {
+        "cache": "Hit",
+        "result": "Returned",
+        "reason": "Unexpired entry",
+        "revision": 1,
+        "valid": true
+      },
+      "checked": {
+        "cache": "Hit",
+        "result": "Returned",
+        "reason": "Access and version valid",
+        "revision": 1,
+        "valid": true
+      }
+    },
+    {
+      "topic": "pending",
+      "question": "When can I compare a pending settlement?",
+      "mode": "same",
+      "event": "No change",
+      "lifetime": 300,
+      "elapsed": 90,
+      "initial": "Returned",
+      "ttl": {
+        "cache": "Hit",
+        "result": "Returned",
+        "reason": "Unexpired entry",
+        "revision": 1,
+        "valid": true
+      },
+      "checked": {
+        "cache": "Hit",
+        "result": "Returned",
+        "reason": "Access and version valid",
+        "revision": 1,
+        "valid": true
+      }
+    },
+    {
+      "topic": "dispute",
+      "question": "What receipt belongs in the dispute evidence?",
+      "mode": "same",
+      "event": "No change",
+      "lifetime": 300,
+      "elapsed": 90,
+      "initial": "Returned",
+      "ttl": {
+        "cache": "Hit",
+        "result": "Returned",
+        "reason": "Unexpired entry",
+        "revision": 1,
+        "valid": true
+      },
+      "checked": {
+        "cache": "Hit",
+        "result": "Returned",
+        "reason": "Access and version valid",
+        "revision": 1,
+        "valid": true
+      }
+    },
+    {
+      "topic": "split",
+      "question": "How do I reconcile split settlement credits?",
+      "mode": "updated",
+      "event": "Policy revised",
+      "lifetime": 300,
+      "elapsed": 90,
+      "initial": "Returned",
+      "ttl": {
+        "cache": "Hit",
+        "result": "Returned",
+        "reason": "Unexpired entry",
+        "revision": 1,
+        "valid": false
+      },
+      "checked": {
+        "cache": "Hit",
+        "result": "Returned",
+        "reason": "Revision changed",
+        "revision": 2,
+        "valid": true
+      }
+    },
+    {
+      "topic": "rate",
+      "question": "Which date determines the fee schedule?",
+      "mode": "updated",
+      "event": "Policy revised",
+      "lifetime": 300,
+      "elapsed": 90,
+      "initial": "Returned",
+      "ttl": {
+        "cache": "Hit",
+        "result": "Returned",
+        "reason": "Unexpired entry",
+        "revision": 1,
+        "valid": false
+      },
+      "checked": {
+        "cache": "Hit",
+        "result": "Returned",
+        "reason": "Revision changed",
+        "revision": 2,
+        "valid": true
+      }
+    },
+    {
+      "topic": "refund",
+      "question": "Do I deduct refunds from the settlement amount?",
+      "mode": "updated",
+      "event": "Policy revised",
+      "lifetime": 300,
+      "elapsed": 90,
+      "initial": "Returned",
+      "ttl": {
+        "cache": "Hit",
+        "result": "Returned",
+        "reason": "Unexpired entry",
+        "revision": 1,
+        "valid": false
+      },
+      "checked": {
+        "cache": "Hit",
+        "result": "Returned",
+        "reason": "Revision changed",
+        "revision": 2,
+        "valid": true
+      }
+    },
+    {
+      "topic": "pending",
+      "question": "When can I compare a pending settlement?",
+      "mode": "updated",
+      "event": "Policy revised",
+      "lifetime": 300,
+      "elapsed": 90,
+      "initial": "Returned",
+      "ttl": {
+        "cache": "Hit",
+        "result": "Returned",
+        "reason": "Unexpired entry",
+        "revision": 1,
+        "valid": false
+      },
+      "checked": {
+        "cache": "Hit",
+        "result": "Returned",
+        "reason": "Revision changed",
+        "revision": 2,
+        "valid": true
+      }
+    },
+    {
+      "topic": "dispute",
+      "question": "What receipt belongs in the dispute evidence?",
+      "mode": "updated",
+      "event": "Policy revised",
+      "lifetime": 300,
+      "elapsed": 90,
+      "initial": "Returned",
+      "ttl": {
+        "cache": "Hit",
+        "result": "Returned",
+        "reason": "Unexpired entry",
+        "revision": 1,
+        "valid": false
+      },
+      "checked": {
+        "cache": "Hit",
+        "result": "Returned",
+        "reason": "Revision changed",
+        "revision": 2,
+        "valid": true
+      }
+    },
+    {
+      "topic": "split",
+      "question": "How do I reconcile split settlement credits?",
+      "mode": "deleted",
+      "event": "Source deleted",
+      "lifetime": 300,
+      "elapsed": 90,
+      "initial": "Returned",
+      "ttl": {
+        "cache": "Hit",
+        "result": "Returned",
+        "reason": "Unexpired entry",
+        "revision": 1,
+        "valid": false
+      },
+      "checked": {
+        "cache": "Hit",
+        "result": "Withheld",
+        "reason": "Source unavailable",
+        "revision": 0,
+        "valid": true
+      }
+    },
+    {
+      "topic": "rate",
+      "question": "Which date determines the fee schedule?",
+      "mode": "deleted",
+      "event": "Source deleted",
+      "lifetime": 300,
+      "elapsed": 90,
+      "initial": "Returned",
+      "ttl": {
+        "cache": "Hit",
+        "result": "Returned",
+        "reason": "Unexpired entry",
+        "revision": 1,
+        "valid": false
+      },
+      "checked": {
+        "cache": "Hit",
+        "result": "Withheld",
+        "reason": "Source unavailable",
+        "revision": 0,
+        "valid": true
+      }
+    },
+    {
+      "topic": "refund",
+      "question": "Do I deduct refunds from the settlement amount?",
+      "mode": "deleted",
+      "event": "Source deleted",
+      "lifetime": 300,
+      "elapsed": 90,
+      "initial": "Returned",
+      "ttl": {
+        "cache": "Hit",
+        "result": "Returned",
+        "reason": "Unexpired entry",
+        "revision": 1,
+        "valid": false
+      },
+      "checked": {
+        "cache": "Hit",
+        "result": "Withheld",
+        "reason": "Source unavailable",
+        "revision": 0,
+        "valid": true
+      }
+    },
+    {
+      "topic": "pending",
+      "question": "When can I compare a pending settlement?",
+      "mode": "deleted",
+      "event": "Source deleted",
+      "lifetime": 300,
+      "elapsed": 90,
+      "initial": "Returned",
+      "ttl": {
+        "cache": "Hit",
+        "result": "Returned",
+        "reason": "Unexpired entry",
+        "revision": 1,
+        "valid": false
+      },
+      "checked": {
+        "cache": "Hit",
+        "result": "Withheld",
+        "reason": "Source unavailable",
+        "revision": 0,
+        "valid": true
+      }
+    },
+    {
+      "topic": "dispute",
+      "question": "What receipt belongs in the dispute evidence?",
+      "mode": "deleted",
+      "event": "Source deleted",
+      "lifetime": 300,
+      "elapsed": 90,
+      "initial": "Returned",
+      "ttl": {
+        "cache": "Hit",
+        "result": "Returned",
+        "reason": "Unexpired entry",
+        "revision": 1,
+        "valid": false
+      },
+      "checked": {
+        "cache": "Hit",
+        "result": "Withheld",
+        "reason": "Source unavailable",
+        "revision": 0,
+        "valid": true
+      }
+    },
+    {
+      "topic": "split",
+      "question": "How do I reconcile split settlement credits?",
+      "mode": "offline",
+      "event": "Access check unavailable",
+      "lifetime": 300,
+      "elapsed": 90,
+      "initial": "Returned",
+      "ttl": {
+        "cache": "Hit",
+        "result": "Returned",
+        "reason": "Unexpired entry",
+        "revision": 1,
+        "valid": false
+      },
+      "checked": {
+        "cache": "Hit",
+        "result": "Withheld",
+        "reason": "Access unverified",
+        "revision": 0,
+        "valid": true
+      }
+    },
+    {
+      "topic": "rate",
+      "question": "Which date determines the fee schedule?",
+      "mode": "offline",
+      "event": "Access check unavailable",
+      "lifetime": 300,
+      "elapsed": 90,
+      "initial": "Returned",
+      "ttl": {
+        "cache": "Hit",
+        "result": "Returned",
+        "reason": "Unexpired entry",
+        "revision": 1,
+        "valid": false
+      },
+      "checked": {
+        "cache": "Hit",
+        "result": "Withheld",
+        "reason": "Access unverified",
+        "revision": 0,
+        "valid": true
+      }
+    },
+    {
+      "topic": "refund",
+      "question": "Do I deduct refunds from the settlement amount?",
+      "mode": "offline",
+      "event": "Access check unavailable",
+      "lifetime": 300,
+      "elapsed": 90,
+      "initial": "Returned",
+      "ttl": {
+        "cache": "Hit",
+        "result": "Returned",
+        "reason": "Unexpired entry",
+        "revision": 1,
+        "valid": false
+      },
+      "checked": {
+        "cache": "Hit",
+        "result": "Withheld",
+        "reason": "Access unverified",
+        "revision": 0,
+        "valid": true
+      }
+    },
+    {
+      "topic": "pending",
+      "question": "When can I compare a pending settlement?",
+      "mode": "offline",
+      "event": "Access check unavailable",
+      "lifetime": 300,
+      "elapsed": 90,
+      "initial": "Returned",
+      "ttl": {
+        "cache": "Hit",
+        "result": "Returned",
+        "reason": "Unexpired entry",
+        "revision": 1,
+        "valid": false
+      },
+      "checked": {
+        "cache": "Hit",
+        "result": "Withheld",
+        "reason": "Access unverified",
+        "revision": 0,
+        "valid": true
+      }
+    },
+    {
+      "topic": "dispute",
+      "question": "What receipt belongs in the dispute evidence?",
+      "mode": "offline",
+      "event": "Access check unavailable",
+      "lifetime": 300,
+      "elapsed": 90,
+      "initial": "Returned",
+      "ttl": {
+        "cache": "Hit",
+        "result": "Returned",
+        "reason": "Unexpired entry",
+        "revision": 1,
+        "valid": false
+      },
+      "checked": {
+        "cache": "Hit",
+        "result": "Withheld",
+        "reason": "Access unverified",
+        "revision": 0,
+        "valid": true
+      }
+    },
+    {
+      "topic": "split",
+      "question": "How do I reconcile split settlement credits?",
+      "mode": "expired",
+      "event": "Cache expired",
+      "lifetime": 300,
+      "elapsed": 300,
+      "initial": "Returned",
+      "ttl": {
+        "cache": "Expired",
+        "result": "Returned",
+        "reason": "Fresh retrieval",
+        "revision": 1,
+        "valid": true
+      },
+      "checked": {
+        "cache": "Expired",
+        "result": "Returned",
+        "reason": "Fresh retrieval",
+        "revision": 1,
+        "valid": true
+      }
+    },
+    {
+      "topic": "rate",
+      "question": "Which date determines the fee schedule?",
+      "mode": "expired",
+      "event": "Cache expired",
+      "lifetime": 300,
+      "elapsed": 300,
+      "initial": "Returned",
+      "ttl": {
+        "cache": "Expired",
+        "result": "Returned",
+        "reason": "Fresh retrieval",
+        "revision": 1,
+        "valid": true
+      },
+      "checked": {
+        "cache": "Expired",
+        "result": "Returned",
+        "reason": "Fresh retrieval",
+        "revision": 1,
+        "valid": true
+      }
+    },
+    {
+      "topic": "refund",
+      "question": "Do I deduct refunds from the settlement amount?",
+      "mode": "expired",
+      "event": "Cache expired",
+      "lifetime": 300,
+      "elapsed": 300,
+      "initial": "Returned",
+      "ttl": {
+        "cache": "Expired",
+        "result": "Returned",
+        "reason": "Fresh retrieval",
+        "revision": 1,
+        "valid": true
+      },
+      "checked": {
+        "cache": "Expired",
+        "result": "Returned",
+        "reason": "Fresh retrieval",
+        "revision": 1,
+        "valid": true
+      }
+    },
+    {
+      "topic": "pending",
+      "question": "When can I compare a pending settlement?",
+      "mode": "expired",
+      "event": "Cache expired",
+      "lifetime": 300,
+      "elapsed": 300,
+      "initial": "Returned",
+      "ttl": {
+        "cache": "Expired",
+        "result": "Returned",
+        "reason": "Fresh retrieval",
+        "revision": 1,
+        "valid": true
+      },
+      "checked": {
+        "cache": "Expired",
+        "result": "Returned",
+        "reason": "Fresh retrieval",
+        "revision": 1,
+        "valid": true
+      }
+    },
+    {
+      "topic": "dispute",
+      "question": "What receipt belongs in the dispute evidence?",
+      "mode": "expired",
+      "event": "Cache expired",
+      "lifetime": 300,
+      "elapsed": 300,
+      "initial": "Returned",
+      "ttl": {
+        "cache": "Expired",
+        "result": "Returned",
+        "reason": "Fresh retrieval",
+        "revision": 1,
+        "valid": true
+      },
+      "checked": {
+        "cache": "Expired",
+        "result": "Returned",
+        "reason": "Fresh retrieval",
+        "revision": 1,
+        "valid": true
+      }
+    }
+  ],
+  "questions": {
+    "split": "How do I reconcile split settlement credits?",
+    "rate": "Which date determines the fee schedule?",
+    "refund": "Do I deduct refunds from the settlement amount?",
+    "pending": "When can I compare a pending settlement?",
+    "dispute": "What receipt belongs in the dispute evidence?"
+  },
+  "modes": {
+    "revoked": "Access revoked",
+    "same": "No change",
+    "updated": "Policy revised",
+    "deleted": "Source deleted",
+    "offline": "Access check unavailable",
+    "expired": "Cache expired"
+  }
+}

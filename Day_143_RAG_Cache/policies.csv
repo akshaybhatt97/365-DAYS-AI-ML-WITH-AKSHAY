@@ -1,0 +1,16 @@
+id,tenant,role,topic,title,body
+SET-06,Coral,analyst,split,Split credit reconciliation,For a settlement paid in multiple credits add the credits for the same reference before comparing the total with the expected net amount.
+ACQ-11,Reed,analyst,split,Settlement split credits,Reconcile split settlement credits using the batch ledger.
+OPS-24,Coral,supervisor,split,Split settlement credits,Reconcile split settlement credits against the exception register.
+PAY-51,Pine,analyst,split,Reconcile split credits,Reconcile split settlement credits after the final payout.
+FEE-02,Coral,analyst,rate,Fee effective date,Use the payment capture date to select the applicable fee schedule.
+FEE-21,Reed,analyst,rate,Payment fee schedule,Select the fee schedule by payment date for local accounts.
+REF-17,Coral,analyst,refund,Refund deductions,Deduct refunds and fees from gross sales to calculate the settlement amount.
+REF-04,Pine,analyst,refund,Settlement refund deductions,Deduct refunds from the settlement amount on posting.
+REF-05,Coral,supervisor,refund,Deduct refunds,Review settlement amount changes and deduct refunds.
+PEN-12,Coral,analyst,pending,Pending settlement,For a pending settlement wait for final confirmation before comparing the credit.
+DSP-08,Coral,analyst,dispute,Dispute evidence,Include the original receipt and the transaction reference in the dispute evidence file.
+DSP-09,Coral,supervisor,dispute,Dispute evidence checklist,Validate the dispute evidence receipt before referral.
+DSP-14,Pine,analyst,dispute,Dispute evidence receipt,Include the receipt for dispute evidence.
+HLD-41,Coral,supervisor,hold,Reserve hold release,Reserve hold release requires a second approver.
+HLD-25,Pine,analyst,hold,Reserve hold release,Refer reserve hold release to the treasury desk.

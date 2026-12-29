@@ -1,0 +1,69 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Payment Copilot | Cache review</title>
+<style>
+*{box-sizing:border-box}body{background:#f2f6f8;margin:0;color:#132f42;font:17px/1.45 Arial,sans-serif}nav,main{width:min(1050px,92%);margin:auto}header{background:#102b3c;color:#fff}nav,.row,form,.tabs{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}nav{height:70px}nav b{font-size:22px}nav span{color:#c6ede6}i{display:inline-block;background:#74e4c2;width:17px;height:17px;border-radius:4px;transform:rotate(45deg);margin:0 15px 0 4px}h1,h2,p{margin:0}h1{font-size:32px;letter-spacing:-1px}h2{font-size:21px;letter-spacing:-.4px}main>.row{margin:26px 0 22px}.tabs{gap:4px;background:#dfe8ed;border-radius:11px;padding:4px}button,select{border:0;border-radius:8px;cursor:pointer;font:600 15px Arial;background:none;padding:11px 16px;color:#486074}.active{background:white;color:#0d514d;box-shadow:0 1px 4px #112b3920}select{border:1px solid #cfdae1;color:#162f40;margin-left:7px}section,article,form{background:white;border:1px solid #dce6eb;border-radius:16px;padding:22px 26px;margin-bottom:18px}label,small{color:#526877;font-size:15px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}em{font:600 14px Arial;background:#fff0dd;color:#944407;padding:8px 10px;border-radius:7px}.ok{background:#dcf6ed;color:#05604c}.stats{display:grid;grid-template-columns:repeat(3,1fr);margin:22px 0}.stats b{display:block;font-size:32px}.stats div+div{padding-left:18px;border-left:1px solid #dee6ee}article>.row:last-child{padding-top:15px;border-top:1px solid #e1e8ec}code{font-size:16px}#answer{border-left:5px solid #0b8576}p{margin-top:9px}a{color:#03695c;text-decoration:none;font-weight:600;font-size:15px}#query{font-weight:600;font-size:18px;max-width:100%;margin:0}#bench .row{margin-bottom:12px}
+body{font-size:16px}h1{letter-spacing:-.8px}#mode{margin:0}#query{font-size:16px}form{gap:14px}form label{font-weight:500}select{display:block;margin-top:6px!important;max-width:100%}form label:first-child{flex:1;min-width:0}#query{width:100%}form label:last-child{min-width:30%}#mode{width:100%}.timeline{display:grid;grid-template-columns:1fr 1.3fr 1fr;gap:16px}.timeline>div+div{border-left:1px solid #dce5ed;padding-left:22px}.timeline b{font-size:18px;display:block;margin-top:5px}section .line{display:flex;align-items:center;gap:8px;color:#5d7384;font:14px monospace}section .line:before{content:'';width:9px;height:9px;border-radius:100%;background:#16887a}.line.mid:before{background:#ec9f43}article strong{display:block;margin:15px 0 3px;font-size:33px;letter-spacing:-1px}article p{margin:2px 0 17px;color:#50667a}article .row:last-child{font-size:15px}article em{background:#e9eff5;color:#425a70}article.good{border-color:#a7dcca}article.good strong{color:#067063}.danger strong,.danger td{color:#ac3a29}article.danger{border-color:#f1c5bb}table{border-collapse:collapse;width:100%;text-align:left;white-space:nowrap}th,td{border-top:1px solid #e0e8ec;padding:15px 8px}th{font-size:15px;color:#526877;font-weight:500}td{font-size:16px}td:nth-child(2),th:nth-child(2){text-align:center}td:last-child{color:#046e60;font-weight:600}.bad{color:#aa3a26;font-weight:600}.scroll{overflow:auto;margin-top:20px}#error{color:#ae341d}footer{padding:1px 4px 16px}
+@media(max-width:860px){.grid,.timeline{grid-template-columns:1fr}nav span{display:none}.timeline>div+div{border-left:0;padding-left:0}form label{width:100%;flex:auto!important}#query{font-size:14px}h1{font-size:27px}}
+</style>
+<header><nav><b><i></i>Payment Copilot</b><span>Coral &nbsp; / &nbsp; Settlement analyst</span></nav></header>
+<main><div class=row><h1>Cached answer review</h1><div class=tabs><button id=single class=active>Request replay</button><button id=all>Test results</button></div></div>
+<div id=run><form><label>Policy question<select id=query name=topic></select></label><label>Scenario<select id=mode name=mode></select></label></form>
+<section class=timeline id=steps></section>
+<div class=grid id=cards></div>
+<footer class=row><small id=clock></small><a id=export target=_blank>View run details</a></footer></div>
+<div id=suite hidden><section><div class=row><h2>Repeat requests by scenario</h2><small id=total></small></div>
+<div class=scroll><table><thead><tr><th>Scenario</th><th>Questions</th><th>Expiry only</th><th>Access + version check</th></tr></thead><tbody id=rows></tbody></table></div></section>
+<footer class=row><small>Coral &nbsp; / &nbsp; Analyst 07 &nbsp; / &nbsp; Five-minute cache</small><a href="/report" target=_blank>View full report</a></footer></div>
+<p id=error role=alert></p></main>
+<script>
+const $=id=>document.getElementById(id)
+function add(box,tag,t='',cls=''){const n=document.createElement(tag);n.className=cls;n.textContent=t;box.append(n);return n}
+function step(when,title,mid=false){
+ let col=add($('steps'),'div');add(col,'span',when,mid?'line mid':'line');add(col,'b',title)
+}
+function card(s,title){
+ let el=add($('cards'),'article','',s.valid?'good':'danger'),h=add(el,'div','','row')
+ add(h,'h2',title);add(h,'em',s.cache==='Hit'?'Cache hit':s.cache)
+ add(el,'strong','Answer '+s.result.toLowerCase());add(el,'p',s.reason)
+ let f=add(el,'div','','row');add(f,'small','Response version');add(f,'b',s.revision?'v'+s.revision:'None')
+}
+async function run(){
+ const url='/run?'+new URLSearchParams(new FormData(document.querySelector('form')))
+ $('query').disabled=$('mode').disabled=true
+ try{
+ const res=await fetch(url);if(!res.ok)throw Error()
+ const d=await res.json()
+ $('steps').replaceChildren();$('cards').replaceChildren()
+ step('00:00','Answer cached')
+ step('01:00',d.mode==='expired'?'Access unchanged':d.event,true)
+ step(d.elapsed===300?'05:00':'01:30','Question repeated')
+ card(d.ttl,'Expiry only');card(d.checked,'Access + version check')
+ $('clock').textContent='Analyst 07   /   '+d.lifetime+'s lifetime   /   '+(d.lifetime-d.elapsed)+'s remaining at repeat request'
+ $('export').href=url
+ }finally{$('query').disabled=$('mode').disabled=false}
+}
+function outcome(s){
+ if(s.result==='Withheld')return 'Withheld'
+ if(s.cache==='Expired')return 'Fetched again'
+ return 'Returned v'+s.revision
+}
+async function start(){
+ let report=await (await fetch('/report')).json()
+ $('total').textContent=report.trials.length+' runs'
+ for(let [k,v] of Object.entries(report.questions))$('query').add(new Option(v,k))
+ for(let [k,v] of Object.entries(report.modes)){
+ $('mode').add(new Option(v,k))
+ let list=report.trials.filter(s=>s.mode===k)
+ let tr=add($('rows'),'tr');add(tr,'td',v);add(tr,'td',list.length)
+ for(let col of ['ttl','checked']){
+ let outcomes=[...new Set(list.map(s=>outcome(s[col])))]
+ add(tr,'td',outcomes.join(', '),list.every(s=>s[col].valid)?'':'bad')
+ }
+ }
+ await run()
+}
+function tab(all){$('suite').hidden=!all;$('run').hidden=all;$('all').classList.toggle('active',all);$('single').classList.toggle('active',!all)}
+$('all').onclick=()=>tab(true);$('single').onclick=()=>tab(false)
+function fail(){$('error').textContent='Run unavailable. Reload to retry.';$('cards').replaceChildren();$('steps').replaceChildren()}
+document.querySelector('form').onchange=()=>run().catch(fail)
+start().catch(fail)
+</script>
