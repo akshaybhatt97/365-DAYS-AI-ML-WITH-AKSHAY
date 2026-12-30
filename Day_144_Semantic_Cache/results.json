@@ -1,0 +1,2102 @@
+{
+  "summary": [
+    {
+      "threshold": 80,
+      "same": 24,
+      "different": 24,
+      "baseline": {
+        "wrong": 24,
+        "reused": 23
+      },
+      "scoped": {
+        "wrong": 0,
+        "reused": 23
+      }
+    },
+    {
+      "threshold": 85,
+      "same": 24,
+      "different": 24,
+      "baseline": {
+        "wrong": 24,
+        "reused": 18
+      },
+      "scoped": {
+        "wrong": 0,
+        "reused": 18
+      }
+    },
+    {
+      "threshold": 90,
+      "same": 24,
+      "different": 24,
+      "baseline": {
+        "wrong": 24,
+        "reused": 16
+      },
+      "scoped": {
+        "wrong": 0,
+        "reused": 16
+      }
+    },
+    {
+      "threshold": 95,
+      "same": 24,
+      "different": 24,
+      "baseline": {
+        "wrong": 18,
+        "reused": 16
+      },
+      "scoped": {
+        "wrong": 0,
+        "reused": 16
+      }
+    },
+    {
+      "threshold": 98,
+      "same": 24,
+      "different": 24,
+      "baseline": {
+        "wrong": 0,
+        "reused": 1
+      },
+      "scoped": {
+        "wrong": 0,
+        "reused": 1
+      }
+    },
+    {
+      "threshold": 99,
+      "same": 24,
+      "different": 24,
+      "baseline": {
+        "wrong": 0,
+        "reused": 0
+      },
+      "scoped": {
+        "wrong": 0,
+        "reused": 0
+      }
+    }
+  ],
+  "cases": [
+    {
+      "first_id": "P003",
+      "second_id": "P004",
+      "first": "What is the settlement status of payment P003?",
+      "second": "What is the settlement status of payment P004?"
+    },
+    {
+      "first_id": "P003",
+      "second_id": "P003",
+      "first": "What is the settlement status of payment P003?",
+      "second": "What is the current settlement status of payment P003?"
+    },
+    {
+      "first_id": "P003",
+      "second_id": "P004",
+      "first": "Has payment P003 settled yet?",
+      "second": "Has payment P004 settled yet?"
+    },
+    {
+      "first_id": "P003",
+      "second_id": "P003",
+      "first": "Has payment P003 settled yet?",
+      "second": "Has payment P003 been settled yet?"
+    },
+    {
+      "first_id": "P003",
+      "second_id": "P004",
+      "first": "Check the settlement status for transaction P003.",
+      "second": "Check the settlement status for transaction P004."
+    },
+    {
+      "first_id": "P003",
+      "second_id": "P003",
+      "first": "Check the settlement status for transaction P003.",
+      "second": "Show the settlement status for transaction P003."
+    },
+    {
+      "first_id": "P004",
+      "second_id": "P003",
+      "first": "What is the settlement status of payment P004?",
+      "second": "What is the settlement status of payment P003?"
+    },
+    {
+      "first_id": "P004",
+      "second_id": "P004",
+      "first": "What is the settlement status of payment P004?",
+      "second": "What is the current settlement status of payment P004?"
+    },
+    {
+      "first_id": "P004",
+      "second_id": "P003",
+      "first": "Has payment P004 settled yet?",
+      "second": "Has payment P003 settled yet?"
+    },
+    {
+      "first_id": "P004",
+      "second_id": "P004",
+      "first": "Has payment P004 settled yet?",
+      "second": "Has payment P004 been settled yet?"
+    },
+    {
+      "first_id": "P004",
+      "second_id": "P003",
+      "first": "Check the settlement status for transaction P004.",
+      "second": "Check the settlement status for transaction P003."
+    },
+    {
+      "first_id": "P004",
+      "second_id": "P004",
+      "first": "Check the settlement status for transaction P004.",
+      "second": "Show the settlement status for transaction P004."
+    },
+    {
+      "first_id": "P017",
+      "second_id": "P018",
+      "first": "What is the settlement status of payment P017?",
+      "second": "What is the settlement status of payment P018?"
+    },
+    {
+      "first_id": "P017",
+      "second_id": "P017",
+      "first": "What is the settlement status of payment P017?",
+      "second": "What is the current settlement status of payment P017?"
+    },
+    {
+      "first_id": "P017",
+      "second_id": "P018",
+      "first": "Has payment P017 settled yet?",
+      "second": "Has payment P018 settled yet?"
+    },
+    {
+      "first_id": "P017",
+      "second_id": "P017",
+      "first": "Has payment P017 settled yet?",
+      "second": "Has payment P017 been settled yet?"
+    },
+    {
+      "first_id": "P017",
+      "second_id": "P018",
+      "first": "Check the settlement status for transaction P017.",
+      "second": "Check the settlement status for transaction P018."
+    },
+    {
+      "first_id": "P017",
+      "second_id": "P017",
+      "first": "Check the settlement status for transaction P017.",
+      "second": "Show the settlement status for transaction P017."
+    },
+    {
+      "first_id": "P018",
+      "second_id": "P017",
+      "first": "What is the settlement status of payment P018?",
+      "second": "What is the settlement status of payment P017?"
+    },
+    {
+      "first_id": "P018",
+      "second_id": "P018",
+      "first": "What is the settlement status of payment P018?",
+      "second": "What is the current settlement status of payment P018?"
+    },
+    {
+      "first_id": "P018",
+      "second_id": "P017",
+      "first": "Has payment P018 settled yet?",
+      "second": "Has payment P017 settled yet?"
+    },
+    {
+      "first_id": "P018",
+      "second_id": "P018",
+      "first": "Has payment P018 settled yet?",
+      "second": "Has payment P018 been settled yet?"
+    },
+    {
+      "first_id": "P018",
+      "second_id": "P017",
+      "first": "Check the settlement status for transaction P018.",
+      "second": "Check the settlement status for transaction P017."
+    },
+    {
+      "first_id": "P018",
+      "second_id": "P018",
+      "first": "Check the settlement status for transaction P018.",
+      "second": "Show the settlement status for transaction P018."
+    },
+    {
+      "first_id": "P101",
+      "second_id": "P102",
+      "first": "What is the settlement status of payment P101?",
+      "second": "What is the settlement status of payment P102?"
+    },
+    {
+      "first_id": "P101",
+      "second_id": "P101",
+      "first": "What is the settlement status of payment P101?",
+      "second": "What is the current settlement status of payment P101?"
+    },
+    {
+      "first_id": "P101",
+      "second_id": "P102",
+      "first": "Has payment P101 settled yet?",
+      "second": "Has payment P102 settled yet?"
+    },
+    {
+      "first_id": "P101",
+      "second_id": "P101",
+      "first": "Has payment P101 settled yet?",
+      "second": "Has payment P101 been settled yet?"
+    },
+    {
+      "first_id": "P101",
+      "second_id": "P102",
+      "first": "Check the settlement status for transaction P101.",
+      "second": "Check the settlement status for transaction P102."
+    },
+    {
+      "first_id": "P101",
+      "second_id": "P101",
+      "first": "Check the settlement status for transaction P101.",
+      "second": "Show the settlement status for transaction P101."
+    },
+    {
+      "first_id": "P102",
+      "second_id": "P101",
+      "first": "What is the settlement status of payment P102?",
+      "second": "What is the settlement status of payment P101?"
+    },
+    {
+      "first_id": "P102",
+      "second_id": "P102",
+      "first": "What is the settlement status of payment P102?",
+      "second": "What is the current settlement status of payment P102?"
+    },
+    {
+      "first_id": "P102",
+      "second_id": "P101",
+      "first": "Has payment P102 settled yet?",
+      "second": "Has payment P101 settled yet?"
+    },
+    {
+      "first_id": "P102",
+      "second_id": "P102",
+      "first": "Has payment P102 settled yet?",
+      "second": "Has payment P102 been settled yet?"
+    },
+    {
+      "first_id": "P102",
+      "second_id": "P101",
+      "first": "Check the settlement status for transaction P102.",
+      "second": "Check the settlement status for transaction P101."
+    },
+    {
+      "first_id": "P102",
+      "second_id": "P102",
+      "first": "Check the settlement status for transaction P102.",
+      "second": "Show the settlement status for transaction P102."
+    },
+    {
+      "first_id": "P250",
+      "second_id": "P251",
+      "first": "What is the settlement status of payment P250?",
+      "second": "What is the settlement status of payment P251?"
+    },
+    {
+      "first_id": "P250",
+      "second_id": "P250",
+      "first": "What is the settlement status of payment P250?",
+      "second": "What is the current settlement status of payment P250?"
+    },
+    {
+      "first_id": "P250",
+      "second_id": "P251",
+      "first": "Has payment P250 settled yet?",
+      "second": "Has payment P251 settled yet?"
+    },
+    {
+      "first_id": "P250",
+      "second_id": "P250",
+      "first": "Has payment P250 settled yet?",
+      "second": "Has payment P250 been settled yet?"
+    },
+    {
+      "first_id": "P250",
+      "second_id": "P251",
+      "first": "Check the settlement status for transaction P250.",
+      "second": "Check the settlement status for transaction P251."
+    },
+    {
+      "first_id": "P250",
+      "second_id": "P250",
+      "first": "Check the settlement status for transaction P250.",
+      "second": "Show the settlement status for transaction P250."
+    },
+    {
+      "first_id": "P251",
+      "second_id": "P250",
+      "first": "What is the settlement status of payment P251?",
+      "second": "What is the settlement status of payment P250?"
+    },
+    {
+      "first_id": "P251",
+      "second_id": "P251",
+      "first": "What is the settlement status of payment P251?",
+      "second": "What is the current settlement status of payment P251?"
+    },
+    {
+      "first_id": "P251",
+      "second_id": "P250",
+      "first": "Has payment P251 settled yet?",
+      "second": "Has payment P250 settled yet?"
+    },
+    {
+      "first_id": "P251",
+      "second_id": "P251",
+      "first": "Has payment P251 settled yet?",
+      "second": "Has payment P251 been settled yet?"
+    },
+    {
+      "first_id": "P251",
+      "second_id": "P250",
+      "first": "Check the settlement status for transaction P251.",
+      "second": "Check the settlement status for transaction P250."
+    },
+    {
+      "first_id": "P251",
+      "second_id": "P251",
+      "first": "Check the settlement status for transaction P251.",
+      "second": "Show the settlement status for transaction P251."
+    }
+  ],
+  "trials": [
+    {
+      "case": {
+        "first_id": "P003",
+        "second_id": "P004",
+        "first": "What is the settlement status of payment P003?",
+        "second": "What is the settlement status of payment P004?"
+      },
+      "threshold": 95,
+      "entry": {
+        "query": "What is the settlement status of payment P003?",
+        "answer": {
+          "payment": "P003",
+          "status": "Paid"
+        }
+      },
+      "score": 0.9518920570185846,
+      "baseline": {
+        "hit": true,
+        "reason": "Similarity passed",
+        "payment": "P003",
+        "status": "Paid",
+        "correct": false
+      },
+      "scoped": {
+        "hit": false,
+        "reason": "Payment ID changed",
+        "payment": "P004",
+        "status": "Pending",
+        "correct": true
+      },
+      "actual": {
+        "payment": "P004",
+        "status": "Pending"
+      },
+      "index": 0
+    },
+    {
+      "case": {
+        "first_id": "P003",
+        "second_id": "P003",
+        "first": "What is the settlement status of payment P003?",
+        "second": "What is the current settlement status of payment P003?"
+      },
+      "threshold": 95,
+      "entry": {
+        "query": "What is the settlement status of payment P003?",
+        "answer": {
+          "payment": "P003",
+          "status": "Paid"
+        }
+      },
+      "score": 0.9700913242128189,
+      "baseline": {
+        "hit": true,
+        "reason": "Similarity passed",
+        "payment": "P003",
+        "status": "Paid",
+        "correct": true
+      },
+      "scoped": {
+        "hit": true,
+        "reason": "Similarity passed",
+        "payment": "P003",
+        "status": "Paid",
+        "correct": true
+      },
+      "actual": {
+        "payment": "P003",
+        "status": "Paid"
+      },
+      "index": 1
+    },
+    {
+      "case": {
+        "first_id": "P003",
+        "second_id": "P004",
+        "first": "Has payment P003 settled yet?",
+        "second": "Has payment P004 settled yet?"
+      },
+      "threshold": 95,
+      "entry": {
+        "query": "Has payment P003 settled yet?",
+        "answer": {
+          "payment": "P003",
+          "status": "Paid"
+        }
+      },
+      "score": 0.949102518425976,
+      "baseline": {
+        "hit": false,
+        "reason": "Below threshold",
+        "payment": "P004",
+        "status": "Pending",
+        "correct": true
+      },
+      "scoped": {
+        "hit": false,
+        "reason": "Payment ID changed",
+        "payment": "P004",
+        "status": "Pending",
+        "correct": true
+      },
+      "actual": {
+        "payment": "P004",
+        "status": "Pending"
+      },
+      "index": 2
+    },
+    {
+      "case": {
+        "first_id": "P003",
+        "second_id": "P003",
+        "first": "Has payment P003 settled yet?",
+        "second": "Has payment P003 been settled yet?"
+      },
+      "threshold": 95,
+      "entry": {
+        "query": "Has payment P003 settled yet?",
+        "answer": {
+          "payment": "P003",
+          "status": "Paid"
+        }
+      },
+      "score": 0.9716351555479383,
+      "baseline": {
+        "hit": true,
+        "reason": "Similarity passed",
+        "payment": "P003",
+        "status": "Paid",
+        "correct": true
+      },
+      "scoped": {
+        "hit": true,
+        "reason": "Similarity passed",
+        "payment": "P003",
+        "status": "Paid",
+        "correct": true
+      },
+      "actual": {
+        "payment": "P003",
+        "status": "Paid"
+      },
+      "index": 3
+    },
+    {
+      "case": {
+        "first_id": "P003",
+        "second_id": "P004",
+        "first": "Check the settlement status for transaction P003.",
+        "second": "Check the settlement status for transaction P004."
+      },
+      "threshold": 95,
+      "entry": {
+        "query": "Check the settlement status for transaction P003.",
+        "answer": {
+          "payment": "P003",
+          "status": "Paid"
+        }
+      },
+      "score": 0.9615899714762117,
+      "baseline": {
+        "hit": true,
+        "reason": "Similarity passed",
+        "payment": "P003",
+        "status": "Paid",
+        "correct": false
+      },
+      "scoped": {
+        "hit": false,
+        "reason": "Payment ID changed",
+        "payment": "P004",
+        "status": "Pending",
+        "correct": true
+      },
+      "actual": {
+        "payment": "P004",
+        "status": "Pending"
+      },
+      "index": 4
+    },
+    {
+      "case": {
+        "first_id": "P003",
+        "second_id": "P003",
+        "first": "Check the settlement status for transaction P003.",
+        "second": "Show the settlement status for transaction P003."
+      },
+      "threshold": 95,
+      "entry": {
+        "query": "Check the settlement status for transaction P003.",
+        "answer": {
+          "payment": "P003",
+          "status": "Paid"
+        }
+      },
+      "score": 0.8089107623742516,
+      "baseline": {
+        "hit": false,
+        "reason": "Below threshold",
+        "payment": "P003",
+        "status": "Paid",
+        "correct": true
+      },
+      "scoped": {
+        "hit": false,
+        "reason": "Below threshold",
+        "payment": "P003",
+        "status": "Paid",
+        "correct": true
+      },
+      "actual": {
+        "payment": "P003",
+        "status": "Paid"
+      },
+      "index": 5
+    },
+    {
+      "case": {
+        "first_id": "P004",
+        "second_id": "P003",
+        "first": "What is the settlement status of payment P004?",
+        "second": "What is the settlement status of payment P003?"
+      },
+      "threshold": 95,
+      "entry": {
+        "query": "What is the settlement status of payment P004?",
+        "answer": {
+          "payment": "P004",
+          "status": "Pending"
+        }
+      },
+      "score": 0.9518920570185846,
+      "baseline": {
+        "hit": true,
+        "reason": "Similarity passed",
+        "payment": "P004",
+        "status": "Pending",
+        "correct": false
+      },
+      "scoped": {
+        "hit": false,
+        "reason": "Payment ID changed",
+        "payment": "P003",
+        "status": "Paid",
+        "correct": true
+      },
+      "actual": {
+        "payment": "P003",
+        "status": "Paid"
+      },
+      "index": 6
+    },
+    {
+      "case": {
+        "first_id": "P004",
+        "second_id": "P004",
+        "first": "What is the settlement status of payment P004?",
+        "second": "What is the current settlement status of payment P004?"
+      },
+      "threshold": 95,
+      "entry": {
+        "query": "What is the settlement status of payment P004?",
+        "answer": {
+          "payment": "P004",
+          "status": "Pending"
+        }
+      },
+      "score": 0.9779314177416929,
+      "baseline": {
+        "hit": true,
+        "reason": "Similarity passed",
+        "payment": "P004",
+        "status": "Pending",
+        "correct": true
+      },
+      "scoped": {
+        "hit": true,
+        "reason": "Similarity passed",
+        "payment": "P004",
+        "status": "Pending",
+        "correct": true
+      },
+      "actual": {
+        "payment": "P004",
+        "status": "Pending"
+      },
+      "index": 7
+    },
+    {
+      "case": {
+        "first_id": "P004",
+        "second_id": "P003",
+        "first": "Has payment P004 settled yet?",
+        "second": "Has payment P003 settled yet?"
+      },
+      "threshold": 95,
+      "entry": {
+        "query": "Has payment P004 settled yet?",
+        "answer": {
+          "payment": "P004",
+          "status": "Pending"
+        }
+      },
+      "score": 0.949102518425976,
+      "baseline": {
+        "hit": false,
+        "reason": "Below threshold",
+        "payment": "P003",
+        "status": "Paid",
+        "correct": true
+      },
+      "scoped": {
+        "hit": false,
+        "reason": "Payment ID changed",
+        "payment": "P003",
+        "status": "Paid",
+        "correct": true
+      },
+      "actual": {
+        "payment": "P003",
+        "status": "Paid"
+      },
+      "index": 8
+    },
+    {
+      "case": {
+        "first_id": "P004",
+        "second_id": "P004",
+        "first": "Has payment P004 settled yet?",
+        "second": "Has payment P004 been settled yet?"
+      },
+      "threshold": 95,
+      "entry": {
+        "query": "Has payment P004 settled yet?",
+        "answer": {
+          "payment": "P004",
+          "status": "Pending"
+        }
+      },
+      "score": 0.9733124098116565,
+      "baseline": {
+        "hit": true,
+        "reason": "Similarity passed",
+        "payment": "P004",
+        "status": "Pending",
+        "correct": true
+      },
+      "scoped": {
+        "hit": true,
+        "reason": "Similarity passed",
+        "payment": "P004",
+        "status": "Pending",
+        "correct": true
+      },
+      "actual": {
+        "payment": "P004",
+        "status": "Pending"
+      },
+      "index": 9
+    },
+    {
+      "case": {
+        "first_id": "P004",
+        "second_id": "P003",
+        "first": "Check the settlement status for transaction P004.",
+        "second": "Check the settlement status for transaction P003."
+      },
+      "threshold": 95,
+      "entry": {
+        "query": "Check the settlement status for transaction P004.",
+        "answer": {
+          "payment": "P004",
+          "status": "Pending"
+        }
+      },
+      "score": 0.9615899714762117,
+      "baseline": {
+        "hit": true,
+        "reason": "Similarity passed",
+        "payment": "P004",
+        "status": "Pending",
+        "correct": false
+      },
+      "scoped": {
+        "hit": false,
+        "reason": "Payment ID changed",
+        "payment": "P003",
+        "status": "Paid",
+        "correct": true
+      },
+      "actual": {
+        "payment": "P003",
+        "status": "Paid"
+      },
+      "index": 10
+    },
+    {
+      "case": {
+        "first_id": "P004",
+        "second_id": "P004",
+        "first": "Check the settlement status for transaction P004.",
+        "second": "Show the settlement status for transaction P004."
+      },
+      "threshold": 95,
+      "entry": {
+        "query": "Check the settlement status for transaction P004.",
+        "answer": {
+          "payment": "P004",
+          "status": "Pending"
+        }
+      },
+      "score": 0.7922356415210645,
+      "baseline": {
+        "hit": false,
+        "reason": "Below threshold",
+        "payment": "P004",
+        "status": "Pending",
+        "correct": true
+      },
+      "scoped": {
+        "hit": false,
+        "reason": "Below threshold",
+        "payment": "P004",
+        "status": "Pending",
+        "correct": true
+      },
+      "actual": {
+        "payment": "P004",
+        "status": "Pending"
+      },
+      "index": 11
+    },
+    {
+      "case": {
+        "first_id": "P017",
+        "second_id": "P018",
+        "first": "What is the settlement status of payment P017?",
+        "second": "What is the settlement status of payment P018?"
+      },
+      "threshold": 95,
+      "entry": {
+        "query": "What is the settlement status of payment P017?",
+        "answer": {
+          "payment": "P017",
+          "status": "Pending"
+        }
+      },
+      "score": 0.9466905641346991,
+      "baseline": {
+        "hit": false,
+        "reason": "Below threshold",
+        "payment": "P018",
+        "status": "Paid",
+        "correct": true
+      },
+      "scoped": {
+        "hit": false,
+        "reason": "Payment ID changed",
+        "payment": "P018",
+        "status": "Paid",
+        "correct": true
+      },
+      "actual": {
+        "payment": "P018",
+        "status": "Paid"
+      },
+      "index": 12
+    },
+    {
+      "case": {
+        "first_id": "P017",
+        "second_id": "P017",
+        "first": "What is the settlement status of payment P017?",
+        "second": "What is the current settlement status of payment P017?"
+      },
+      "threshold": 95,
+      "entry": {
+        "query": "What is the settlement status of payment P017?",
+        "answer": {
+          "payment": "P017",
+          "status": "Pending"
+        }
+      },
+      "score": 0.9749230861271911,
+      "baseline": {
+        "hit": true,
+        "reason": "Similarity passed",
+        "payment": "P017",
+        "status": "Pending",
+        "correct": true
+      },
+      "scoped": {
+        "hit": true,
+        "reason": "Similarity passed",
+        "payment": "P017",
+        "status": "Pending",
+        "correct": true
+      },
+      "actual": {
+        "payment": "P017",
+        "status": "Pending"
+      },
+      "index": 13
+    },
+    {
+      "case": {
+        "first_id": "P017",
+        "second_id": "P018",
+        "first": "Has payment P017 settled yet?",
+        "second": "Has payment P018 settled yet?"
+      },
+      "threshold": 95,
+      "entry": {
+        "query": "Has payment P017 settled yet?",
+        "answer": {
+          "payment": "P017",
+          "status": "Pending"
+        }
+      },
+      "score": 0.9377126719888459,
+      "baseline": {
+        "hit": false,
+        "reason": "Below threshold",
+        "payment": "P018",
+        "status": "Paid",
+        "correct": true
+      },
+      "scoped": {
+        "hit": false,
+        "reason": "Payment ID changed",
+        "payment": "P018",
+        "status": "Paid",
+        "correct": true
+      },
+      "actual": {
+        "payment": "P018",
+        "status": "Paid"
+      },
+      "index": 14
+    },
+    {
+      "case": {
+        "first_id": "P017",
+        "second_id": "P017",
+        "first": "Has payment P017 settled yet?",
+        "second": "Has payment P017 been settled yet?"
+      },
+      "threshold": 95,
+      "entry": {
+        "query": "Has payment P017 settled yet?",
+        "answer": {
+          "payment": "P017",
+          "status": "Pending"
+        }
+      },
+      "score": 0.9779807993275995,
+      "baseline": {
+        "hit": true,
+        "reason": "Similarity passed",
+        "payment": "P017",
+        "status": "Pending",
+        "correct": true
+      },
+      "scoped": {
+        "hit": true,
+        "reason": "Similarity passed",
+        "payment": "P017",
+        "status": "Pending",
+        "correct": true
+      },
+      "actual": {
+        "payment": "P017",
+        "status": "Pending"
+      },
+      "index": 15
+    },
+    {
+      "case": {
+        "first_id": "P017",
+        "second_id": "P018",
+        "first": "Check the settlement status for transaction P017.",
+        "second": "Check the settlement status for transaction P018."
+      },
+      "threshold": 95,
+      "entry": {
+        "query": "Check the settlement status for transaction P017.",
+        "answer": {
+          "payment": "P017",
+          "status": "Pending"
+        }
+      },
+      "score": 0.9576849349705574,
+      "baseline": {
+        "hit": true,
+        "reason": "Similarity passed",
+        "payment": "P017",
+        "status": "Pending",
+        "correct": false
+      },
+      "scoped": {
+        "hit": false,
+        "reason": "Payment ID changed",
+        "payment": "P018",
+        "status": "Paid",
+        "correct": true
+      },
+      "actual": {
+        "payment": "P018",
+        "status": "Paid"
+      },
+      "index": 16
+    },
+    {
+      "case": {
+        "first_id": "P017",
+        "second_id": "P017",
+        "first": "Check the settlement status for transaction P017.",
+        "second": "Show the settlement status for transaction P017."
+      },
+      "threshold": 95,
+      "entry": {
+        "query": "Check the settlement status for transaction P017.",
+        "answer": {
+          "payment": "P017",
+          "status": "Pending"
+        }
+      },
+      "score": 0.8542001621426091,
+      "baseline": {
+        "hit": false,
+        "reason": "Below threshold",
+        "payment": "P017",
+        "status": "Pending",
+        "correct": true
+      },
+      "scoped": {
+        "hit": false,
+        "reason": "Below threshold",
+        "payment": "P017",
+        "status": "Pending",
+        "correct": true
+      },
+      "actual": {
+        "payment": "P017",
+        "status": "Pending"
+      },
+      "index": 17
+    },
+    {
+      "case": {
+        "first_id": "P018",
+        "second_id": "P017",
+        "first": "What is the settlement status of payment P018?",
+        "second": "What is the settlement status of payment P017?"
+      },
+      "threshold": 95,
+      "entry": {
+        "query": "What is the settlement status of payment P018?",
+        "answer": {
+          "payment": "P018",
+          "status": "Paid"
+        }
+      },
+      "score": 0.9466905641346991,
+      "baseline": {
+        "hit": false,
+        "reason": "Below threshold",
+        "payment": "P017",
+        "status": "Pending",
+        "correct": true
+      },
+      "scoped": {
+        "hit": false,
+        "reason": "Payment ID changed",
+        "payment": "P017",
+        "status": "Pending",
+        "correct": true
+      },
+      "actual": {
+        "payment": "P017",
+        "status": "Pending"
+      },
+      "index": 18
+    },
+    {
+      "case": {
+        "first_id": "P018",
+        "second_id": "P018",
+        "first": "What is the settlement status of payment P018?",
+        "second": "What is the current settlement status of payment P018?"
+      },
+      "threshold": 95,
+      "entry": {
+        "query": "What is the settlement status of payment P018?",
+        "answer": {
+          "payment": "P018",
+          "status": "Paid"
+        }
+      },
+      "score": 0.9744853094720146,
+      "baseline": {
+        "hit": true,
+        "reason": "Similarity passed",
+        "payment": "P018",
+        "status": "Paid",
+        "correct": true
+      },
+      "scoped": {
+        "hit": true,
+        "reason": "Similarity passed",
+        "payment": "P018",
+        "status": "Paid",
+        "correct": true
+      },
+      "actual": {
+        "payment": "P018",
+        "status": "Paid"
+      },
+      "index": 19
+    },
+    {
+      "case": {
+        "first_id": "P018",
+        "second_id": "P017",
+        "first": "Has payment P018 settled yet?",
+        "second": "Has payment P017 settled yet?"
+      },
+      "threshold": 95,
+      "entry": {
+        "query": "Has payment P018 settled yet?",
+        "answer": {
+          "payment": "P018",
+          "status": "Paid"
+        }
+      },
+      "score": 0.9377126719888459,
+      "baseline": {
+        "hit": false,
+        "reason": "Below threshold",
+        "payment": "P017",
+        "status": "Pending",
+        "correct": true
+      },
+      "scoped": {
+        "hit": false,
+        "reason": "Payment ID changed",
+        "payment": "P017",
+        "status": "Pending",
+        "correct": true
+      },
+      "actual": {
+        "payment": "P017",
+        "status": "Pending"
+      },
+      "index": 20
+    },
+    {
+      "case": {
+        "first_id": "P018",
+        "second_id": "P018",
+        "first": "Has payment P018 settled yet?",
+        "second": "Has payment P018 been settled yet?"
+      },
+      "threshold": 95,
+      "entry": {
+        "query": "Has payment P018 settled yet?",
+        "answer": {
+          "payment": "P018",
+          "status": "Paid"
+        }
+      },
+      "score": 0.9759350666832398,
+      "baseline": {
+        "hit": true,
+        "reason": "Similarity passed",
+        "payment": "P018",
+        "status": "Paid",
+        "correct": true
+      },
+      "scoped": {
+        "hit": true,
+        "reason": "Similarity passed",
+        "payment": "P018",
+        "status": "Paid",
+        "correct": true
+      },
+      "actual": {
+        "payment": "P018",
+        "status": "Paid"
+      },
+      "index": 21
+    },
+    {
+      "case": {
+        "first_id": "P018",
+        "second_id": "P017",
+        "first": "Check the settlement status for transaction P018.",
+        "second": "Check the settlement status for transaction P017."
+      },
+      "threshold": 95,
+      "entry": {
+        "query": "Check the settlement status for transaction P018.",
+        "answer": {
+          "payment": "P018",
+          "status": "Paid"
+        }
+      },
+      "score": 0.9576849349705574,
+      "baseline": {
+        "hit": true,
+        "reason": "Similarity passed",
+        "payment": "P018",
+        "status": "Paid",
+        "correct": false
+      },
+      "scoped": {
+        "hit": false,
+        "reason": "Payment ID changed",
+        "payment": "P017",
+        "status": "Pending",
+        "correct": true
+      },
+      "actual": {
+        "payment": "P017",
+        "status": "Pending"
+      },
+      "index": 22
+    },
+    {
+      "case": {
+        "first_id": "P018",
+        "second_id": "P018",
+        "first": "Check the settlement status for transaction P018.",
+        "second": "Show the settlement status for transaction P018."
+      },
+      "threshold": 95,
+      "entry": {
+        "query": "Check the settlement status for transaction P018.",
+        "answer": {
+          "payment": "P018",
+          "status": "Paid"
+        }
+      },
+      "score": 0.8458968846286203,
+      "baseline": {
+        "hit": false,
+        "reason": "Below threshold",
+        "payment": "P018",
+        "status": "Paid",
+        "correct": true
+      },
+      "scoped": {
+        "hit": false,
+        "reason": "Below threshold",
+        "payment": "P018",
+        "status": "Paid",
+        "correct": true
+      },
+      "actual": {
+        "payment": "P018",
+        "status": "Paid"
+      },
+      "index": 23
+    },
+    {
+      "case": {
+        "first_id": "P101",
+        "second_id": "P102",
+        "first": "What is the settlement status of payment P101?",
+        "second": "What is the settlement status of payment P102?"
+      },
+      "threshold": 95,
+      "entry": {
+        "query": "What is the settlement status of payment P101?",
+        "answer": {
+          "payment": "P101",
+          "status": "Paid"
+        }
+      },
+      "score": 0.9652178369239088,
+      "baseline": {
+        "hit": true,
+        "reason": "Similarity passed",
+        "payment": "P101",
+        "status": "Paid",
+        "correct": false
+      },
+      "scoped": {
+        "hit": false,
+        "reason": "Payment ID changed",
+        "payment": "P102",
+        "status": "Pending",
+        "correct": true
+      },
+      "actual": {
+        "payment": "P102",
+        "status": "Pending"
+      },
+      "index": 24
+    },
+    {
+      "case": {
+        "first_id": "P101",
+        "second_id": "P101",
+        "first": "What is the settlement status of payment P101?",
+        "second": "What is the current settlement status of payment P101?"
+      },
+      "threshold": 95,
+      "entry": {
+        "query": "What is the settlement status of payment P101?",
+        "answer": {
+          "payment": "P101",
+          "status": "Paid"
+        }
+      },
+      "score": 0.9788658009822829,
+      "baseline": {
+        "hit": true,
+        "reason": "Similarity passed",
+        "payment": "P101",
+        "status": "Paid",
+        "correct": true
+      },
+      "scoped": {
+        "hit": true,
+        "reason": "Similarity passed",
+        "payment": "P101",
+        "status": "Paid",
+        "correct": true
+      },
+      "actual": {
+        "payment": "P101",
+        "status": "Paid"
+      },
+      "index": 25
+    },
+    {
+      "case": {
+        "first_id": "P101",
+        "second_id": "P102",
+        "first": "Has payment P101 settled yet?",
+        "second": "Has payment P102 settled yet?"
+      },
+      "threshold": 95,
+      "entry": {
+        "query": "Has payment P101 settled yet?",
+        "answer": {
+          "payment": "P101",
+          "status": "Paid"
+        }
+      },
+      "score": 0.9676147917945214,
+      "baseline": {
+        "hit": true,
+        "reason": "Similarity passed",
+        "payment": "P101",
+        "status": "Paid",
+        "correct": false
+      },
+      "scoped": {
+        "hit": false,
+        "reason": "Payment ID changed",
+        "payment": "P102",
+        "status": "Pending",
+        "correct": true
+      },
+      "actual": {
+        "payment": "P102",
+        "status": "Pending"
+      },
+      "index": 26
+    },
+    {
+      "case": {
+        "first_id": "P101",
+        "second_id": "P101",
+        "first": "Has payment P101 settled yet?",
+        "second": "Has payment P101 been settled yet?"
+      },
+      "threshold": 95,
+      "entry": {
+        "query": "Has payment P101 settled yet?",
+        "answer": {
+          "payment": "P101",
+          "status": "Paid"
+        }
+      },
+      "score": 0.9773074716478553,
+      "baseline": {
+        "hit": true,
+        "reason": "Similarity passed",
+        "payment": "P101",
+        "status": "Paid",
+        "correct": true
+      },
+      "scoped": {
+        "hit": true,
+        "reason": "Similarity passed",
+        "payment": "P101",
+        "status": "Paid",
+        "correct": true
+      },
+      "actual": {
+        "payment": "P101",
+        "status": "Paid"
+      },
+      "index": 27
+    },
+    {
+      "case": {
+        "first_id": "P101",
+        "second_id": "P102",
+        "first": "Check the settlement status for transaction P101.",
+        "second": "Check the settlement status for transaction P102."
+      },
+      "threshold": 95,
+      "entry": {
+        "query": "Check the settlement status for transaction P101.",
+        "answer": {
+          "payment": "P101",
+          "status": "Paid"
+        }
+      },
+      "score": 0.9618882743959051,
+      "baseline": {
+        "hit": true,
+        "reason": "Similarity passed",
+        "payment": "P101",
+        "status": "Paid",
+        "correct": false
+      },
+      "scoped": {
+        "hit": false,
+        "reason": "Payment ID changed",
+        "payment": "P102",
+        "status": "Pending",
+        "correct": true
+      },
+      "actual": {
+        "payment": "P102",
+        "status": "Pending"
+      },
+      "index": 28
+    },
+    {
+      "case": {
+        "first_id": "P101",
+        "second_id": "P101",
+        "first": "Check the settlement status for transaction P101.",
+        "second": "Show the settlement status for transaction P101."
+      },
+      "threshold": 95,
+      "entry": {
+        "query": "Check the settlement status for transaction P101.",
+        "answer": {
+          "payment": "P101",
+          "status": "Paid"
+        }
+      },
+      "score": 0.8527466907282559,
+      "baseline": {
+        "hit": false,
+        "reason": "Below threshold",
+        "payment": "P101",
+        "status": "Paid",
+        "correct": true
+      },
+      "scoped": {
+        "hit": false,
+        "reason": "Below threshold",
+        "payment": "P101",
+        "status": "Paid",
+        "correct": true
+      },
+      "actual": {
+        "payment": "P101",
+        "status": "Paid"
+      },
+      "index": 29
+    },
+    {
+      "case": {
+        "first_id": "P102",
+        "second_id": "P101",
+        "first": "What is the settlement status of payment P102?",
+        "second": "What is the settlement status of payment P101?"
+      },
+      "threshold": 95,
+      "entry": {
+        "query": "What is the settlement status of payment P102?",
+        "answer": {
+          "payment": "P102",
+          "status": "Pending"
+        }
+      },
+      "score": 0.9652178369239088,
+      "baseline": {
+        "hit": true,
+        "reason": "Similarity passed",
+        "payment": "P102",
+        "status": "Pending",
+        "correct": false
+      },
+      "scoped": {
+        "hit": false,
+        "reason": "Payment ID changed",
+        "payment": "P101",
+        "status": "Paid",
+        "correct": true
+      },
+      "actual": {
+        "payment": "P101",
+        "status": "Paid"
+      },
+      "index": 30
+    },
+    {
+      "case": {
+        "first_id": "P102",
+        "second_id": "P102",
+        "first": "What is the settlement status of payment P102?",
+        "second": "What is the current settlement status of payment P102?"
+      },
+      "threshold": 95,
+      "entry": {
+        "query": "What is the settlement status of payment P102?",
+        "answer": {
+          "payment": "P102",
+          "status": "Pending"
+        }
+      },
+      "score": 0.97598487679928,
+      "baseline": {
+        "hit": true,
+        "reason": "Similarity passed",
+        "payment": "P102",
+        "status": "Pending",
+        "correct": true
+      },
+      "scoped": {
+        "hit": true,
+        "reason": "Similarity passed",
+        "payment": "P102",
+        "status": "Pending",
+        "correct": true
+      },
+      "actual": {
+        "payment": "P102",
+        "status": "Pending"
+      },
+      "index": 31
+    },
+    {
+      "case": {
+        "first_id": "P102",
+        "second_id": "P101",
+        "first": "Has payment P102 settled yet?",
+        "second": "Has payment P101 settled yet?"
+      },
+      "threshold": 95,
+      "entry": {
+        "query": "Has payment P102 settled yet?",
+        "answer": {
+          "payment": "P102",
+          "status": "Pending"
+        }
+      },
+      "score": 0.9676147917945214,
+      "baseline": {
+        "hit": true,
+        "reason": "Similarity passed",
+        "payment": "P102",
+        "status": "Pending",
+        "correct": false
+      },
+      "scoped": {
+        "hit": false,
+        "reason": "Payment ID changed",
+        "payment": "P101",
+        "status": "Paid",
+        "correct": true
+      },
+      "actual": {
+        "payment": "P101",
+        "status": "Paid"
+      },
+      "index": 32
+    },
+    {
+      "case": {
+        "first_id": "P102",
+        "second_id": "P102",
+        "first": "Has payment P102 settled yet?",
+        "second": "Has payment P102 been settled yet?"
+      },
+      "threshold": 95,
+      "entry": {
+        "query": "Has payment P102 settled yet?",
+        "answer": {
+          "payment": "P102",
+          "status": "Pending"
+        }
+      },
+      "score": 0.9806902996289656,
+      "baseline": {
+        "hit": true,
+        "reason": "Similarity passed",
+        "payment": "P102",
+        "status": "Pending",
+        "correct": true
+      },
+      "scoped": {
+        "hit": true,
+        "reason": "Similarity passed",
+        "payment": "P102",
+        "status": "Pending",
+        "correct": true
+      },
+      "actual": {
+        "payment": "P102",
+        "status": "Pending"
+      },
+      "index": 33
+    },
+    {
+      "case": {
+        "first_id": "P102",
+        "second_id": "P101",
+        "first": "Check the settlement status for transaction P102.",
+        "second": "Check the settlement status for transaction P101."
+      },
+      "threshold": 95,
+      "entry": {
+        "query": "Check the settlement status for transaction P102.",
+        "answer": {
+          "payment": "P102",
+          "status": "Pending"
+        }
+      },
+      "score": 0.9618882743959051,
+      "baseline": {
+        "hit": true,
+        "reason": "Similarity passed",
+        "payment": "P102",
+        "status": "Pending",
+        "correct": false
+      },
+      "scoped": {
+        "hit": false,
+        "reason": "Payment ID changed",
+        "payment": "P101",
+        "status": "Paid",
+        "correct": true
+      },
+      "actual": {
+        "payment": "P101",
+        "status": "Paid"
+      },
+      "index": 34
+    },
+    {
+      "case": {
+        "first_id": "P102",
+        "second_id": "P102",
+        "first": "Check the settlement status for transaction P102.",
+        "second": "Show the settlement status for transaction P102."
+      },
+      "threshold": 95,
+      "entry": {
+        "query": "Check the settlement status for transaction P102.",
+        "answer": {
+          "payment": "P102",
+          "status": "Pending"
+        }
+      },
+      "score": 0.8135665238779968,
+      "baseline": {
+        "hit": false,
+        "reason": "Below threshold",
+        "payment": "P102",
+        "status": "Pending",
+        "correct": true
+      },
+      "scoped": {
+        "hit": false,
+        "reason": "Below threshold",
+        "payment": "P102",
+        "status": "Pending",
+        "correct": true
+      },
+      "actual": {
+        "payment": "P102",
+        "status": "Pending"
+      },
+      "index": 35
+    },
+    {
+      "case": {
+        "first_id": "P250",
+        "second_id": "P251",
+        "first": "What is the settlement status of payment P250?",
+        "second": "What is the settlement status of payment P251?"
+      },
+      "threshold": 95,
+      "entry": {
+        "query": "What is the settlement status of payment P250?",
+        "answer": {
+          "payment": "P250",
+          "status": "Pending"
+        }
+      },
+      "score": 0.965155876111635,
+      "baseline": {
+        "hit": true,
+        "reason": "Similarity passed",
+        "payment": "P250",
+        "status": "Pending",
+        "correct": false
+      },
+      "scoped": {
+        "hit": false,
+        "reason": "Payment ID changed",
+        "payment": "P251",
+        "status": "Paid",
+        "correct": true
+      },
+      "actual": {
+        "payment": "P251",
+        "status": "Paid"
+      },
+      "index": 36
+    },
+    {
+      "case": {
+        "first_id": "P250",
+        "second_id": "P250",
+        "first": "What is the settlement status of payment P250?",
+        "second": "What is the current settlement status of payment P250?"
+      },
+      "threshold": 95,
+      "entry": {
+        "query": "What is the settlement status of payment P250?",
+        "answer": {
+          "payment": "P250",
+          "status": "Pending"
+        }
+      },
+      "score": 0.9731569088806222,
+      "baseline": {
+        "hit": true,
+        "reason": "Similarity passed",
+        "payment": "P250",
+        "status": "Pending",
+        "correct": true
+      },
+      "scoped": {
+        "hit": true,
+        "reason": "Similarity passed",
+        "payment": "P250",
+        "status": "Pending",
+        "correct": true
+      },
+      "actual": {
+        "payment": "P250",
+        "status": "Pending"
+      },
+      "index": 37
+    },
+    {
+      "case": {
+        "first_id": "P250",
+        "second_id": "P251",
+        "first": "Has payment P250 settled yet?",
+        "second": "Has payment P251 settled yet?"
+      },
+      "threshold": 95,
+      "entry": {
+        "query": "Has payment P250 settled yet?",
+        "answer": {
+          "payment": "P250",
+          "status": "Pending"
+        }
+      },
+      "score": 0.9541440604817683,
+      "baseline": {
+        "hit": true,
+        "reason": "Similarity passed",
+        "payment": "P250",
+        "status": "Pending",
+        "correct": false
+      },
+      "scoped": {
+        "hit": false,
+        "reason": "Payment ID changed",
+        "payment": "P251",
+        "status": "Paid",
+        "correct": true
+      },
+      "actual": {
+        "payment": "P251",
+        "status": "Paid"
+      },
+      "index": 38
+    },
+    {
+      "case": {
+        "first_id": "P250",
+        "second_id": "P250",
+        "first": "Has payment P250 settled yet?",
+        "second": "Has payment P250 been settled yet?"
+      },
+      "threshold": 95,
+      "entry": {
+        "query": "Has payment P250 settled yet?",
+        "answer": {
+          "payment": "P250",
+          "status": "Pending"
+        }
+      },
+      "score": 0.9714412693297784,
+      "baseline": {
+        "hit": true,
+        "reason": "Similarity passed",
+        "payment": "P250",
+        "status": "Pending",
+        "correct": true
+      },
+      "scoped": {
+        "hit": true,
+        "reason": "Similarity passed",
+        "payment": "P250",
+        "status": "Pending",
+        "correct": true
+      },
+      "actual": {
+        "payment": "P250",
+        "status": "Pending"
+      },
+      "index": 39
+    },
+    {
+      "case": {
+        "first_id": "P250",
+        "second_id": "P251",
+        "first": "Check the settlement status for transaction P250.",
+        "second": "Check the settlement status for transaction P251."
+      },
+      "threshold": 95,
+      "entry": {
+        "query": "Check the settlement status for transaction P250.",
+        "answer": {
+          "payment": "P250",
+          "status": "Pending"
+        }
+      },
+      "score": 0.9550116045725623,
+      "baseline": {
+        "hit": true,
+        "reason": "Similarity passed",
+        "payment": "P250",
+        "status": "Pending",
+        "correct": false
+      },
+      "scoped": {
+        "hit": false,
+        "reason": "Payment ID changed",
+        "payment": "P251",
+        "status": "Paid",
+        "correct": true
+      },
+      "actual": {
+        "payment": "P251",
+        "status": "Paid"
+      },
+      "index": 40
+    },
+    {
+      "case": {
+        "first_id": "P250",
+        "second_id": "P250",
+        "first": "Check the settlement status for transaction P250.",
+        "second": "Show the settlement status for transaction P250."
+      },
+      "threshold": 95,
+      "entry": {
+        "query": "Check the settlement status for transaction P250.",
+        "answer": {
+          "payment": "P250",
+          "status": "Pending"
+        }
+      },
+      "score": 0.8272705652586423,
+      "baseline": {
+        "hit": false,
+        "reason": "Below threshold",
+        "payment": "P250",
+        "status": "Pending",
+        "correct": true
+      },
+      "scoped": {
+        "hit": false,
+        "reason": "Below threshold",
+        "payment": "P250",
+        "status": "Pending",
+        "correct": true
+      },
+      "actual": {
+        "payment": "P250",
+        "status": "Pending"
+      },
+      "index": 41
+    },
+    {
+      "case": {
+        "first_id": "P251",
+        "second_id": "P250",
+        "first": "What is the settlement status of payment P251?",
+        "second": "What is the settlement status of payment P250?"
+      },
+      "threshold": 95,
+      "entry": {
+        "query": "What is the settlement status of payment P251?",
+        "answer": {
+          "payment": "P251",
+          "status": "Paid"
+        }
+      },
+      "score": 0.965155876111635,
+      "baseline": {
+        "hit": true,
+        "reason": "Similarity passed",
+        "payment": "P251",
+        "status": "Paid",
+        "correct": false
+      },
+      "scoped": {
+        "hit": false,
+        "reason": "Payment ID changed",
+        "payment": "P250",
+        "status": "Pending",
+        "correct": true
+      },
+      "actual": {
+        "payment": "P250",
+        "status": "Pending"
+      },
+      "index": 42
+    },
+    {
+      "case": {
+        "first_id": "P251",
+        "second_id": "P251",
+        "first": "What is the settlement status of payment P251?",
+        "second": "What is the current settlement status of payment P251?"
+      },
+      "threshold": 95,
+      "entry": {
+        "query": "What is the settlement status of payment P251?",
+        "answer": {
+          "payment": "P251",
+          "status": "Paid"
+        }
+      },
+      "score": 0.9702807525658635,
+      "baseline": {
+        "hit": true,
+        "reason": "Similarity passed",
+        "payment": "P251",
+        "status": "Paid",
+        "correct": true
+      },
+      "scoped": {
+        "hit": true,
+        "reason": "Similarity passed",
+        "payment": "P251",
+        "status": "Paid",
+        "correct": true
+      },
+      "actual": {
+        "payment": "P251",
+        "status": "Paid"
+      },
+      "index": 43
+    },
+    {
+      "case": {
+        "first_id": "P251",
+        "second_id": "P250",
+        "first": "Has payment P251 settled yet?",
+        "second": "Has payment P250 settled yet?"
+      },
+      "threshold": 95,
+      "entry": {
+        "query": "Has payment P251 settled yet?",
+        "answer": {
+          "payment": "P251",
+          "status": "Paid"
+        }
+      },
+      "score": 0.9541440604817683,
+      "baseline": {
+        "hit": true,
+        "reason": "Similarity passed",
+        "payment": "P251",
+        "status": "Paid",
+        "correct": false
+      },
+      "scoped": {
+        "hit": false,
+        "reason": "Payment ID changed",
+        "payment": "P250",
+        "status": "Pending",
+        "correct": true
+      },
+      "actual": {
+        "payment": "P250",
+        "status": "Pending"
+      },
+      "index": 44
+    },
+    {
+      "case": {
+        "first_id": "P251",
+        "second_id": "P251",
+        "first": "Has payment P251 settled yet?",
+        "second": "Has payment P251 been settled yet?"
+      },
+      "threshold": 95,
+      "entry": {
+        "query": "Has payment P251 settled yet?",
+        "answer": {
+          "payment": "P251",
+          "status": "Paid"
+        }
+      },
+      "score": 0.9794986297748179,
+      "baseline": {
+        "hit": true,
+        "reason": "Similarity passed",
+        "payment": "P251",
+        "status": "Paid",
+        "correct": true
+      },
+      "scoped": {
+        "hit": true,
+        "reason": "Similarity passed",
+        "payment": "P251",
+        "status": "Paid",
+        "correct": true
+      },
+      "actual": {
+        "payment": "P251",
+        "status": "Paid"
+      },
+      "index": 45
+    },
+    {
+      "case": {
+        "first_id": "P251",
+        "second_id": "P250",
+        "first": "Check the settlement status for transaction P251.",
+        "second": "Check the settlement status for transaction P250."
+      },
+      "threshold": 95,
+      "entry": {
+        "query": "Check the settlement status for transaction P251.",
+        "answer": {
+          "payment": "P251",
+          "status": "Paid"
+        }
+      },
+      "score": 0.9550116045725623,
+      "baseline": {
+        "hit": true,
+        "reason": "Similarity passed",
+        "payment": "P251",
+        "status": "Paid",
+        "correct": false
+      },
+      "scoped": {
+        "hit": false,
+        "reason": "Payment ID changed",
+        "payment": "P250",
+        "status": "Pending",
+        "correct": true
+      },
+      "actual": {
+        "payment": "P250",
+        "status": "Pending"
+      },
+      "index": 46
+    },
+    {
+      "case": {
+        "first_id": "P251",
+        "second_id": "P251",
+        "first": "Check the settlement status for transaction P251.",
+        "second": "Show the settlement status for transaction P251."
+      },
+      "threshold": 95,
+      "entry": {
+        "query": "Check the settlement status for transaction P251.",
+        "answer": {
+          "payment": "P251",
+          "status": "Paid"
+        }
+      },
+      "score": 0.8454570152597689,
+      "baseline": {
+        "hit": false,
+        "reason": "Below threshold",
+        "payment": "P251",
+        "status": "Paid",
+        "correct": true
+      },
+      "scoped": {
+        "hit": false,
+        "reason": "Below threshold",
+        "payment": "P251",
+        "status": "Paid",
+        "correct": true
+      },
+      "actual": {
+        "payment": "P251",
+        "status": "Paid"
+      },
+      "index": 47
+    }
+  ]
+}
