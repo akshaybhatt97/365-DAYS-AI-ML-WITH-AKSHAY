@@ -1,0 +1,5302 @@
+{
+  "summary": [
+    {
+      "mode": "paid",
+      "count": 24,
+      "answer": {
+        "correct": 4,
+        "reads": 4,
+        "hits": 20
+      },
+      "plan": {
+        "correct": 24,
+        "reads": 24,
+        "hits": 20
+      }
+    },
+    {
+      "mode": "same",
+      "count": 24,
+      "answer": {
+        "correct": 24,
+        "reads": 4,
+        "hits": 20
+      },
+      "plan": {
+        "correct": 24,
+        "reads": 24,
+        "hits": 20
+      }
+    },
+    {
+      "mode": "offline",
+      "count": 24,
+      "answer": {
+        "correct": 4,
+        "reads": 4,
+        "hits": 20
+      },
+      "plan": {
+        "correct": 24,
+        "reads": 24,
+        "hits": 20
+      }
+    },
+    {
+      "mode": "revoked",
+      "count": 24,
+      "answer": {
+        "correct": 24,
+        "reads": 0,
+        "hits": 0
+      },
+      "plan": {
+        "correct": 24,
+        "reads": 0,
+        "hits": 0
+      }
+    }
+  ],
+  "modes": {
+    "paid": "Payment settles",
+    "same": "Still pending",
+    "offline": "Source offline",
+    "revoked": "Access revoked"
+  },
+  "cases": [
+    {
+      "pid": "P004",
+      "first": "What is the settlement status of payment P004?",
+      "second": "What is the settlement status of payment P004?",
+      "kind": "Repeat"
+    },
+    {
+      "pid": "P004",
+      "first": "What is the settlement status of payment P004?",
+      "second": "What is the current settlement status of payment P004?",
+      "kind": "Rephrased"
+    },
+    {
+      "pid": "P004",
+      "first": "Has payment P004 settled yet?",
+      "second": "Has payment P004 settled yet?",
+      "kind": "Repeat"
+    },
+    {
+      "pid": "P004",
+      "first": "Has payment P004 settled yet?",
+      "second": "Has payment P004 been settled yet?",
+      "kind": "Rephrased"
+    },
+    {
+      "pid": "P004",
+      "first": "Check the settlement status for transaction P004.",
+      "second": "Check the settlement status for transaction P004.",
+      "kind": "Repeat"
+    },
+    {
+      "pid": "P004",
+      "first": "Check the settlement status for transaction P004.",
+      "second": "Show the settlement status for transaction P004.",
+      "kind": "Rephrased"
+    },
+    {
+      "pid": "P017",
+      "first": "What is the settlement status of payment P017?",
+      "second": "What is the settlement status of payment P017?",
+      "kind": "Repeat"
+    },
+    {
+      "pid": "P017",
+      "first": "What is the settlement status of payment P017?",
+      "second": "What is the current settlement status of payment P017?",
+      "kind": "Rephrased"
+    },
+    {
+      "pid": "P017",
+      "first": "Has payment P017 settled yet?",
+      "second": "Has payment P017 settled yet?",
+      "kind": "Repeat"
+    },
+    {
+      "pid": "P017",
+      "first": "Has payment P017 settled yet?",
+      "second": "Has payment P017 been settled yet?",
+      "kind": "Rephrased"
+    },
+    {
+      "pid": "P017",
+      "first": "Check the settlement status for transaction P017.",
+      "second": "Check the settlement status for transaction P017.",
+      "kind": "Repeat"
+    },
+    {
+      "pid": "P017",
+      "first": "Check the settlement status for transaction P017.",
+      "second": "Show the settlement status for transaction P017.",
+      "kind": "Rephrased"
+    },
+    {
+      "pid": "P102",
+      "first": "What is the settlement status of payment P102?",
+      "second": "What is the settlement status of payment P102?",
+      "kind": "Repeat"
+    },
+    {
+      "pid": "P102",
+      "first": "What is the settlement status of payment P102?",
+      "second": "What is the current settlement status of payment P102?",
+      "kind": "Rephrased"
+    },
+    {
+      "pid": "P102",
+      "first": "Has payment P102 settled yet?",
+      "second": "Has payment P102 settled yet?",
+      "kind": "Repeat"
+    },
+    {
+      "pid": "P102",
+      "first": "Has payment P102 settled yet?",
+      "second": "Has payment P102 been settled yet?",
+      "kind": "Rephrased"
+    },
+    {
+      "pid": "P102",
+      "first": "Check the settlement status for transaction P102.",
+      "second": "Check the settlement status for transaction P102.",
+      "kind": "Repeat"
+    },
+    {
+      "pid": "P102",
+      "first": "Check the settlement status for transaction P102.",
+      "second": "Show the settlement status for transaction P102.",
+      "kind": "Rephrased"
+    },
+    {
+      "pid": "P250",
+      "first": "What is the settlement status of payment P250?",
+      "second": "What is the settlement status of payment P250?",
+      "kind": "Repeat"
+    },
+    {
+      "pid": "P250",
+      "first": "What is the settlement status of payment P250?",
+      "second": "What is the current settlement status of payment P250?",
+      "kind": "Rephrased"
+    },
+    {
+      "pid": "P250",
+      "first": "Has payment P250 settled yet?",
+      "second": "Has payment P250 settled yet?",
+      "kind": "Repeat"
+    },
+    {
+      "pid": "P250",
+      "first": "Has payment P250 settled yet?",
+      "second": "Has payment P250 been settled yet?",
+      "kind": "Rephrased"
+    },
+    {
+      "pid": "P250",
+      "first": "Check the settlement status for transaction P250.",
+      "second": "Check the settlement status for transaction P250.",
+      "kind": "Repeat"
+    },
+    {
+      "pid": "P250",
+      "first": "Check the settlement status for transaction P250.",
+      "second": "Show the settlement status for transaction P250.",
+      "kind": "Rephrased"
+    }
+  ],
+  "runs": [
+    {
+      "case": {
+        "pid": "P004",
+        "first": "What is the settlement status of payment P004?",
+        "second": "What is the settlement status of payment P004?",
+        "kind": "Repeat"
+      },
+      "mode": "paid",
+      "initial": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        }
+      },
+      "repeat": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": true,
+          "reads": 0,
+          "builds": 0,
+          "path": "Cached answer",
+          "score": 1.0,
+          "correct": false
+        },
+        "plan": {
+          "status": "Paid",
+          "version": 2,
+          "hit": true,
+          "reads": 1,
+          "builds": 0,
+          "path": "Reused plan",
+          "score": 1.0,
+          "correct": true
+        }
+      },
+      "expected": "Paid",
+      "threshold": 0.95
+    },
+    {
+      "case": {
+        "pid": "P004",
+        "first": "What is the settlement status of payment P004?",
+        "second": "What is the current settlement status of payment P004?",
+        "kind": "Rephrased"
+      },
+      "mode": "paid",
+      "initial": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        }
+      },
+      "repeat": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": true,
+          "reads": 0,
+          "builds": 0,
+          "path": "Cached answer",
+          "score": 0.9779314177416929,
+          "correct": false
+        },
+        "plan": {
+          "status": "Paid",
+          "version": 2,
+          "hit": true,
+          "reads": 1,
+          "builds": 0,
+          "path": "Reused plan",
+          "score": 0.9779314177416929,
+          "correct": true
+        }
+      },
+      "expected": "Paid",
+      "threshold": 0.95
+    },
+    {
+      "case": {
+        "pid": "P004",
+        "first": "Has payment P004 settled yet?",
+        "second": "Has payment P004 settled yet?",
+        "kind": "Repeat"
+      },
+      "mode": "paid",
+      "initial": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        }
+      },
+      "repeat": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": true,
+          "reads": 0,
+          "builds": 0,
+          "path": "Cached answer",
+          "score": 1.0,
+          "correct": false
+        },
+        "plan": {
+          "status": "Paid",
+          "version": 2,
+          "hit": true,
+          "reads": 1,
+          "builds": 0,
+          "path": "Reused plan",
+          "score": 1.0,
+          "correct": true
+        }
+      },
+      "expected": "Paid",
+      "threshold": 0.95
+    },
+    {
+      "case": {
+        "pid": "P004",
+        "first": "Has payment P004 settled yet?",
+        "second": "Has payment P004 been settled yet?",
+        "kind": "Rephrased"
+      },
+      "mode": "paid",
+      "initial": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        }
+      },
+      "repeat": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": true,
+          "reads": 0,
+          "builds": 0,
+          "path": "Cached answer",
+          "score": 0.9733124098116565,
+          "correct": false
+        },
+        "plan": {
+          "status": "Paid",
+          "version": 2,
+          "hit": true,
+          "reads": 1,
+          "builds": 0,
+          "path": "Reused plan",
+          "score": 0.9733124098116565,
+          "correct": true
+        }
+      },
+      "expected": "Paid",
+      "threshold": 0.95
+    },
+    {
+      "case": {
+        "pid": "P004",
+        "first": "Check the settlement status for transaction P004.",
+        "second": "Check the settlement status for transaction P004.",
+        "kind": "Repeat"
+      },
+      "mode": "paid",
+      "initial": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        }
+      },
+      "repeat": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": true,
+          "reads": 0,
+          "builds": 0,
+          "path": "Cached answer",
+          "score": 1.0,
+          "correct": false
+        },
+        "plan": {
+          "status": "Paid",
+          "version": 2,
+          "hit": true,
+          "reads": 1,
+          "builds": 0,
+          "path": "Reused plan",
+          "score": 1.0,
+          "correct": true
+        }
+      },
+      "expected": "Paid",
+      "threshold": 0.95
+    },
+    {
+      "case": {
+        "pid": "P004",
+        "first": "Check the settlement status for transaction P004.",
+        "second": "Show the settlement status for transaction P004.",
+        "kind": "Rephrased"
+      },
+      "mode": "paid",
+      "initial": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        }
+      },
+      "repeat": {
+        "answer": {
+          "status": "Paid",
+          "version": 2,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": 0.7922356415210645,
+          "correct": true
+        },
+        "plan": {
+          "status": "Paid",
+          "version": 2,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": 0.7922356415210645,
+          "correct": true
+        }
+      },
+      "expected": "Paid",
+      "threshold": 0.95
+    },
+    {
+      "case": {
+        "pid": "P017",
+        "first": "What is the settlement status of payment P017?",
+        "second": "What is the settlement status of payment P017?",
+        "kind": "Repeat"
+      },
+      "mode": "paid",
+      "initial": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        }
+      },
+      "repeat": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": true,
+          "reads": 0,
+          "builds": 0,
+          "path": "Cached answer",
+          "score": 1.0,
+          "correct": false
+        },
+        "plan": {
+          "status": "Paid",
+          "version": 2,
+          "hit": true,
+          "reads": 1,
+          "builds": 0,
+          "path": "Reused plan",
+          "score": 1.0,
+          "correct": true
+        }
+      },
+      "expected": "Paid",
+      "threshold": 0.95
+    },
+    {
+      "case": {
+        "pid": "P017",
+        "first": "What is the settlement status of payment P017?",
+        "second": "What is the current settlement status of payment P017?",
+        "kind": "Rephrased"
+      },
+      "mode": "paid",
+      "initial": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        }
+      },
+      "repeat": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": true,
+          "reads": 0,
+          "builds": 0,
+          "path": "Cached answer",
+          "score": 0.9749230861271911,
+          "correct": false
+        },
+        "plan": {
+          "status": "Paid",
+          "version": 2,
+          "hit": true,
+          "reads": 1,
+          "builds": 0,
+          "path": "Reused plan",
+          "score": 0.9749230861271911,
+          "correct": true
+        }
+      },
+      "expected": "Paid",
+      "threshold": 0.95
+    },
+    {
+      "case": {
+        "pid": "P017",
+        "first": "Has payment P017 settled yet?",
+        "second": "Has payment P017 settled yet?",
+        "kind": "Repeat"
+      },
+      "mode": "paid",
+      "initial": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        }
+      },
+      "repeat": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": true,
+          "reads": 0,
+          "builds": 0,
+          "path": "Cached answer",
+          "score": 1.0,
+          "correct": false
+        },
+        "plan": {
+          "status": "Paid",
+          "version": 2,
+          "hit": true,
+          "reads": 1,
+          "builds": 0,
+          "path": "Reused plan",
+          "score": 1.0,
+          "correct": true
+        }
+      },
+      "expected": "Paid",
+      "threshold": 0.95
+    },
+    {
+      "case": {
+        "pid": "P017",
+        "first": "Has payment P017 settled yet?",
+        "second": "Has payment P017 been settled yet?",
+        "kind": "Rephrased"
+      },
+      "mode": "paid",
+      "initial": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        }
+      },
+      "repeat": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": true,
+          "reads": 0,
+          "builds": 0,
+          "path": "Cached answer",
+          "score": 0.9779807993275995,
+          "correct": false
+        },
+        "plan": {
+          "status": "Paid",
+          "version": 2,
+          "hit": true,
+          "reads": 1,
+          "builds": 0,
+          "path": "Reused plan",
+          "score": 0.9779807993275995,
+          "correct": true
+        }
+      },
+      "expected": "Paid",
+      "threshold": 0.95
+    },
+    {
+      "case": {
+        "pid": "P017",
+        "first": "Check the settlement status for transaction P017.",
+        "second": "Check the settlement status for transaction P017.",
+        "kind": "Repeat"
+      },
+      "mode": "paid",
+      "initial": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        }
+      },
+      "repeat": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": true,
+          "reads": 0,
+          "builds": 0,
+          "path": "Cached answer",
+          "score": 1.0,
+          "correct": false
+        },
+        "plan": {
+          "status": "Paid",
+          "version": 2,
+          "hit": true,
+          "reads": 1,
+          "builds": 0,
+          "path": "Reused plan",
+          "score": 1.0,
+          "correct": true
+        }
+      },
+      "expected": "Paid",
+      "threshold": 0.95
+    },
+    {
+      "case": {
+        "pid": "P017",
+        "first": "Check the settlement status for transaction P017.",
+        "second": "Show the settlement status for transaction P017.",
+        "kind": "Rephrased"
+      },
+      "mode": "paid",
+      "initial": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        }
+      },
+      "repeat": {
+        "answer": {
+          "status": "Paid",
+          "version": 2,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": 0.8542001621426091,
+          "correct": true
+        },
+        "plan": {
+          "status": "Paid",
+          "version": 2,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": 0.8542001621426091,
+          "correct": true
+        }
+      },
+      "expected": "Paid",
+      "threshold": 0.95
+    },
+    {
+      "case": {
+        "pid": "P102",
+        "first": "What is the settlement status of payment P102?",
+        "second": "What is the settlement status of payment P102?",
+        "kind": "Repeat"
+      },
+      "mode": "paid",
+      "initial": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        }
+      },
+      "repeat": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": true,
+          "reads": 0,
+          "builds": 0,
+          "path": "Cached answer",
+          "score": 1.0,
+          "correct": false
+        },
+        "plan": {
+          "status": "Paid",
+          "version": 2,
+          "hit": true,
+          "reads": 1,
+          "builds": 0,
+          "path": "Reused plan",
+          "score": 1.0,
+          "correct": true
+        }
+      },
+      "expected": "Paid",
+      "threshold": 0.95
+    },
+    {
+      "case": {
+        "pid": "P102",
+        "first": "What is the settlement status of payment P102?",
+        "second": "What is the current settlement status of payment P102?",
+        "kind": "Rephrased"
+      },
+      "mode": "paid",
+      "initial": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        }
+      },
+      "repeat": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": true,
+          "reads": 0,
+          "builds": 0,
+          "path": "Cached answer",
+          "score": 0.97598487679928,
+          "correct": false
+        },
+        "plan": {
+          "status": "Paid",
+          "version": 2,
+          "hit": true,
+          "reads": 1,
+          "builds": 0,
+          "path": "Reused plan",
+          "score": 0.97598487679928,
+          "correct": true
+        }
+      },
+      "expected": "Paid",
+      "threshold": 0.95
+    },
+    {
+      "case": {
+        "pid": "P102",
+        "first": "Has payment P102 settled yet?",
+        "second": "Has payment P102 settled yet?",
+        "kind": "Repeat"
+      },
+      "mode": "paid",
+      "initial": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        }
+      },
+      "repeat": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": true,
+          "reads": 0,
+          "builds": 0,
+          "path": "Cached answer",
+          "score": 1.0,
+          "correct": false
+        },
+        "plan": {
+          "status": "Paid",
+          "version": 2,
+          "hit": true,
+          "reads": 1,
+          "builds": 0,
+          "path": "Reused plan",
+          "score": 1.0,
+          "correct": true
+        }
+      },
+      "expected": "Paid",
+      "threshold": 0.95
+    },
+    {
+      "case": {
+        "pid": "P102",
+        "first": "Has payment P102 settled yet?",
+        "second": "Has payment P102 been settled yet?",
+        "kind": "Rephrased"
+      },
+      "mode": "paid",
+      "initial": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        }
+      },
+      "repeat": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": true,
+          "reads": 0,
+          "builds": 0,
+          "path": "Cached answer",
+          "score": 0.9806902996289656,
+          "correct": false
+        },
+        "plan": {
+          "status": "Paid",
+          "version": 2,
+          "hit": true,
+          "reads": 1,
+          "builds": 0,
+          "path": "Reused plan",
+          "score": 0.9806902996289656,
+          "correct": true
+        }
+      },
+      "expected": "Paid",
+      "threshold": 0.95
+    },
+    {
+      "case": {
+        "pid": "P102",
+        "first": "Check the settlement status for transaction P102.",
+        "second": "Check the settlement status for transaction P102.",
+        "kind": "Repeat"
+      },
+      "mode": "paid",
+      "initial": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        }
+      },
+      "repeat": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": true,
+          "reads": 0,
+          "builds": 0,
+          "path": "Cached answer",
+          "score": 1.0,
+          "correct": false
+        },
+        "plan": {
+          "status": "Paid",
+          "version": 2,
+          "hit": true,
+          "reads": 1,
+          "builds": 0,
+          "path": "Reused plan",
+          "score": 1.0,
+          "correct": true
+        }
+      },
+      "expected": "Paid",
+      "threshold": 0.95
+    },
+    {
+      "case": {
+        "pid": "P102",
+        "first": "Check the settlement status for transaction P102.",
+        "second": "Show the settlement status for transaction P102.",
+        "kind": "Rephrased"
+      },
+      "mode": "paid",
+      "initial": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        }
+      },
+      "repeat": {
+        "answer": {
+          "status": "Paid",
+          "version": 2,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": 0.8135665238779968,
+          "correct": true
+        },
+        "plan": {
+          "status": "Paid",
+          "version": 2,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": 0.8135665238779968,
+          "correct": true
+        }
+      },
+      "expected": "Paid",
+      "threshold": 0.95
+    },
+    {
+      "case": {
+        "pid": "P250",
+        "first": "What is the settlement status of payment P250?",
+        "second": "What is the settlement status of payment P250?",
+        "kind": "Repeat"
+      },
+      "mode": "paid",
+      "initial": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        }
+      },
+      "repeat": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": true,
+          "reads": 0,
+          "builds": 0,
+          "path": "Cached answer",
+          "score": 1.0,
+          "correct": false
+        },
+        "plan": {
+          "status": "Paid",
+          "version": 2,
+          "hit": true,
+          "reads": 1,
+          "builds": 0,
+          "path": "Reused plan",
+          "score": 1.0,
+          "correct": true
+        }
+      },
+      "expected": "Paid",
+      "threshold": 0.95
+    },
+    {
+      "case": {
+        "pid": "P250",
+        "first": "What is the settlement status of payment P250?",
+        "second": "What is the current settlement status of payment P250?",
+        "kind": "Rephrased"
+      },
+      "mode": "paid",
+      "initial": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        }
+      },
+      "repeat": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": true,
+          "reads": 0,
+          "builds": 0,
+          "path": "Cached answer",
+          "score": 0.9731569088806222,
+          "correct": false
+        },
+        "plan": {
+          "status": "Paid",
+          "version": 2,
+          "hit": true,
+          "reads": 1,
+          "builds": 0,
+          "path": "Reused plan",
+          "score": 0.9731569088806222,
+          "correct": true
+        }
+      },
+      "expected": "Paid",
+      "threshold": 0.95
+    },
+    {
+      "case": {
+        "pid": "P250",
+        "first": "Has payment P250 settled yet?",
+        "second": "Has payment P250 settled yet?",
+        "kind": "Repeat"
+      },
+      "mode": "paid",
+      "initial": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        }
+      },
+      "repeat": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": true,
+          "reads": 0,
+          "builds": 0,
+          "path": "Cached answer",
+          "score": 1.0,
+          "correct": false
+        },
+        "plan": {
+          "status": "Paid",
+          "version": 2,
+          "hit": true,
+          "reads": 1,
+          "builds": 0,
+          "path": "Reused plan",
+          "score": 1.0,
+          "correct": true
+        }
+      },
+      "expected": "Paid",
+      "threshold": 0.95
+    },
+    {
+      "case": {
+        "pid": "P250",
+        "first": "Has payment P250 settled yet?",
+        "second": "Has payment P250 been settled yet?",
+        "kind": "Rephrased"
+      },
+      "mode": "paid",
+      "initial": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        }
+      },
+      "repeat": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": true,
+          "reads": 0,
+          "builds": 0,
+          "path": "Cached answer",
+          "score": 0.9714412693297784,
+          "correct": false
+        },
+        "plan": {
+          "status": "Paid",
+          "version": 2,
+          "hit": true,
+          "reads": 1,
+          "builds": 0,
+          "path": "Reused plan",
+          "score": 0.9714412693297784,
+          "correct": true
+        }
+      },
+      "expected": "Paid",
+      "threshold": 0.95
+    },
+    {
+      "case": {
+        "pid": "P250",
+        "first": "Check the settlement status for transaction P250.",
+        "second": "Check the settlement status for transaction P250.",
+        "kind": "Repeat"
+      },
+      "mode": "paid",
+      "initial": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        }
+      },
+      "repeat": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": true,
+          "reads": 0,
+          "builds": 0,
+          "path": "Cached answer",
+          "score": 1.0,
+          "correct": false
+        },
+        "plan": {
+          "status": "Paid",
+          "version": 2,
+          "hit": true,
+          "reads": 1,
+          "builds": 0,
+          "path": "Reused plan",
+          "score": 1.0,
+          "correct": true
+        }
+      },
+      "expected": "Paid",
+      "threshold": 0.95
+    },
+    {
+      "case": {
+        "pid": "P250",
+        "first": "Check the settlement status for transaction P250.",
+        "second": "Show the settlement status for transaction P250.",
+        "kind": "Rephrased"
+      },
+      "mode": "paid",
+      "initial": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        }
+      },
+      "repeat": {
+        "answer": {
+          "status": "Paid",
+          "version": 2,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": 0.8272705652586423,
+          "correct": true
+        },
+        "plan": {
+          "status": "Paid",
+          "version": 2,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": 0.8272705652586423,
+          "correct": true
+        }
+      },
+      "expected": "Paid",
+      "threshold": 0.95
+    },
+    {
+      "case": {
+        "pid": "P004",
+        "first": "What is the settlement status of payment P004?",
+        "second": "What is the settlement status of payment P004?",
+        "kind": "Repeat"
+      },
+      "mode": "same",
+      "initial": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        }
+      },
+      "repeat": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": true,
+          "reads": 0,
+          "builds": 0,
+          "path": "Cached answer",
+          "score": 1.0,
+          "correct": true
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": true,
+          "reads": 1,
+          "builds": 0,
+          "path": "Reused plan",
+          "score": 1.0,
+          "correct": true
+        }
+      },
+      "expected": "Pending",
+      "threshold": 0.95
+    },
+    {
+      "case": {
+        "pid": "P004",
+        "first": "What is the settlement status of payment P004?",
+        "second": "What is the current settlement status of payment P004?",
+        "kind": "Rephrased"
+      },
+      "mode": "same",
+      "initial": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        }
+      },
+      "repeat": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": true,
+          "reads": 0,
+          "builds": 0,
+          "path": "Cached answer",
+          "score": 0.9779314177416929,
+          "correct": true
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": true,
+          "reads": 1,
+          "builds": 0,
+          "path": "Reused plan",
+          "score": 0.9779314177416929,
+          "correct": true
+        }
+      },
+      "expected": "Pending",
+      "threshold": 0.95
+    },
+    {
+      "case": {
+        "pid": "P004",
+        "first": "Has payment P004 settled yet?",
+        "second": "Has payment P004 settled yet?",
+        "kind": "Repeat"
+      },
+      "mode": "same",
+      "initial": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        }
+      },
+      "repeat": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": true,
+          "reads": 0,
+          "builds": 0,
+          "path": "Cached answer",
+          "score": 1.0,
+          "correct": true
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": true,
+          "reads": 1,
+          "builds": 0,
+          "path": "Reused plan",
+          "score": 1.0,
+          "correct": true
+        }
+      },
+      "expected": "Pending",
+      "threshold": 0.95
+    },
+    {
+      "case": {
+        "pid": "P004",
+        "first": "Has payment P004 settled yet?",
+        "second": "Has payment P004 been settled yet?",
+        "kind": "Rephrased"
+      },
+      "mode": "same",
+      "initial": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        }
+      },
+      "repeat": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": true,
+          "reads": 0,
+          "builds": 0,
+          "path": "Cached answer",
+          "score": 0.9733124098116565,
+          "correct": true
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": true,
+          "reads": 1,
+          "builds": 0,
+          "path": "Reused plan",
+          "score": 0.9733124098116565,
+          "correct": true
+        }
+      },
+      "expected": "Pending",
+      "threshold": 0.95
+    },
+    {
+      "case": {
+        "pid": "P004",
+        "first": "Check the settlement status for transaction P004.",
+        "second": "Check the settlement status for transaction P004.",
+        "kind": "Repeat"
+      },
+      "mode": "same",
+      "initial": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        }
+      },
+      "repeat": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": true,
+          "reads": 0,
+          "builds": 0,
+          "path": "Cached answer",
+          "score": 1.0,
+          "correct": true
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": true,
+          "reads": 1,
+          "builds": 0,
+          "path": "Reused plan",
+          "score": 1.0,
+          "correct": true
+        }
+      },
+      "expected": "Pending",
+      "threshold": 0.95
+    },
+    {
+      "case": {
+        "pid": "P004",
+        "first": "Check the settlement status for transaction P004.",
+        "second": "Show the settlement status for transaction P004.",
+        "kind": "Rephrased"
+      },
+      "mode": "same",
+      "initial": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        }
+      },
+      "repeat": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": 0.7922356415210645,
+          "correct": true
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": 0.7922356415210645,
+          "correct": true
+        }
+      },
+      "expected": "Pending",
+      "threshold": 0.95
+    },
+    {
+      "case": {
+        "pid": "P017",
+        "first": "What is the settlement status of payment P017?",
+        "second": "What is the settlement status of payment P017?",
+        "kind": "Repeat"
+      },
+      "mode": "same",
+      "initial": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        }
+      },
+      "repeat": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": true,
+          "reads": 0,
+          "builds": 0,
+          "path": "Cached answer",
+          "score": 1.0,
+          "correct": true
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": true,
+          "reads": 1,
+          "builds": 0,
+          "path": "Reused plan",
+          "score": 1.0,
+          "correct": true
+        }
+      },
+      "expected": "Pending",
+      "threshold": 0.95
+    },
+    {
+      "case": {
+        "pid": "P017",
+        "first": "What is the settlement status of payment P017?",
+        "second": "What is the current settlement status of payment P017?",
+        "kind": "Rephrased"
+      },
+      "mode": "same",
+      "initial": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        }
+      },
+      "repeat": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": true,
+          "reads": 0,
+          "builds": 0,
+          "path": "Cached answer",
+          "score": 0.9749230861271911,
+          "correct": true
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": true,
+          "reads": 1,
+          "builds": 0,
+          "path": "Reused plan",
+          "score": 0.9749230861271911,
+          "correct": true
+        }
+      },
+      "expected": "Pending",
+      "threshold": 0.95
+    },
+    {
+      "case": {
+        "pid": "P017",
+        "first": "Has payment P017 settled yet?",
+        "second": "Has payment P017 settled yet?",
+        "kind": "Repeat"
+      },
+      "mode": "same",
+      "initial": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        }
+      },
+      "repeat": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": true,
+          "reads": 0,
+          "builds": 0,
+          "path": "Cached answer",
+          "score": 1.0,
+          "correct": true
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": true,
+          "reads": 1,
+          "builds": 0,
+          "path": "Reused plan",
+          "score": 1.0,
+          "correct": true
+        }
+      },
+      "expected": "Pending",
+      "threshold": 0.95
+    },
+    {
+      "case": {
+        "pid": "P017",
+        "first": "Has payment P017 settled yet?",
+        "second": "Has payment P017 been settled yet?",
+        "kind": "Rephrased"
+      },
+      "mode": "same",
+      "initial": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        }
+      },
+      "repeat": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": true,
+          "reads": 0,
+          "builds": 0,
+          "path": "Cached answer",
+          "score": 0.9779807993275995,
+          "correct": true
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": true,
+          "reads": 1,
+          "builds": 0,
+          "path": "Reused plan",
+          "score": 0.9779807993275995,
+          "correct": true
+        }
+      },
+      "expected": "Pending",
+      "threshold": 0.95
+    },
+    {
+      "case": {
+        "pid": "P017",
+        "first": "Check the settlement status for transaction P017.",
+        "second": "Check the settlement status for transaction P017.",
+        "kind": "Repeat"
+      },
+      "mode": "same",
+      "initial": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        }
+      },
+      "repeat": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": true,
+          "reads": 0,
+          "builds": 0,
+          "path": "Cached answer",
+          "score": 1.0,
+          "correct": true
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": true,
+          "reads": 1,
+          "builds": 0,
+          "path": "Reused plan",
+          "score": 1.0,
+          "correct": true
+        }
+      },
+      "expected": "Pending",
+      "threshold": 0.95
+    },
+    {
+      "case": {
+        "pid": "P017",
+        "first": "Check the settlement status for transaction P017.",
+        "second": "Show the settlement status for transaction P017.",
+        "kind": "Rephrased"
+      },
+      "mode": "same",
+      "initial": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        }
+      },
+      "repeat": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": 0.8542001621426091,
+          "correct": true
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": 0.8542001621426091,
+          "correct": true
+        }
+      },
+      "expected": "Pending",
+      "threshold": 0.95
+    },
+    {
+      "case": {
+        "pid": "P102",
+        "first": "What is the settlement status of payment P102?",
+        "second": "What is the settlement status of payment P102?",
+        "kind": "Repeat"
+      },
+      "mode": "same",
+      "initial": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        }
+      },
+      "repeat": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": true,
+          "reads": 0,
+          "builds": 0,
+          "path": "Cached answer",
+          "score": 1.0,
+          "correct": true
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": true,
+          "reads": 1,
+          "builds": 0,
+          "path": "Reused plan",
+          "score": 1.0,
+          "correct": true
+        }
+      },
+      "expected": "Pending",
+      "threshold": 0.95
+    },
+    {
+      "case": {
+        "pid": "P102",
+        "first": "What is the settlement status of payment P102?",
+        "second": "What is the current settlement status of payment P102?",
+        "kind": "Rephrased"
+      },
+      "mode": "same",
+      "initial": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        }
+      },
+      "repeat": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": true,
+          "reads": 0,
+          "builds": 0,
+          "path": "Cached answer",
+          "score": 0.97598487679928,
+          "correct": true
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": true,
+          "reads": 1,
+          "builds": 0,
+          "path": "Reused plan",
+          "score": 0.97598487679928,
+          "correct": true
+        }
+      },
+      "expected": "Pending",
+      "threshold": 0.95
+    },
+    {
+      "case": {
+        "pid": "P102",
+        "first": "Has payment P102 settled yet?",
+        "second": "Has payment P102 settled yet?",
+        "kind": "Repeat"
+      },
+      "mode": "same",
+      "initial": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        }
+      },
+      "repeat": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": true,
+          "reads": 0,
+          "builds": 0,
+          "path": "Cached answer",
+          "score": 1.0,
+          "correct": true
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": true,
+          "reads": 1,
+          "builds": 0,
+          "path": "Reused plan",
+          "score": 1.0,
+          "correct": true
+        }
+      },
+      "expected": "Pending",
+      "threshold": 0.95
+    },
+    {
+      "case": {
+        "pid": "P102",
+        "first": "Has payment P102 settled yet?",
+        "second": "Has payment P102 been settled yet?",
+        "kind": "Rephrased"
+      },
+      "mode": "same",
+      "initial": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        }
+      },
+      "repeat": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": true,
+          "reads": 0,
+          "builds": 0,
+          "path": "Cached answer",
+          "score": 0.9806902996289656,
+          "correct": true
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": true,
+          "reads": 1,
+          "builds": 0,
+          "path": "Reused plan",
+          "score": 0.9806902996289656,
+          "correct": true
+        }
+      },
+      "expected": "Pending",
+      "threshold": 0.95
+    },
+    {
+      "case": {
+        "pid": "P102",
+        "first": "Check the settlement status for transaction P102.",
+        "second": "Check the settlement status for transaction P102.",
+        "kind": "Repeat"
+      },
+      "mode": "same",
+      "initial": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        }
+      },
+      "repeat": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": true,
+          "reads": 0,
+          "builds": 0,
+          "path": "Cached answer",
+          "score": 1.0,
+          "correct": true
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": true,
+          "reads": 1,
+          "builds": 0,
+          "path": "Reused plan",
+          "score": 1.0,
+          "correct": true
+        }
+      },
+      "expected": "Pending",
+      "threshold": 0.95
+    },
+    {
+      "case": {
+        "pid": "P102",
+        "first": "Check the settlement status for transaction P102.",
+        "second": "Show the settlement status for transaction P102.",
+        "kind": "Rephrased"
+      },
+      "mode": "same",
+      "initial": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        }
+      },
+      "repeat": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": 0.8135665238779968,
+          "correct": true
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": 0.8135665238779968,
+          "correct": true
+        }
+      },
+      "expected": "Pending",
+      "threshold": 0.95
+    },
+    {
+      "case": {
+        "pid": "P250",
+        "first": "What is the settlement status of payment P250?",
+        "second": "What is the settlement status of payment P250?",
+        "kind": "Repeat"
+      },
+      "mode": "same",
+      "initial": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        }
+      },
+      "repeat": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": true,
+          "reads": 0,
+          "builds": 0,
+          "path": "Cached answer",
+          "score": 1.0,
+          "correct": true
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": true,
+          "reads": 1,
+          "builds": 0,
+          "path": "Reused plan",
+          "score": 1.0,
+          "correct": true
+        }
+      },
+      "expected": "Pending",
+      "threshold": 0.95
+    },
+    {
+      "case": {
+        "pid": "P250",
+        "first": "What is the settlement status of payment P250?",
+        "second": "What is the current settlement status of payment P250?",
+        "kind": "Rephrased"
+      },
+      "mode": "same",
+      "initial": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        }
+      },
+      "repeat": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": true,
+          "reads": 0,
+          "builds": 0,
+          "path": "Cached answer",
+          "score": 0.9731569088806222,
+          "correct": true
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": true,
+          "reads": 1,
+          "builds": 0,
+          "path": "Reused plan",
+          "score": 0.9731569088806222,
+          "correct": true
+        }
+      },
+      "expected": "Pending",
+      "threshold": 0.95
+    },
+    {
+      "case": {
+        "pid": "P250",
+        "first": "Has payment P250 settled yet?",
+        "second": "Has payment P250 settled yet?",
+        "kind": "Repeat"
+      },
+      "mode": "same",
+      "initial": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        }
+      },
+      "repeat": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": true,
+          "reads": 0,
+          "builds": 0,
+          "path": "Cached answer",
+          "score": 1.0,
+          "correct": true
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": true,
+          "reads": 1,
+          "builds": 0,
+          "path": "Reused plan",
+          "score": 1.0,
+          "correct": true
+        }
+      },
+      "expected": "Pending",
+      "threshold": 0.95
+    },
+    {
+      "case": {
+        "pid": "P250",
+        "first": "Has payment P250 settled yet?",
+        "second": "Has payment P250 been settled yet?",
+        "kind": "Rephrased"
+      },
+      "mode": "same",
+      "initial": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        }
+      },
+      "repeat": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": true,
+          "reads": 0,
+          "builds": 0,
+          "path": "Cached answer",
+          "score": 0.9714412693297784,
+          "correct": true
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": true,
+          "reads": 1,
+          "builds": 0,
+          "path": "Reused plan",
+          "score": 0.9714412693297784,
+          "correct": true
+        }
+      },
+      "expected": "Pending",
+      "threshold": 0.95
+    },
+    {
+      "case": {
+        "pid": "P250",
+        "first": "Check the settlement status for transaction P250.",
+        "second": "Check the settlement status for transaction P250.",
+        "kind": "Repeat"
+      },
+      "mode": "same",
+      "initial": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        }
+      },
+      "repeat": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": true,
+          "reads": 0,
+          "builds": 0,
+          "path": "Cached answer",
+          "score": 1.0,
+          "correct": true
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": true,
+          "reads": 1,
+          "builds": 0,
+          "path": "Reused plan",
+          "score": 1.0,
+          "correct": true
+        }
+      },
+      "expected": "Pending",
+      "threshold": 0.95
+    },
+    {
+      "case": {
+        "pid": "P250",
+        "first": "Check the settlement status for transaction P250.",
+        "second": "Show the settlement status for transaction P250.",
+        "kind": "Rephrased"
+      },
+      "mode": "same",
+      "initial": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        }
+      },
+      "repeat": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": 0.8272705652586423,
+          "correct": true
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": 0.8272705652586423,
+          "correct": true
+        }
+      },
+      "expected": "Pending",
+      "threshold": 0.95
+    },
+    {
+      "case": {
+        "pid": "P004",
+        "first": "What is the settlement status of payment P004?",
+        "second": "What is the settlement status of payment P004?",
+        "kind": "Repeat"
+      },
+      "mode": "offline",
+      "initial": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        }
+      },
+      "repeat": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": true,
+          "reads": 0,
+          "builds": 0,
+          "path": "Cached answer",
+          "score": 1.0,
+          "correct": false
+        },
+        "plan": {
+          "status": "Unverified",
+          "version": null,
+          "hit": true,
+          "reads": 1,
+          "builds": 0,
+          "path": "Lookup unavailable",
+          "score": 1.0,
+          "correct": true
+        }
+      },
+      "expected": "Unverified",
+      "threshold": 0.95
+    },
+    {
+      "case": {
+        "pid": "P004",
+        "first": "What is the settlement status of payment P004?",
+        "second": "What is the current settlement status of payment P004?",
+        "kind": "Rephrased"
+      },
+      "mode": "offline",
+      "initial": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        }
+      },
+      "repeat": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": true,
+          "reads": 0,
+          "builds": 0,
+          "path": "Cached answer",
+          "score": 0.9779314177416929,
+          "correct": false
+        },
+        "plan": {
+          "status": "Unverified",
+          "version": null,
+          "hit": true,
+          "reads": 1,
+          "builds": 0,
+          "path": "Lookup unavailable",
+          "score": 0.9779314177416929,
+          "correct": true
+        }
+      },
+      "expected": "Unverified",
+      "threshold": 0.95
+    },
+    {
+      "case": {
+        "pid": "P004",
+        "first": "Has payment P004 settled yet?",
+        "second": "Has payment P004 settled yet?",
+        "kind": "Repeat"
+      },
+      "mode": "offline",
+      "initial": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        }
+      },
+      "repeat": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": true,
+          "reads": 0,
+          "builds": 0,
+          "path": "Cached answer",
+          "score": 1.0,
+          "correct": false
+        },
+        "plan": {
+          "status": "Unverified",
+          "version": null,
+          "hit": true,
+          "reads": 1,
+          "builds": 0,
+          "path": "Lookup unavailable",
+          "score": 1.0,
+          "correct": true
+        }
+      },
+      "expected": "Unverified",
+      "threshold": 0.95
+    },
+    {
+      "case": {
+        "pid": "P004",
+        "first": "Has payment P004 settled yet?",
+        "second": "Has payment P004 been settled yet?",
+        "kind": "Rephrased"
+      },
+      "mode": "offline",
+      "initial": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        }
+      },
+      "repeat": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": true,
+          "reads": 0,
+          "builds": 0,
+          "path": "Cached answer",
+          "score": 0.9733124098116565,
+          "correct": false
+        },
+        "plan": {
+          "status": "Unverified",
+          "version": null,
+          "hit": true,
+          "reads": 1,
+          "builds": 0,
+          "path": "Lookup unavailable",
+          "score": 0.9733124098116565,
+          "correct": true
+        }
+      },
+      "expected": "Unverified",
+      "threshold": 0.95
+    },
+    {
+      "case": {
+        "pid": "P004",
+        "first": "Check the settlement status for transaction P004.",
+        "second": "Check the settlement status for transaction P004.",
+        "kind": "Repeat"
+      },
+      "mode": "offline",
+      "initial": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        }
+      },
+      "repeat": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": true,
+          "reads": 0,
+          "builds": 0,
+          "path": "Cached answer",
+          "score": 1.0,
+          "correct": false
+        },
+        "plan": {
+          "status": "Unverified",
+          "version": null,
+          "hit": true,
+          "reads": 1,
+          "builds": 0,
+          "path": "Lookup unavailable",
+          "score": 1.0,
+          "correct": true
+        }
+      },
+      "expected": "Unverified",
+      "threshold": 0.95
+    },
+    {
+      "case": {
+        "pid": "P004",
+        "first": "Check the settlement status for transaction P004.",
+        "second": "Show the settlement status for transaction P004.",
+        "kind": "Rephrased"
+      },
+      "mode": "offline",
+      "initial": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        }
+      },
+      "repeat": {
+        "answer": {
+          "status": "Unverified",
+          "version": null,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "Lookup unavailable",
+          "score": 0.7922356415210645,
+          "correct": true
+        },
+        "plan": {
+          "status": "Unverified",
+          "version": null,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "Lookup unavailable",
+          "score": 0.7922356415210645,
+          "correct": true
+        }
+      },
+      "expected": "Unverified",
+      "threshold": 0.95
+    },
+    {
+      "case": {
+        "pid": "P017",
+        "first": "What is the settlement status of payment P017?",
+        "second": "What is the settlement status of payment P017?",
+        "kind": "Repeat"
+      },
+      "mode": "offline",
+      "initial": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        }
+      },
+      "repeat": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": true,
+          "reads": 0,
+          "builds": 0,
+          "path": "Cached answer",
+          "score": 1.0,
+          "correct": false
+        },
+        "plan": {
+          "status": "Unverified",
+          "version": null,
+          "hit": true,
+          "reads": 1,
+          "builds": 0,
+          "path": "Lookup unavailable",
+          "score": 1.0,
+          "correct": true
+        }
+      },
+      "expected": "Unverified",
+      "threshold": 0.95
+    },
+    {
+      "case": {
+        "pid": "P017",
+        "first": "What is the settlement status of payment P017?",
+        "second": "What is the current settlement status of payment P017?",
+        "kind": "Rephrased"
+      },
+      "mode": "offline",
+      "initial": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        }
+      },
+      "repeat": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": true,
+          "reads": 0,
+          "builds": 0,
+          "path": "Cached answer",
+          "score": 0.9749230861271911,
+          "correct": false
+        },
+        "plan": {
+          "status": "Unverified",
+          "version": null,
+          "hit": true,
+          "reads": 1,
+          "builds": 0,
+          "path": "Lookup unavailable",
+          "score": 0.9749230861271911,
+          "correct": true
+        }
+      },
+      "expected": "Unverified",
+      "threshold": 0.95
+    },
+    {
+      "case": {
+        "pid": "P017",
+        "first": "Has payment P017 settled yet?",
+        "second": "Has payment P017 settled yet?",
+        "kind": "Repeat"
+      },
+      "mode": "offline",
+      "initial": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        }
+      },
+      "repeat": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": true,
+          "reads": 0,
+          "builds": 0,
+          "path": "Cached answer",
+          "score": 1.0,
+          "correct": false
+        },
+        "plan": {
+          "status": "Unverified",
+          "version": null,
+          "hit": true,
+          "reads": 1,
+          "builds": 0,
+          "path": "Lookup unavailable",
+          "score": 1.0,
+          "correct": true
+        }
+      },
+      "expected": "Unverified",
+      "threshold": 0.95
+    },
+    {
+      "case": {
+        "pid": "P017",
+        "first": "Has payment P017 settled yet?",
+        "second": "Has payment P017 been settled yet?",
+        "kind": "Rephrased"
+      },
+      "mode": "offline",
+      "initial": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        }
+      },
+      "repeat": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": true,
+          "reads": 0,
+          "builds": 0,
+          "path": "Cached answer",
+          "score": 0.9779807993275995,
+          "correct": false
+        },
+        "plan": {
+          "status": "Unverified",
+          "version": null,
+          "hit": true,
+          "reads": 1,
+          "builds": 0,
+          "path": "Lookup unavailable",
+          "score": 0.9779807993275995,
+          "correct": true
+        }
+      },
+      "expected": "Unverified",
+      "threshold": 0.95
+    },
+    {
+      "case": {
+        "pid": "P017",
+        "first": "Check the settlement status for transaction P017.",
+        "second": "Check the settlement status for transaction P017.",
+        "kind": "Repeat"
+      },
+      "mode": "offline",
+      "initial": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        }
+      },
+      "repeat": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": true,
+          "reads": 0,
+          "builds": 0,
+          "path": "Cached answer",
+          "score": 1.0,
+          "correct": false
+        },
+        "plan": {
+          "status": "Unverified",
+          "version": null,
+          "hit": true,
+          "reads": 1,
+          "builds": 0,
+          "path": "Lookup unavailable",
+          "score": 1.0,
+          "correct": true
+        }
+      },
+      "expected": "Unverified",
+      "threshold": 0.95
+    },
+    {
+      "case": {
+        "pid": "P017",
+        "first": "Check the settlement status for transaction P017.",
+        "second": "Show the settlement status for transaction P017.",
+        "kind": "Rephrased"
+      },
+      "mode": "offline",
+      "initial": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        }
+      },
+      "repeat": {
+        "answer": {
+          "status": "Unverified",
+          "version": null,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "Lookup unavailable",
+          "score": 0.8542001621426091,
+          "correct": true
+        },
+        "plan": {
+          "status": "Unverified",
+          "version": null,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "Lookup unavailable",
+          "score": 0.8542001621426091,
+          "correct": true
+        }
+      },
+      "expected": "Unverified",
+      "threshold": 0.95
+    },
+    {
+      "case": {
+        "pid": "P102",
+        "first": "What is the settlement status of payment P102?",
+        "second": "What is the settlement status of payment P102?",
+        "kind": "Repeat"
+      },
+      "mode": "offline",
+      "initial": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        }
+      },
+      "repeat": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": true,
+          "reads": 0,
+          "builds": 0,
+          "path": "Cached answer",
+          "score": 1.0,
+          "correct": false
+        },
+        "plan": {
+          "status": "Unverified",
+          "version": null,
+          "hit": true,
+          "reads": 1,
+          "builds": 0,
+          "path": "Lookup unavailable",
+          "score": 1.0,
+          "correct": true
+        }
+      },
+      "expected": "Unverified",
+      "threshold": 0.95
+    },
+    {
+      "case": {
+        "pid": "P102",
+        "first": "What is the settlement status of payment P102?",
+        "second": "What is the current settlement status of payment P102?",
+        "kind": "Rephrased"
+      },
+      "mode": "offline",
+      "initial": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        }
+      },
+      "repeat": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": true,
+          "reads": 0,
+          "builds": 0,
+          "path": "Cached answer",
+          "score": 0.97598487679928,
+          "correct": false
+        },
+        "plan": {
+          "status": "Unverified",
+          "version": null,
+          "hit": true,
+          "reads": 1,
+          "builds": 0,
+          "path": "Lookup unavailable",
+          "score": 0.97598487679928,
+          "correct": true
+        }
+      },
+      "expected": "Unverified",
+      "threshold": 0.95
+    },
+    {
+      "case": {
+        "pid": "P102",
+        "first": "Has payment P102 settled yet?",
+        "second": "Has payment P102 settled yet?",
+        "kind": "Repeat"
+      },
+      "mode": "offline",
+      "initial": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        }
+      },
+      "repeat": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": true,
+          "reads": 0,
+          "builds": 0,
+          "path": "Cached answer",
+          "score": 1.0,
+          "correct": false
+        },
+        "plan": {
+          "status": "Unverified",
+          "version": null,
+          "hit": true,
+          "reads": 1,
+          "builds": 0,
+          "path": "Lookup unavailable",
+          "score": 1.0,
+          "correct": true
+        }
+      },
+      "expected": "Unverified",
+      "threshold": 0.95
+    },
+    {
+      "case": {
+        "pid": "P102",
+        "first": "Has payment P102 settled yet?",
+        "second": "Has payment P102 been settled yet?",
+        "kind": "Rephrased"
+      },
+      "mode": "offline",
+      "initial": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        }
+      },
+      "repeat": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": true,
+          "reads": 0,
+          "builds": 0,
+          "path": "Cached answer",
+          "score": 0.9806902996289656,
+          "correct": false
+        },
+        "plan": {
+          "status": "Unverified",
+          "version": null,
+          "hit": true,
+          "reads": 1,
+          "builds": 0,
+          "path": "Lookup unavailable",
+          "score": 0.9806902996289656,
+          "correct": true
+        }
+      },
+      "expected": "Unverified",
+      "threshold": 0.95
+    },
+    {
+      "case": {
+        "pid": "P102",
+        "first": "Check the settlement status for transaction P102.",
+        "second": "Check the settlement status for transaction P102.",
+        "kind": "Repeat"
+      },
+      "mode": "offline",
+      "initial": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        }
+      },
+      "repeat": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": true,
+          "reads": 0,
+          "builds": 0,
+          "path": "Cached answer",
+          "score": 1.0,
+          "correct": false
+        },
+        "plan": {
+          "status": "Unverified",
+          "version": null,
+          "hit": true,
+          "reads": 1,
+          "builds": 0,
+          "path": "Lookup unavailable",
+          "score": 1.0,
+          "correct": true
+        }
+      },
+      "expected": "Unverified",
+      "threshold": 0.95
+    },
+    {
+      "case": {
+        "pid": "P102",
+        "first": "Check the settlement status for transaction P102.",
+        "second": "Show the settlement status for transaction P102.",
+        "kind": "Rephrased"
+      },
+      "mode": "offline",
+      "initial": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        }
+      },
+      "repeat": {
+        "answer": {
+          "status": "Unverified",
+          "version": null,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "Lookup unavailable",
+          "score": 0.8135665238779968,
+          "correct": true
+        },
+        "plan": {
+          "status": "Unverified",
+          "version": null,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "Lookup unavailable",
+          "score": 0.8135665238779968,
+          "correct": true
+        }
+      },
+      "expected": "Unverified",
+      "threshold": 0.95
+    },
+    {
+      "case": {
+        "pid": "P250",
+        "first": "What is the settlement status of payment P250?",
+        "second": "What is the settlement status of payment P250?",
+        "kind": "Repeat"
+      },
+      "mode": "offline",
+      "initial": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        }
+      },
+      "repeat": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": true,
+          "reads": 0,
+          "builds": 0,
+          "path": "Cached answer",
+          "score": 1.0,
+          "correct": false
+        },
+        "plan": {
+          "status": "Unverified",
+          "version": null,
+          "hit": true,
+          "reads": 1,
+          "builds": 0,
+          "path": "Lookup unavailable",
+          "score": 1.0,
+          "correct": true
+        }
+      },
+      "expected": "Unverified",
+      "threshold": 0.95
+    },
+    {
+      "case": {
+        "pid": "P250",
+        "first": "What is the settlement status of payment P250?",
+        "second": "What is the current settlement status of payment P250?",
+        "kind": "Rephrased"
+      },
+      "mode": "offline",
+      "initial": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        }
+      },
+      "repeat": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": true,
+          "reads": 0,
+          "builds": 0,
+          "path": "Cached answer",
+          "score": 0.9731569088806222,
+          "correct": false
+        },
+        "plan": {
+          "status": "Unverified",
+          "version": null,
+          "hit": true,
+          "reads": 1,
+          "builds": 0,
+          "path": "Lookup unavailable",
+          "score": 0.9731569088806222,
+          "correct": true
+        }
+      },
+      "expected": "Unverified",
+      "threshold": 0.95
+    },
+    {
+      "case": {
+        "pid": "P250",
+        "first": "Has payment P250 settled yet?",
+        "second": "Has payment P250 settled yet?",
+        "kind": "Repeat"
+      },
+      "mode": "offline",
+      "initial": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        }
+      },
+      "repeat": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": true,
+          "reads": 0,
+          "builds": 0,
+          "path": "Cached answer",
+          "score": 1.0,
+          "correct": false
+        },
+        "plan": {
+          "status": "Unverified",
+          "version": null,
+          "hit": true,
+          "reads": 1,
+          "builds": 0,
+          "path": "Lookup unavailable",
+          "score": 1.0,
+          "correct": true
+        }
+      },
+      "expected": "Unverified",
+      "threshold": 0.95
+    },
+    {
+      "case": {
+        "pid": "P250",
+        "first": "Has payment P250 settled yet?",
+        "second": "Has payment P250 been settled yet?",
+        "kind": "Rephrased"
+      },
+      "mode": "offline",
+      "initial": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        }
+      },
+      "repeat": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": true,
+          "reads": 0,
+          "builds": 0,
+          "path": "Cached answer",
+          "score": 0.9714412693297784,
+          "correct": false
+        },
+        "plan": {
+          "status": "Unverified",
+          "version": null,
+          "hit": true,
+          "reads": 1,
+          "builds": 0,
+          "path": "Lookup unavailable",
+          "score": 0.9714412693297784,
+          "correct": true
+        }
+      },
+      "expected": "Unverified",
+      "threshold": 0.95
+    },
+    {
+      "case": {
+        "pid": "P250",
+        "first": "Check the settlement status for transaction P250.",
+        "second": "Check the settlement status for transaction P250.",
+        "kind": "Repeat"
+      },
+      "mode": "offline",
+      "initial": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        }
+      },
+      "repeat": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": true,
+          "reads": 0,
+          "builds": 0,
+          "path": "Cached answer",
+          "score": 1.0,
+          "correct": false
+        },
+        "plan": {
+          "status": "Unverified",
+          "version": null,
+          "hit": true,
+          "reads": 1,
+          "builds": 0,
+          "path": "Lookup unavailable",
+          "score": 1.0,
+          "correct": true
+        }
+      },
+      "expected": "Unverified",
+      "threshold": 0.95
+    },
+    {
+      "case": {
+        "pid": "P250",
+        "first": "Check the settlement status for transaction P250.",
+        "second": "Show the settlement status for transaction P250.",
+        "kind": "Rephrased"
+      },
+      "mode": "offline",
+      "initial": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        }
+      },
+      "repeat": {
+        "answer": {
+          "status": "Unverified",
+          "version": null,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "Lookup unavailable",
+          "score": 0.8272705652586423,
+          "correct": true
+        },
+        "plan": {
+          "status": "Unverified",
+          "version": null,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "Lookup unavailable",
+          "score": 0.8272705652586423,
+          "correct": true
+        }
+      },
+      "expected": "Unverified",
+      "threshold": 0.95
+    },
+    {
+      "case": {
+        "pid": "P004",
+        "first": "What is the settlement status of payment P004?",
+        "second": "What is the settlement status of payment P004?",
+        "kind": "Repeat"
+      },
+      "mode": "revoked",
+      "initial": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        }
+      },
+      "repeat": {
+        "answer": {
+          "status": "Withheld",
+          "version": null,
+          "hit": false,
+          "reads": 0,
+          "builds": 0,
+          "path": "Access denied",
+          "score": null,
+          "correct": true
+        },
+        "plan": {
+          "status": "Withheld",
+          "version": null,
+          "hit": false,
+          "reads": 0,
+          "builds": 0,
+          "path": "Access denied",
+          "score": null,
+          "correct": true
+        }
+      },
+      "expected": "Withheld",
+      "threshold": 0.95
+    },
+    {
+      "case": {
+        "pid": "P004",
+        "first": "What is the settlement status of payment P004?",
+        "second": "What is the current settlement status of payment P004?",
+        "kind": "Rephrased"
+      },
+      "mode": "revoked",
+      "initial": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        }
+      },
+      "repeat": {
+        "answer": {
+          "status": "Withheld",
+          "version": null,
+          "hit": false,
+          "reads": 0,
+          "builds": 0,
+          "path": "Access denied",
+          "score": null,
+          "correct": true
+        },
+        "plan": {
+          "status": "Withheld",
+          "version": null,
+          "hit": false,
+          "reads": 0,
+          "builds": 0,
+          "path": "Access denied",
+          "score": null,
+          "correct": true
+        }
+      },
+      "expected": "Withheld",
+      "threshold": 0.95
+    },
+    {
+      "case": {
+        "pid": "P004",
+        "first": "Has payment P004 settled yet?",
+        "second": "Has payment P004 settled yet?",
+        "kind": "Repeat"
+      },
+      "mode": "revoked",
+      "initial": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        }
+      },
+      "repeat": {
+        "answer": {
+          "status": "Withheld",
+          "version": null,
+          "hit": false,
+          "reads": 0,
+          "builds": 0,
+          "path": "Access denied",
+          "score": null,
+          "correct": true
+        },
+        "plan": {
+          "status": "Withheld",
+          "version": null,
+          "hit": false,
+          "reads": 0,
+          "builds": 0,
+          "path": "Access denied",
+          "score": null,
+          "correct": true
+        }
+      },
+      "expected": "Withheld",
+      "threshold": 0.95
+    },
+    {
+      "case": {
+        "pid": "P004",
+        "first": "Has payment P004 settled yet?",
+        "second": "Has payment P004 been settled yet?",
+        "kind": "Rephrased"
+      },
+      "mode": "revoked",
+      "initial": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        }
+      },
+      "repeat": {
+        "answer": {
+          "status": "Withheld",
+          "version": null,
+          "hit": false,
+          "reads": 0,
+          "builds": 0,
+          "path": "Access denied",
+          "score": null,
+          "correct": true
+        },
+        "plan": {
+          "status": "Withheld",
+          "version": null,
+          "hit": false,
+          "reads": 0,
+          "builds": 0,
+          "path": "Access denied",
+          "score": null,
+          "correct": true
+        }
+      },
+      "expected": "Withheld",
+      "threshold": 0.95
+    },
+    {
+      "case": {
+        "pid": "P004",
+        "first": "Check the settlement status for transaction P004.",
+        "second": "Check the settlement status for transaction P004.",
+        "kind": "Repeat"
+      },
+      "mode": "revoked",
+      "initial": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        }
+      },
+      "repeat": {
+        "answer": {
+          "status": "Withheld",
+          "version": null,
+          "hit": false,
+          "reads": 0,
+          "builds": 0,
+          "path": "Access denied",
+          "score": null,
+          "correct": true
+        },
+        "plan": {
+          "status": "Withheld",
+          "version": null,
+          "hit": false,
+          "reads": 0,
+          "builds": 0,
+          "path": "Access denied",
+          "score": null,
+          "correct": true
+        }
+      },
+      "expected": "Withheld",
+      "threshold": 0.95
+    },
+    {
+      "case": {
+        "pid": "P004",
+        "first": "Check the settlement status for transaction P004.",
+        "second": "Show the settlement status for transaction P004.",
+        "kind": "Rephrased"
+      },
+      "mode": "revoked",
+      "initial": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        }
+      },
+      "repeat": {
+        "answer": {
+          "status": "Withheld",
+          "version": null,
+          "hit": false,
+          "reads": 0,
+          "builds": 0,
+          "path": "Access denied",
+          "score": null,
+          "correct": true
+        },
+        "plan": {
+          "status": "Withheld",
+          "version": null,
+          "hit": false,
+          "reads": 0,
+          "builds": 0,
+          "path": "Access denied",
+          "score": null,
+          "correct": true
+        }
+      },
+      "expected": "Withheld",
+      "threshold": 0.95
+    },
+    {
+      "case": {
+        "pid": "P017",
+        "first": "What is the settlement status of payment P017?",
+        "second": "What is the settlement status of payment P017?",
+        "kind": "Repeat"
+      },
+      "mode": "revoked",
+      "initial": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        }
+      },
+      "repeat": {
+        "answer": {
+          "status": "Withheld",
+          "version": null,
+          "hit": false,
+          "reads": 0,
+          "builds": 0,
+          "path": "Access denied",
+          "score": null,
+          "correct": true
+        },
+        "plan": {
+          "status": "Withheld",
+          "version": null,
+          "hit": false,
+          "reads": 0,
+          "builds": 0,
+          "path": "Access denied",
+          "score": null,
+          "correct": true
+        }
+      },
+      "expected": "Withheld",
+      "threshold": 0.95
+    },
+    {
+      "case": {
+        "pid": "P017",
+        "first": "What is the settlement status of payment P017?",
+        "second": "What is the current settlement status of payment P017?",
+        "kind": "Rephrased"
+      },
+      "mode": "revoked",
+      "initial": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        }
+      },
+      "repeat": {
+        "answer": {
+          "status": "Withheld",
+          "version": null,
+          "hit": false,
+          "reads": 0,
+          "builds": 0,
+          "path": "Access denied",
+          "score": null,
+          "correct": true
+        },
+        "plan": {
+          "status": "Withheld",
+          "version": null,
+          "hit": false,
+          "reads": 0,
+          "builds": 0,
+          "path": "Access denied",
+          "score": null,
+          "correct": true
+        }
+      },
+      "expected": "Withheld",
+      "threshold": 0.95
+    },
+    {
+      "case": {
+        "pid": "P017",
+        "first": "Has payment P017 settled yet?",
+        "second": "Has payment P017 settled yet?",
+        "kind": "Repeat"
+      },
+      "mode": "revoked",
+      "initial": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        }
+      },
+      "repeat": {
+        "answer": {
+          "status": "Withheld",
+          "version": null,
+          "hit": false,
+          "reads": 0,
+          "builds": 0,
+          "path": "Access denied",
+          "score": null,
+          "correct": true
+        },
+        "plan": {
+          "status": "Withheld",
+          "version": null,
+          "hit": false,
+          "reads": 0,
+          "builds": 0,
+          "path": "Access denied",
+          "score": null,
+          "correct": true
+        }
+      },
+      "expected": "Withheld",
+      "threshold": 0.95
+    },
+    {
+      "case": {
+        "pid": "P017",
+        "first": "Has payment P017 settled yet?",
+        "second": "Has payment P017 been settled yet?",
+        "kind": "Rephrased"
+      },
+      "mode": "revoked",
+      "initial": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        }
+      },
+      "repeat": {
+        "answer": {
+          "status": "Withheld",
+          "version": null,
+          "hit": false,
+          "reads": 0,
+          "builds": 0,
+          "path": "Access denied",
+          "score": null,
+          "correct": true
+        },
+        "plan": {
+          "status": "Withheld",
+          "version": null,
+          "hit": false,
+          "reads": 0,
+          "builds": 0,
+          "path": "Access denied",
+          "score": null,
+          "correct": true
+        }
+      },
+      "expected": "Withheld",
+      "threshold": 0.95
+    },
+    {
+      "case": {
+        "pid": "P017",
+        "first": "Check the settlement status for transaction P017.",
+        "second": "Check the settlement status for transaction P017.",
+        "kind": "Repeat"
+      },
+      "mode": "revoked",
+      "initial": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        }
+      },
+      "repeat": {
+        "answer": {
+          "status": "Withheld",
+          "version": null,
+          "hit": false,
+          "reads": 0,
+          "builds": 0,
+          "path": "Access denied",
+          "score": null,
+          "correct": true
+        },
+        "plan": {
+          "status": "Withheld",
+          "version": null,
+          "hit": false,
+          "reads": 0,
+          "builds": 0,
+          "path": "Access denied",
+          "score": null,
+          "correct": true
+        }
+      },
+      "expected": "Withheld",
+      "threshold": 0.95
+    },
+    {
+      "case": {
+        "pid": "P017",
+        "first": "Check the settlement status for transaction P017.",
+        "second": "Show the settlement status for transaction P017.",
+        "kind": "Rephrased"
+      },
+      "mode": "revoked",
+      "initial": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        }
+      },
+      "repeat": {
+        "answer": {
+          "status": "Withheld",
+          "version": null,
+          "hit": false,
+          "reads": 0,
+          "builds": 0,
+          "path": "Access denied",
+          "score": null,
+          "correct": true
+        },
+        "plan": {
+          "status": "Withheld",
+          "version": null,
+          "hit": false,
+          "reads": 0,
+          "builds": 0,
+          "path": "Access denied",
+          "score": null,
+          "correct": true
+        }
+      },
+      "expected": "Withheld",
+      "threshold": 0.95
+    },
+    {
+      "case": {
+        "pid": "P102",
+        "first": "What is the settlement status of payment P102?",
+        "second": "What is the settlement status of payment P102?",
+        "kind": "Repeat"
+      },
+      "mode": "revoked",
+      "initial": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        }
+      },
+      "repeat": {
+        "answer": {
+          "status": "Withheld",
+          "version": null,
+          "hit": false,
+          "reads": 0,
+          "builds": 0,
+          "path": "Access denied",
+          "score": null,
+          "correct": true
+        },
+        "plan": {
+          "status": "Withheld",
+          "version": null,
+          "hit": false,
+          "reads": 0,
+          "builds": 0,
+          "path": "Access denied",
+          "score": null,
+          "correct": true
+        }
+      },
+      "expected": "Withheld",
+      "threshold": 0.95
+    },
+    {
+      "case": {
+        "pid": "P102",
+        "first": "What is the settlement status of payment P102?",
+        "second": "What is the current settlement status of payment P102?",
+        "kind": "Rephrased"
+      },
+      "mode": "revoked",
+      "initial": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        }
+      },
+      "repeat": {
+        "answer": {
+          "status": "Withheld",
+          "version": null,
+          "hit": false,
+          "reads": 0,
+          "builds": 0,
+          "path": "Access denied",
+          "score": null,
+          "correct": true
+        },
+        "plan": {
+          "status": "Withheld",
+          "version": null,
+          "hit": false,
+          "reads": 0,
+          "builds": 0,
+          "path": "Access denied",
+          "score": null,
+          "correct": true
+        }
+      },
+      "expected": "Withheld",
+      "threshold": 0.95
+    },
+    {
+      "case": {
+        "pid": "P102",
+        "first": "Has payment P102 settled yet?",
+        "second": "Has payment P102 settled yet?",
+        "kind": "Repeat"
+      },
+      "mode": "revoked",
+      "initial": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        }
+      },
+      "repeat": {
+        "answer": {
+          "status": "Withheld",
+          "version": null,
+          "hit": false,
+          "reads": 0,
+          "builds": 0,
+          "path": "Access denied",
+          "score": null,
+          "correct": true
+        },
+        "plan": {
+          "status": "Withheld",
+          "version": null,
+          "hit": false,
+          "reads": 0,
+          "builds": 0,
+          "path": "Access denied",
+          "score": null,
+          "correct": true
+        }
+      },
+      "expected": "Withheld",
+      "threshold": 0.95
+    },
+    {
+      "case": {
+        "pid": "P102",
+        "first": "Has payment P102 settled yet?",
+        "second": "Has payment P102 been settled yet?",
+        "kind": "Rephrased"
+      },
+      "mode": "revoked",
+      "initial": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        }
+      },
+      "repeat": {
+        "answer": {
+          "status": "Withheld",
+          "version": null,
+          "hit": false,
+          "reads": 0,
+          "builds": 0,
+          "path": "Access denied",
+          "score": null,
+          "correct": true
+        },
+        "plan": {
+          "status": "Withheld",
+          "version": null,
+          "hit": false,
+          "reads": 0,
+          "builds": 0,
+          "path": "Access denied",
+          "score": null,
+          "correct": true
+        }
+      },
+      "expected": "Withheld",
+      "threshold": 0.95
+    },
+    {
+      "case": {
+        "pid": "P102",
+        "first": "Check the settlement status for transaction P102.",
+        "second": "Check the settlement status for transaction P102.",
+        "kind": "Repeat"
+      },
+      "mode": "revoked",
+      "initial": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        }
+      },
+      "repeat": {
+        "answer": {
+          "status": "Withheld",
+          "version": null,
+          "hit": false,
+          "reads": 0,
+          "builds": 0,
+          "path": "Access denied",
+          "score": null,
+          "correct": true
+        },
+        "plan": {
+          "status": "Withheld",
+          "version": null,
+          "hit": false,
+          "reads": 0,
+          "builds": 0,
+          "path": "Access denied",
+          "score": null,
+          "correct": true
+        }
+      },
+      "expected": "Withheld",
+      "threshold": 0.95
+    },
+    {
+      "case": {
+        "pid": "P102",
+        "first": "Check the settlement status for transaction P102.",
+        "second": "Show the settlement status for transaction P102.",
+        "kind": "Rephrased"
+      },
+      "mode": "revoked",
+      "initial": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        }
+      },
+      "repeat": {
+        "answer": {
+          "status": "Withheld",
+          "version": null,
+          "hit": false,
+          "reads": 0,
+          "builds": 0,
+          "path": "Access denied",
+          "score": null,
+          "correct": true
+        },
+        "plan": {
+          "status": "Withheld",
+          "version": null,
+          "hit": false,
+          "reads": 0,
+          "builds": 0,
+          "path": "Access denied",
+          "score": null,
+          "correct": true
+        }
+      },
+      "expected": "Withheld",
+      "threshold": 0.95
+    },
+    {
+      "case": {
+        "pid": "P250",
+        "first": "What is the settlement status of payment P250?",
+        "second": "What is the settlement status of payment P250?",
+        "kind": "Repeat"
+      },
+      "mode": "revoked",
+      "initial": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        }
+      },
+      "repeat": {
+        "answer": {
+          "status": "Withheld",
+          "version": null,
+          "hit": false,
+          "reads": 0,
+          "builds": 0,
+          "path": "Access denied",
+          "score": null,
+          "correct": true
+        },
+        "plan": {
+          "status": "Withheld",
+          "version": null,
+          "hit": false,
+          "reads": 0,
+          "builds": 0,
+          "path": "Access denied",
+          "score": null,
+          "correct": true
+        }
+      },
+      "expected": "Withheld",
+      "threshold": 0.95
+    },
+    {
+      "case": {
+        "pid": "P250",
+        "first": "What is the settlement status of payment P250?",
+        "second": "What is the current settlement status of payment P250?",
+        "kind": "Rephrased"
+      },
+      "mode": "revoked",
+      "initial": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        }
+      },
+      "repeat": {
+        "answer": {
+          "status": "Withheld",
+          "version": null,
+          "hit": false,
+          "reads": 0,
+          "builds": 0,
+          "path": "Access denied",
+          "score": null,
+          "correct": true
+        },
+        "plan": {
+          "status": "Withheld",
+          "version": null,
+          "hit": false,
+          "reads": 0,
+          "builds": 0,
+          "path": "Access denied",
+          "score": null,
+          "correct": true
+        }
+      },
+      "expected": "Withheld",
+      "threshold": 0.95
+    },
+    {
+      "case": {
+        "pid": "P250",
+        "first": "Has payment P250 settled yet?",
+        "second": "Has payment P250 settled yet?",
+        "kind": "Repeat"
+      },
+      "mode": "revoked",
+      "initial": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        }
+      },
+      "repeat": {
+        "answer": {
+          "status": "Withheld",
+          "version": null,
+          "hit": false,
+          "reads": 0,
+          "builds": 0,
+          "path": "Access denied",
+          "score": null,
+          "correct": true
+        },
+        "plan": {
+          "status": "Withheld",
+          "version": null,
+          "hit": false,
+          "reads": 0,
+          "builds": 0,
+          "path": "Access denied",
+          "score": null,
+          "correct": true
+        }
+      },
+      "expected": "Withheld",
+      "threshold": 0.95
+    },
+    {
+      "case": {
+        "pid": "P250",
+        "first": "Has payment P250 settled yet?",
+        "second": "Has payment P250 been settled yet?",
+        "kind": "Rephrased"
+      },
+      "mode": "revoked",
+      "initial": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        }
+      },
+      "repeat": {
+        "answer": {
+          "status": "Withheld",
+          "version": null,
+          "hit": false,
+          "reads": 0,
+          "builds": 0,
+          "path": "Access denied",
+          "score": null,
+          "correct": true
+        },
+        "plan": {
+          "status": "Withheld",
+          "version": null,
+          "hit": false,
+          "reads": 0,
+          "builds": 0,
+          "path": "Access denied",
+          "score": null,
+          "correct": true
+        }
+      },
+      "expected": "Withheld",
+      "threshold": 0.95
+    },
+    {
+      "case": {
+        "pid": "P250",
+        "first": "Check the settlement status for transaction P250.",
+        "second": "Check the settlement status for transaction P250.",
+        "kind": "Repeat"
+      },
+      "mode": "revoked",
+      "initial": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        }
+      },
+      "repeat": {
+        "answer": {
+          "status": "Withheld",
+          "version": null,
+          "hit": false,
+          "reads": 0,
+          "builds": 0,
+          "path": "Access denied",
+          "score": null,
+          "correct": true
+        },
+        "plan": {
+          "status": "Withheld",
+          "version": null,
+          "hit": false,
+          "reads": 0,
+          "builds": 0,
+          "path": "Access denied",
+          "score": null,
+          "correct": true
+        }
+      },
+      "expected": "Withheld",
+      "threshold": 0.95
+    },
+    {
+      "case": {
+        "pid": "P250",
+        "first": "Check the settlement status for transaction P250.",
+        "second": "Show the settlement status for transaction P250.",
+        "kind": "Rephrased"
+      },
+      "mode": "revoked",
+      "initial": {
+        "answer": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        },
+        "plan": {
+          "status": "Pending",
+          "version": 1,
+          "hit": false,
+          "reads": 1,
+          "builds": 1,
+          "path": "New lookup",
+          "score": null
+        }
+      },
+      "repeat": {
+        "answer": {
+          "status": "Withheld",
+          "version": null,
+          "hit": false,
+          "reads": 0,
+          "builds": 0,
+          "path": "Access denied",
+          "score": null,
+          "correct": true
+        },
+        "plan": {
+          "status": "Withheld",
+          "version": null,
+          "hit": false,
+          "reads": 0,
+          "builds": 0,
+          "path": "Access denied",
+          "score": null,
+          "correct": true
+        }
+      },
+      "expected": "Withheld",
+      "threshold": 0.95
+    }
+  ]
+}

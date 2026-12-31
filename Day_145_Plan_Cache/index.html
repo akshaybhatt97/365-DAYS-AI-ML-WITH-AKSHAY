@@ -1,0 +1,63 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Payment Copilot | Status freshness</title>
+<style>
+*{box-sizing:border-box}body{background:#f2f6f8;margin:0;color:#132f42;font:17px/1.45 Arial,sans-serif}nav,main{width:min(1050px,92%);margin:auto}header{background:#102b3c;color:#fff}nav,.row,form,.tabs{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}nav{height:70px}nav b{font-size:22px}nav span{color:#c6ede6}i{display:inline-block;background:#74e4c2;width:17px;height:17px;border-radius:4px;transform:rotate(45deg);margin:0 15px 0 4px}h1,h2,p{margin:0}h1{font-size:32px;letter-spacing:-1px}h2{font-size:21px;letter-spacing:-.4px}main>.row{margin:26px 0 22px}.tabs{gap:4px;background:#dfe8ed;border-radius:11px;padding:4px}button,select{border:0;border-radius:8px;cursor:pointer;font:600 15px Arial;background:none;padding:11px 16px;color:#486074}.active{background:white;color:#0d514d;box-shadow:0 1px 4px #112b3920}select{border:1px solid #cfdae1;color:#162f40;margin-left:7px}section,article,form{background:white;border:1px solid #dce6eb;border-radius:16px;padding:22px 26px;margin-bottom:18px}label,small{color:#526877;font-size:15px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}em{font:600 14px Arial;background:#fff0dd;color:#944407;padding:8px 10px;border-radius:7px}.ok{background:#dcf6ed;color:#05604c}.stats{display:grid;grid-template-columns:repeat(3,1fr);margin:22px 0}.stats b{display:block;font-size:32px}.stats div+div{padding-left:18px;border-left:1px solid #dee6ee}article>.row:last-child{padding-top:15px;border-top:1px solid #e1e8ec}code{font-size:16px}#answer{border-left:5px solid #0b8576}p{margin-top:9px}a{color:#03695c;text-decoration:none;font-weight:600;font-size:15px}#query{font-weight:600;font-size:18px;max-width:100%;margin:0}#bench .row{margin-bottom:12px}
+body{font-size:16px}form{padding:16px 22px}select{max-width:100%;font-size:16px}article h2{font-size:20px}em{background:#eaf0f5;color:#34546c}strong{font-size:33px;display:block;margin:14px 0 12px;letter-spacing:-1px}.good strong{color:#056759}.bad strong{color:#b03621}.good{border-color:#9cd6c7}.bad{border-color:#ebc2b8}#timeline{display:grid;grid-template-columns:1fr 1fr 1fr;gap:20px;border-top:1px solid #dce5e9;padding-top:18px;margin-top:18px}#timeline div+div{padding-left:20px;border-left:1px solid #dce5e9}#timeline b{display:block;font-size:18px;margin-top:5px}#sub{margin-top:4px;color:#516876}#timeline small{font-size:14px}.qs{font-size:21px;font-weight:bold}article>.row:last-child{font-size:15px}#actual{background:#102f41;color:white;margin:0;padding:16px 24px}#actual a{color:#87e8d5}table{border-collapse:collapse;text-align:center;width:100%;white-space:nowrap}th,td{padding:18px 12px;border-bottom:1px solid #e3e9ef}th{font-size:15px;color:#526877;font-weight:500}td{font-size:18px}td:first-child,th:first-child{text-align:left;font-weight:bold}.scroll{overflow:auto;margin-top:16px}tr.focus{background:#ddf7ee;color:#045e52;font-weight:700}#bench p{font-size:16px;margin-top:20px;color:#415e71}#error{color:#b52c1e}.note{color:#50687c}#sub:empty{display:none}
+@media(max-width:825px){.grid,#timeline{grid-template-columns:1fr}nav span{display:none}form label{width:100%}select{margin:5px 0;width:100%}#timeline div+div{border:none;padding:0}h1{font-size:27px}article,section{padding:17px}}
+</style>
+<header><nav><b><i></i>Payment Copilot</b><span>Settlement investigations</span></nav></header>
+<main><div class=row><h1>Payment status freshness</h1><div class=tabs><button id=single class=active>Request replay</button><button id=all>Test results</button></div></div>
+<div id=replay>
+<form><label>Question pair<select id=pair name=case></select></label><label>Between requests<select id=mode name=mode></select></label></form>
+<section><div class=row><div id=question class=qs></div><small id=score></small></div><div id=sub></div><div id=timeline></div></section>
+<div class=grid id=cards></div><section class=row id=actual><b id=truth></b><a id=json target=_blank>View run details</a></section></div>
+<div id=bench hidden><section><div class=row><h2>Repeat requests</h2><small>4 scenarios &nbsp; / &nbsp; 96 paired runs</small></div>
+<div class=scroll><table><thead><tr><th>Scenario</th><th colspan=2>Cached answer</th><th colspan=2>Cached lookup plan</th></tr>
+<tr><th>24 runs each</th><th>Correct outcomes</th><th>Read attempts</th><th>Correct outcomes</th><th>Read attempts</th></tr></thead><tbody id=rows></tbody></table></div>
+<p>When the source is offline, the expected response is “Unverified”. When access is revoked, the copilot must withhold the answer.</p></section>
+<div class=row><small>MiniLM &nbsp; / &nbsp; Similarity threshold 0.95 &nbsp; / &nbsp; Exact payment ID</small><a href="/report" target=_blank>View report</a></div></div>
+<p id=error role=alert></p></main>
+<script>
+const $=id=>document.getElementById(id)
+function add(box,tag,t='',cls=''){const n=document.createElement(tag);n.className=cls;n.textContent=t;box.append(n);return n}
+function card(r,title){
+ const el=add($('cards'),'article','',r.correct?'good':'bad'),head=add(el,'div','','row')
+ add(head,'h2',title);add(head,'em',r.path)
+ add(el,'strong',r.status)
+ const f=add(el,'div','','row');add(f,'small','Database read attempts');add(f,'b',r.reads)
+}
+function step(k,v){let el=add($('timeline'),'div');add(el,'small',k);add(el,'b',v)}
+async function run(){
+ const url='/run?'+new URLSearchParams(new FormData(document.querySelector('form')))
+ $('pair').disabled=$('mode').disabled=true
+ try{
+ const res=await fetch(url);if(!res.ok)throw Error()
+ const d=await res.json(),r=d.repeat
+ $('timeline').replaceChildren();$('cards').replaceChildren()
+ $('question').textContent=d.case.first
+ $('sub').textContent=d.case.kind==='Repeat'?'':'Second question · '+d.case.second
+ $('score').textContent=r.plan.score==null?'Access denied':'Similarity  '+r.plan.score.toFixed(3)
+ step('01   /   First lookup',d.initial.plan.status)
+ step('02   /   Event',$('mode').selectedOptions[0].textContent)
+ step('03   /   Second lookup',d.case.kind==='Repeat'?'Identical question':'Rephrased question')
+ card(r.answer,'Cache the answer');card(r.plan,'Cache the lookup plan')
+ $('truth').textContent=d.case.pid+'    /    Expected response    ·    '+d.expected
+ $('json').href=url
+ for(const tr of $('rows').children)tr.className=tr.dataset.m===d.mode?'focus':''
+ }finally{$('pair').disabled=$('mode').disabled=false}
+}
+async function start(){
+ let d=await (await fetch('/report')).json()
+ d.cases.forEach((c,i)=>$('pair').add(new Option(String(i+1).padStart(2,'0')+'   /   '+c.pid+'   ·   '+c.kind,i)))
+ for(let s of d.summary){
+ $('mode').add(new Option(d.modes[s.mode],s.mode))
+ let tr=add($('rows'),'tr');tr.dataset.m=s.mode
+ for(let v of [d.modes[s.mode],s.answer.correct+' / '+s.count,s.answer.reads,s.plan.correct+' / '+s.count,s.plan.reads])add(tr,'td',v)
+ }
+ await run()
+}
+function tab(all){$('bench').hidden=!all;$('replay').hidden=all;$('single').classList.toggle('active',!all);$('all').classList.toggle('active',all)}
+$('all').onclick=()=>tab(true);$('single').onclick=()=>tab(false)
+function fail(){$('error').textContent='Run unavailable. Reload to retry.';$('cards').replaceChildren();$('timeline').replaceChildren()}
+document.querySelector('form').onchange=()=>run().catch(fail)
+start().catch(fail)
+</script>
