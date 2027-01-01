@@ -1,0 +1,98 @@
+[
+  {
+    "tool": {
+      "name": "lookup_payment",
+      "description": "status reports settlement.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "payment_id": {
+            "type": "string",
+            "pattern": "^P[0-9]{3}$"
+          }
+        },
+        "required": [
+          "payment_id"
+        ],
+        "additionalProperties": false
+      },
+      "outputSchema": {
+        "type": "object",
+        "properties": {
+          "payment_id": {
+            "type": "string",
+            "pattern": "^P[0-9]{3}$"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "Complete",
+              "Pending"
+            ]
+          }
+        },
+        "required": [
+          "payment_id",
+          "status"
+        ],
+        "additionalProperties": false
+      },
+      "_meta": {
+        "demo.local/contractVersion": 1
+      }
+    },
+    "field": "status"
+  },
+  {
+    "tool": {
+      "name": "lookup_payment",
+      "description": "status reports capture. settlement_status reports settlement.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "payment_id": {
+            "type": "string",
+            "pattern": "^P[0-9]{3}$"
+          }
+        },
+        "required": [
+          "payment_id"
+        ],
+        "additionalProperties": false
+      },
+      "outputSchema": {
+        "type": "object",
+        "properties": {
+          "payment_id": {
+            "type": "string",
+            "pattern": "^P[0-9]{3}$"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "Complete",
+              "Pending"
+            ]
+          },
+          "settlement_status": {
+            "type": "string",
+            "enum": [
+              "Complete",
+              "Pending"
+            ]
+          }
+        },
+        "required": [
+          "payment_id",
+          "status",
+          "settlement_status"
+        ],
+        "additionalProperties": false
+      },
+      "_meta": {
+        "demo.local/contractVersion": 2
+      }
+    },
+    "field": "settlement_status"
+  }
+]

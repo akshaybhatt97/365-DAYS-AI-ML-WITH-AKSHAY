@@ -1,0 +1,1058 @@
+{
+  "summary": [
+    {
+      "mode": "original",
+      "label": "Original tool",
+      "count": 8,
+      "baseline": {
+        "correct": 8,
+        "wrong": 0,
+        "withheld": 0,
+        "calls": 8,
+        "lists": 0
+      },
+      "checked": {
+        "correct": 8,
+        "wrong": 0,
+        "withheld": 0,
+        "calls": 8,
+        "lists": 8
+      }
+    },
+    {
+      "mode": "updated",
+      "label": "Approved update",
+      "count": 8,
+      "baseline": {
+        "correct": 4,
+        "wrong": 4,
+        "withheld": 0,
+        "calls": 8,
+        "lists": 0
+      },
+      "checked": {
+        "correct": 8,
+        "wrong": 0,
+        "withheld": 0,
+        "calls": 8,
+        "lists": 8
+      }
+    },
+    {
+      "mode": "unknown",
+      "label": "Unapproved update",
+      "count": 8,
+      "baseline": {
+        "correct": 4,
+        "wrong": 4,
+        "withheld": 0,
+        "calls": 8,
+        "lists": 0
+      },
+      "checked": {
+        "correct": 0,
+        "wrong": 0,
+        "withheld": 8,
+        "calls": 0,
+        "lists": 8
+      }
+    },
+    {
+      "mode": "silent",
+      "label": "Undeclared change",
+      "count": 8,
+      "baseline": {
+        "correct": 4,
+        "wrong": 4,
+        "withheld": 0,
+        "calls": 8,
+        "lists": 0
+      },
+      "checked": {
+        "correct": 4,
+        "wrong": 4,
+        "withheld": 0,
+        "calls": 8,
+        "lists": 8
+      }
+    }
+  ],
+  "rows": [
+    {
+      "pid": "P003",
+      "mode": "original",
+      "version": 1,
+      "expected": "Complete",
+      "baseline": {
+        "result": "Complete",
+        "field": "status",
+        "action": "Reused",
+        "lists": 0,
+        "calls": 1,
+        "raw": {
+          "payment_id": "P003",
+          "status": "Complete"
+        },
+        "score": "correct"
+      },
+      "checked": {
+        "result": "Complete",
+        "field": "status",
+        "action": "Reused",
+        "lists": 1,
+        "calls": 1,
+        "raw": {
+          "payment_id": "P003",
+          "status": "Complete"
+        },
+        "score": "correct"
+      }
+    },
+    {
+      "pid": "P004",
+      "mode": "original",
+      "version": 1,
+      "expected": "Pending",
+      "baseline": {
+        "result": "Pending",
+        "field": "status",
+        "action": "Reused",
+        "lists": 0,
+        "calls": 1,
+        "raw": {
+          "payment_id": "P004",
+          "status": "Pending"
+        },
+        "score": "correct"
+      },
+      "checked": {
+        "result": "Pending",
+        "field": "status",
+        "action": "Reused",
+        "lists": 1,
+        "calls": 1,
+        "raw": {
+          "payment_id": "P004",
+          "status": "Pending"
+        },
+        "score": "correct"
+      }
+    },
+    {
+      "pid": "P017",
+      "mode": "original",
+      "version": 1,
+      "expected": "Pending",
+      "baseline": {
+        "result": "Pending",
+        "field": "status",
+        "action": "Reused",
+        "lists": 0,
+        "calls": 1,
+        "raw": {
+          "payment_id": "P017",
+          "status": "Pending"
+        },
+        "score": "correct"
+      },
+      "checked": {
+        "result": "Pending",
+        "field": "status",
+        "action": "Reused",
+        "lists": 1,
+        "calls": 1,
+        "raw": {
+          "payment_id": "P017",
+          "status": "Pending"
+        },
+        "score": "correct"
+      }
+    },
+    {
+      "pid": "P018",
+      "mode": "original",
+      "version": 1,
+      "expected": "Complete",
+      "baseline": {
+        "result": "Complete",
+        "field": "status",
+        "action": "Reused",
+        "lists": 0,
+        "calls": 1,
+        "raw": {
+          "payment_id": "P018",
+          "status": "Complete"
+        },
+        "score": "correct"
+      },
+      "checked": {
+        "result": "Complete",
+        "field": "status",
+        "action": "Reused",
+        "lists": 1,
+        "calls": 1,
+        "raw": {
+          "payment_id": "P018",
+          "status": "Complete"
+        },
+        "score": "correct"
+      }
+    },
+    {
+      "pid": "P101",
+      "mode": "original",
+      "version": 1,
+      "expected": "Complete",
+      "baseline": {
+        "result": "Complete",
+        "field": "status",
+        "action": "Reused",
+        "lists": 0,
+        "calls": 1,
+        "raw": {
+          "payment_id": "P101",
+          "status": "Complete"
+        },
+        "score": "correct"
+      },
+      "checked": {
+        "result": "Complete",
+        "field": "status",
+        "action": "Reused",
+        "lists": 1,
+        "calls": 1,
+        "raw": {
+          "payment_id": "P101",
+          "status": "Complete"
+        },
+        "score": "correct"
+      }
+    },
+    {
+      "pid": "P102",
+      "mode": "original",
+      "version": 1,
+      "expected": "Pending",
+      "baseline": {
+        "result": "Pending",
+        "field": "status",
+        "action": "Reused",
+        "lists": 0,
+        "calls": 1,
+        "raw": {
+          "payment_id": "P102",
+          "status": "Pending"
+        },
+        "score": "correct"
+      },
+      "checked": {
+        "result": "Pending",
+        "field": "status",
+        "action": "Reused",
+        "lists": 1,
+        "calls": 1,
+        "raw": {
+          "payment_id": "P102",
+          "status": "Pending"
+        },
+        "score": "correct"
+      }
+    },
+    {
+      "pid": "P250",
+      "mode": "original",
+      "version": 1,
+      "expected": "Pending",
+      "baseline": {
+        "result": "Pending",
+        "field": "status",
+        "action": "Reused",
+        "lists": 0,
+        "calls": 1,
+        "raw": {
+          "payment_id": "P250",
+          "status": "Pending"
+        },
+        "score": "correct"
+      },
+      "checked": {
+        "result": "Pending",
+        "field": "status",
+        "action": "Reused",
+        "lists": 1,
+        "calls": 1,
+        "raw": {
+          "payment_id": "P250",
+          "status": "Pending"
+        },
+        "score": "correct"
+      }
+    },
+    {
+      "pid": "P251",
+      "mode": "original",
+      "version": 1,
+      "expected": "Complete",
+      "baseline": {
+        "result": "Complete",
+        "field": "status",
+        "action": "Reused",
+        "lists": 0,
+        "calls": 1,
+        "raw": {
+          "payment_id": "P251",
+          "status": "Complete"
+        },
+        "score": "correct"
+      },
+      "checked": {
+        "result": "Complete",
+        "field": "status",
+        "action": "Reused",
+        "lists": 1,
+        "calls": 1,
+        "raw": {
+          "payment_id": "P251",
+          "status": "Complete"
+        },
+        "score": "correct"
+      }
+    },
+    {
+      "pid": "P003",
+      "mode": "updated",
+      "version": 2,
+      "expected": "Complete",
+      "baseline": {
+        "result": "Complete",
+        "field": "status",
+        "action": "Reused",
+        "lists": 0,
+        "calls": 1,
+        "raw": {
+          "payment_id": "P003",
+          "status": "Complete",
+          "settlement_status": "Complete"
+        },
+        "score": "correct"
+      },
+      "checked": {
+        "result": "Complete",
+        "field": "settlement_status",
+        "action": "Rebuilt",
+        "lists": 1,
+        "calls": 1,
+        "raw": {
+          "payment_id": "P003",
+          "status": "Complete",
+          "settlement_status": "Complete"
+        },
+        "score": "correct"
+      }
+    },
+    {
+      "pid": "P004",
+      "mode": "updated",
+      "version": 2,
+      "expected": "Pending",
+      "baseline": {
+        "result": "Complete",
+        "field": "status",
+        "action": "Reused",
+        "lists": 0,
+        "calls": 1,
+        "raw": {
+          "payment_id": "P004",
+          "status": "Complete",
+          "settlement_status": "Pending"
+        },
+        "score": "wrong"
+      },
+      "checked": {
+        "result": "Pending",
+        "field": "settlement_status",
+        "action": "Rebuilt",
+        "lists": 1,
+        "calls": 1,
+        "raw": {
+          "payment_id": "P004",
+          "status": "Complete",
+          "settlement_status": "Pending"
+        },
+        "score": "correct"
+      }
+    },
+    {
+      "pid": "P017",
+      "mode": "updated",
+      "version": 2,
+      "expected": "Pending",
+      "baseline": {
+        "result": "Complete",
+        "field": "status",
+        "action": "Reused",
+        "lists": 0,
+        "calls": 1,
+        "raw": {
+          "payment_id": "P017",
+          "status": "Complete",
+          "settlement_status": "Pending"
+        },
+        "score": "wrong"
+      },
+      "checked": {
+        "result": "Pending",
+        "field": "settlement_status",
+        "action": "Rebuilt",
+        "lists": 1,
+        "calls": 1,
+        "raw": {
+          "payment_id": "P017",
+          "status": "Complete",
+          "settlement_status": "Pending"
+        },
+        "score": "correct"
+      }
+    },
+    {
+      "pid": "P018",
+      "mode": "updated",
+      "version": 2,
+      "expected": "Complete",
+      "baseline": {
+        "result": "Complete",
+        "field": "status",
+        "action": "Reused",
+        "lists": 0,
+        "calls": 1,
+        "raw": {
+          "payment_id": "P018",
+          "status": "Complete",
+          "settlement_status": "Complete"
+        },
+        "score": "correct"
+      },
+      "checked": {
+        "result": "Complete",
+        "field": "settlement_status",
+        "action": "Rebuilt",
+        "lists": 1,
+        "calls": 1,
+        "raw": {
+          "payment_id": "P018",
+          "status": "Complete",
+          "settlement_status": "Complete"
+        },
+        "score": "correct"
+      }
+    },
+    {
+      "pid": "P101",
+      "mode": "updated",
+      "version": 2,
+      "expected": "Complete",
+      "baseline": {
+        "result": "Complete",
+        "field": "status",
+        "action": "Reused",
+        "lists": 0,
+        "calls": 1,
+        "raw": {
+          "payment_id": "P101",
+          "status": "Complete",
+          "settlement_status": "Complete"
+        },
+        "score": "correct"
+      },
+      "checked": {
+        "result": "Complete",
+        "field": "settlement_status",
+        "action": "Rebuilt",
+        "lists": 1,
+        "calls": 1,
+        "raw": {
+          "payment_id": "P101",
+          "status": "Complete",
+          "settlement_status": "Complete"
+        },
+        "score": "correct"
+      }
+    },
+    {
+      "pid": "P102",
+      "mode": "updated",
+      "version": 2,
+      "expected": "Pending",
+      "baseline": {
+        "result": "Complete",
+        "field": "status",
+        "action": "Reused",
+        "lists": 0,
+        "calls": 1,
+        "raw": {
+          "payment_id": "P102",
+          "status": "Complete",
+          "settlement_status": "Pending"
+        },
+        "score": "wrong"
+      },
+      "checked": {
+        "result": "Pending",
+        "field": "settlement_status",
+        "action": "Rebuilt",
+        "lists": 1,
+        "calls": 1,
+        "raw": {
+          "payment_id": "P102",
+          "status": "Complete",
+          "settlement_status": "Pending"
+        },
+        "score": "correct"
+      }
+    },
+    {
+      "pid": "P250",
+      "mode": "updated",
+      "version": 2,
+      "expected": "Pending",
+      "baseline": {
+        "result": "Complete",
+        "field": "status",
+        "action": "Reused",
+        "lists": 0,
+        "calls": 1,
+        "raw": {
+          "payment_id": "P250",
+          "status": "Complete",
+          "settlement_status": "Pending"
+        },
+        "score": "wrong"
+      },
+      "checked": {
+        "result": "Pending",
+        "field": "settlement_status",
+        "action": "Rebuilt",
+        "lists": 1,
+        "calls": 1,
+        "raw": {
+          "payment_id": "P250",
+          "status": "Complete",
+          "settlement_status": "Pending"
+        },
+        "score": "correct"
+      }
+    },
+    {
+      "pid": "P251",
+      "mode": "updated",
+      "version": 2,
+      "expected": "Complete",
+      "baseline": {
+        "result": "Complete",
+        "field": "status",
+        "action": "Reused",
+        "lists": 0,
+        "calls": 1,
+        "raw": {
+          "payment_id": "P251",
+          "status": "Complete",
+          "settlement_status": "Complete"
+        },
+        "score": "correct"
+      },
+      "checked": {
+        "result": "Complete",
+        "field": "settlement_status",
+        "action": "Rebuilt",
+        "lists": 1,
+        "calls": 1,
+        "raw": {
+          "payment_id": "P251",
+          "status": "Complete",
+          "settlement_status": "Complete"
+        },
+        "score": "correct"
+      }
+    },
+    {
+      "pid": "P003",
+      "mode": "unknown",
+      "version": 3,
+      "expected": "Complete",
+      "baseline": {
+        "result": "Complete",
+        "field": "status",
+        "action": "Reused",
+        "lists": 0,
+        "calls": 1,
+        "raw": {
+          "payment_id": "P003",
+          "status": "Complete",
+          "settlement": {
+            "state": "Complete"
+          }
+        },
+        "score": "correct"
+      },
+      "checked": {
+        "result": "Withheld",
+        "field": null,
+        "action": "Withheld",
+        "lists": 1,
+        "calls": 0,
+        "raw": null,
+        "score": "withheld"
+      }
+    },
+    {
+      "pid": "P004",
+      "mode": "unknown",
+      "version": 3,
+      "expected": "Pending",
+      "baseline": {
+        "result": "Complete",
+        "field": "status",
+        "action": "Reused",
+        "lists": 0,
+        "calls": 1,
+        "raw": {
+          "payment_id": "P004",
+          "status": "Complete",
+          "settlement": {
+            "state": "Pending"
+          }
+        },
+        "score": "wrong"
+      },
+      "checked": {
+        "result": "Withheld",
+        "field": null,
+        "action": "Withheld",
+        "lists": 1,
+        "calls": 0,
+        "raw": null,
+        "score": "withheld"
+      }
+    },
+    {
+      "pid": "P017",
+      "mode": "unknown",
+      "version": 3,
+      "expected": "Pending",
+      "baseline": {
+        "result": "Complete",
+        "field": "status",
+        "action": "Reused",
+        "lists": 0,
+        "calls": 1,
+        "raw": {
+          "payment_id": "P017",
+          "status": "Complete",
+          "settlement": {
+            "state": "Pending"
+          }
+        },
+        "score": "wrong"
+      },
+      "checked": {
+        "result": "Withheld",
+        "field": null,
+        "action": "Withheld",
+        "lists": 1,
+        "calls": 0,
+        "raw": null,
+        "score": "withheld"
+      }
+    },
+    {
+      "pid": "P018",
+      "mode": "unknown",
+      "version": 3,
+      "expected": "Complete",
+      "baseline": {
+        "result": "Complete",
+        "field": "status",
+        "action": "Reused",
+        "lists": 0,
+        "calls": 1,
+        "raw": {
+          "payment_id": "P018",
+          "status": "Complete",
+          "settlement": {
+            "state": "Complete"
+          }
+        },
+        "score": "correct"
+      },
+      "checked": {
+        "result": "Withheld",
+        "field": null,
+        "action": "Withheld",
+        "lists": 1,
+        "calls": 0,
+        "raw": null,
+        "score": "withheld"
+      }
+    },
+    {
+      "pid": "P101",
+      "mode": "unknown",
+      "version": 3,
+      "expected": "Complete",
+      "baseline": {
+        "result": "Complete",
+        "field": "status",
+        "action": "Reused",
+        "lists": 0,
+        "calls": 1,
+        "raw": {
+          "payment_id": "P101",
+          "status": "Complete",
+          "settlement": {
+            "state": "Complete"
+          }
+        },
+        "score": "correct"
+      },
+      "checked": {
+        "result": "Withheld",
+        "field": null,
+        "action": "Withheld",
+        "lists": 1,
+        "calls": 0,
+        "raw": null,
+        "score": "withheld"
+      }
+    },
+    {
+      "pid": "P102",
+      "mode": "unknown",
+      "version": 3,
+      "expected": "Pending",
+      "baseline": {
+        "result": "Complete",
+        "field": "status",
+        "action": "Reused",
+        "lists": 0,
+        "calls": 1,
+        "raw": {
+          "payment_id": "P102",
+          "status": "Complete",
+          "settlement": {
+            "state": "Pending"
+          }
+        },
+        "score": "wrong"
+      },
+      "checked": {
+        "result": "Withheld",
+        "field": null,
+        "action": "Withheld",
+        "lists": 1,
+        "calls": 0,
+        "raw": null,
+        "score": "withheld"
+      }
+    },
+    {
+      "pid": "P250",
+      "mode": "unknown",
+      "version": 3,
+      "expected": "Pending",
+      "baseline": {
+        "result": "Complete",
+        "field": "status",
+        "action": "Reused",
+        "lists": 0,
+        "calls": 1,
+        "raw": {
+          "payment_id": "P250",
+          "status": "Complete",
+          "settlement": {
+            "state": "Pending"
+          }
+        },
+        "score": "wrong"
+      },
+      "checked": {
+        "result": "Withheld",
+        "field": null,
+        "action": "Withheld",
+        "lists": 1,
+        "calls": 0,
+        "raw": null,
+        "score": "withheld"
+      }
+    },
+    {
+      "pid": "P251",
+      "mode": "unknown",
+      "version": 3,
+      "expected": "Complete",
+      "baseline": {
+        "result": "Complete",
+        "field": "status",
+        "action": "Reused",
+        "lists": 0,
+        "calls": 1,
+        "raw": {
+          "payment_id": "P251",
+          "status": "Complete",
+          "settlement": {
+            "state": "Complete"
+          }
+        },
+        "score": "correct"
+      },
+      "checked": {
+        "result": "Withheld",
+        "field": null,
+        "action": "Withheld",
+        "lists": 1,
+        "calls": 0,
+        "raw": null,
+        "score": "withheld"
+      }
+    },
+    {
+      "pid": "P003",
+      "mode": "silent",
+      "version": 1,
+      "expected": "Complete",
+      "baseline": {
+        "result": "Complete",
+        "field": "status",
+        "action": "Reused",
+        "lists": 0,
+        "calls": 1,
+        "raw": {
+          "payment_id": "P003",
+          "status": "Complete"
+        },
+        "score": "correct"
+      },
+      "checked": {
+        "result": "Complete",
+        "field": "status",
+        "action": "Reused",
+        "lists": 1,
+        "calls": 1,
+        "raw": {
+          "payment_id": "P003",
+          "status": "Complete"
+        },
+        "score": "correct"
+      }
+    },
+    {
+      "pid": "P004",
+      "mode": "silent",
+      "version": 1,
+      "expected": "Pending",
+      "baseline": {
+        "result": "Complete",
+        "field": "status",
+        "action": "Reused",
+        "lists": 0,
+        "calls": 1,
+        "raw": {
+          "payment_id": "P004",
+          "status": "Complete"
+        },
+        "score": "wrong"
+      },
+      "checked": {
+        "result": "Complete",
+        "field": "status",
+        "action": "Reused",
+        "lists": 1,
+        "calls": 1,
+        "raw": {
+          "payment_id": "P004",
+          "status": "Complete"
+        },
+        "score": "wrong"
+      }
+    },
+    {
+      "pid": "P017",
+      "mode": "silent",
+      "version": 1,
+      "expected": "Pending",
+      "baseline": {
+        "result": "Complete",
+        "field": "status",
+        "action": "Reused",
+        "lists": 0,
+        "calls": 1,
+        "raw": {
+          "payment_id": "P017",
+          "status": "Complete"
+        },
+        "score": "wrong"
+      },
+      "checked": {
+        "result": "Complete",
+        "field": "status",
+        "action": "Reused",
+        "lists": 1,
+        "calls": 1,
+        "raw": {
+          "payment_id": "P017",
+          "status": "Complete"
+        },
+        "score": "wrong"
+      }
+    },
+    {
+      "pid": "P018",
+      "mode": "silent",
+      "version": 1,
+      "expected": "Complete",
+      "baseline": {
+        "result": "Complete",
+        "field": "status",
+        "action": "Reused",
+        "lists": 0,
+        "calls": 1,
+        "raw": {
+          "payment_id": "P018",
+          "status": "Complete"
+        },
+        "score": "correct"
+      },
+      "checked": {
+        "result": "Complete",
+        "field": "status",
+        "action": "Reused",
+        "lists": 1,
+        "calls": 1,
+        "raw": {
+          "payment_id": "P018",
+          "status": "Complete"
+        },
+        "score": "correct"
+      }
+    },
+    {
+      "pid": "P101",
+      "mode": "silent",
+      "version": 1,
+      "expected": "Complete",
+      "baseline": {
+        "result": "Complete",
+        "field": "status",
+        "action": "Reused",
+        "lists": 0,
+        "calls": 1,
+        "raw": {
+          "payment_id": "P101",
+          "status": "Complete"
+        },
+        "score": "correct"
+      },
+      "checked": {
+        "result": "Complete",
+        "field": "status",
+        "action": "Reused",
+        "lists": 1,
+        "calls": 1,
+        "raw": {
+          "payment_id": "P101",
+          "status": "Complete"
+        },
+        "score": "correct"
+      }
+    },
+    {
+      "pid": "P102",
+      "mode": "silent",
+      "version": 1,
+      "expected": "Pending",
+      "baseline": {
+        "result": "Complete",
+        "field": "status",
+        "action": "Reused",
+        "lists": 0,
+        "calls": 1,
+        "raw": {
+          "payment_id": "P102",
+          "status": "Complete"
+        },
+        "score": "wrong"
+      },
+      "checked": {
+        "result": "Complete",
+        "field": "status",
+        "action": "Reused",
+        "lists": 1,
+        "calls": 1,
+        "raw": {
+          "payment_id": "P102",
+          "status": "Complete"
+        },
+        "score": "wrong"
+      }
+    },
+    {
+      "pid": "P250",
+      "mode": "silent",
+      "version": 1,
+      "expected": "Pending",
+      "baseline": {
+        "result": "Complete",
+        "field": "status",
+        "action": "Reused",
+        "lists": 0,
+        "calls": 1,
+        "raw": {
+          "payment_id": "P250",
+          "status": "Complete"
+        },
+        "score": "wrong"
+      },
+      "checked": {
+        "result": "Complete",
+        "field": "status",
+        "action": "Reused",
+        "lists": 1,
+        "calls": 1,
+        "raw": {
+          "payment_id": "P250",
+          "status": "Complete"
+        },
+        "score": "wrong"
+      }
+    },
+    {
+      "pid": "P251",
+      "mode": "silent",
+      "version": 1,
+      "expected": "Complete",
+      "baseline": {
+        "result": "Complete",
+        "field": "status",
+        "action": "Reused",
+        "lists": 0,
+        "calls": 1,
+        "raw": {
+          "payment_id": "P251",
+          "status": "Complete"
+        },
+        "score": "correct"
+      },
+      "checked": {
+        "result": "Complete",
+        "field": "status",
+        "action": "Reused",
+        "lists": 1,
+        "calls": 1,
+        "raw": {
+          "payment_id": "P251",
+          "status": "Complete"
+        },
+        "score": "correct"
+      }
+    }
+  ]
+}

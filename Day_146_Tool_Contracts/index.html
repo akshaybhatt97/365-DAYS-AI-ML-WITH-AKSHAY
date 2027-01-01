@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Payment Copilot · Tool contracts</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f6f8;color:#122e40;font:16px/1.45 Arial,sans-serif}header{background:#102c3d;color:#fff}
+header div,main{width:min(1060px,92%);margin:auto}header div,.flex,nav,label,.row,.stat,footer{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header div{height:68px}header b{font-size:20px;letter-spacing:-.48px}header b:before{content:'';display:inline-block;background:#69e1c0;width:15px;height:15px;border-radius:4px;transform:rotate(45deg);margin-right:15px}header span{font-size:14px;color:#b4d3d9}
+main{padding:28px 0 20px}h1,h2,p{margin:0}h1{letter-spacing:-1.4px;font-size:32px}h2{font-size:18px;letter-spacing:-.4px}
+nav{padding:4px;background:#e2ebef;gap:2px;border-radius:11px}button,select{font:600 14px Arial;cursor:pointer;color:#3b5668;border:none;border-radius:8px;background:transparent;padding:11px 18px}button[aria-pressed=true]{background:white;color:#006756;box-shadow:0 1px 4px #16344620}select{border:1px solid #cfdee4;padding:10px 12px;background:#fff;color:#142f40}label,small,footer{color:#526c7d;font-size:14px}button:disabled,select:disabled{cursor:progress}
+.filters{margin:22px 0 18px}section,article,.sheet{background:white;border:1px solid #dce5ea;border-radius:16px;padding:24px}
+section h2{font-size:22px}code{font:600 15px monospace;color:#365b70}
+.badge{font:600 13px Arial;background:#ecf2f6;color:#35586c;padding:7px 11px;border-radius:6px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:18px}.stat{border-radius:10px;padding:17px;background:#f3f6f8}
+.stat b{font-size:18px}.stat code{font-weight:400;color:#3b5668}
+article strong{display:block;font-size:34px;letter-spacing:-1px;margin:13px 0}article .row:last-child{border-top:1px solid #e2eaf0;padding-top:16px}
+.good,.correct strong{color:#00745c}.bad,.wrong strong{color:#ba3925}.withheld strong,.hold{color:#896000}.correct{border-color:#a4d9ca}.wrong{border-color:#efc0b7}
+footer{padding:17px 2px 0}a{color:#006957;text-decoration:none;font-weight:600}footer b{color:#122e40}
+.sheet{margin-top:22px;padding-bottom:12px;overflow:auto}table{border-collapse:collapse;width:100%;margin-top:20px;white-space:nowrap}
+th,td{text-align:center;padding:14px 10px;border-top:1px solid #e2eaee}th{font-size:14px;color:#486271}tr:first-child th{background:#f1f5f8;border:none;font-size:15px;color:#1a394a}
+th:first-child,td:first-child{text-align:left;padding-left:16px}td{font-size:17px;font-weight:600}td:first-child{font-size:16px}td:nth-child(2),td:nth-child(5),th.sep{border-left:1px solid #dce6ec}tr:last-child td{background:#fff6ed}
+#wait{padding:55px 0;color:#4f6270;text-align:center}details{margin-top:12px}summary{cursor:pointer}pre{overflow:auto} [hidden]{display:none!important}
+@media(max-width:760px){.grid{grid-template-columns:1fr}.flex,.filters,.row,footer{flex-wrap:wrap}header span{display:none}h1{font-size:26px}.stat,section,article,.sheet{padding:14px}label{width:100%}nav{width:100%}button{flex:1;padding:10px}table{font-size:13px}}
+</style>
+<header><div><b>Payment Copilot</b><span>Settlement investigations</span></div></header>
+<main>
+<div class="flex"><h1>Tool contract checks</h1><nav><button id="one" aria-pressed="true">Lookup replay</button><button id="all" aria-pressed="false">Test results</button></nav></div>
+<div class="flex filters" id="filters"><label>Payment <select id="pid"></select></label><label>Tool deployment <select id="mode"></select></label></div>
+<div id="wait" role="status">Connecting to local tools…</div>
+<div id="view"></div>
+</main>
+<script>
+const el=id=>document.getElementById(id);
+const get=async url=>{let r=await fetch(url);if(!r.ok)throw Error(r.status);return r.json()};
+const card=(name,x)=>`<article class="${x.score}"><div class="row"><h2>${name}</h2><span class="badge">${x.action==='Withheld'?'No approved plan':x.action+' plan'}</span></div><strong>${x.result}</strong><div class="row"><small>Field used</small><code>${x.field||'None'}</code></div></article>`;
+function replay(d,url){
+ let fields=Object.entries(d.baseline.raw).filter(([k])=>k!=='payment_id');
+ return `<section><div class="row"><h2>Has payment ${d.pid} settled?</h2><span class="badge">Cached v1 &nbsp; / &nbsp; Current v${d.version}</span></div>
+ <div style="margin-top:17px"><small>MCP response &nbsp; · &nbsp; lookup_payment</small></div>
+ <div class="grid" style="margin-top:9px">${fields.map(([k,v])=>`<div class="stat"><code>${k==='settlement'?'settlement.state':k}</code><b>${v.state||v}</b></div>`).join('')}</div></section>
+ <div class="grid">${card('Reuse cached plan',d.baseline)}${card('Check tool contract',d.checked)}</div>
+ <footer><span>Recorded settlement &nbsp; <b>${d.expected}</b></span><a href="${url}" target="_blank">View run details</a></footer>`
+}
+function results(d){
+ const cell=x=>['correct','wrong','withheld'].map((k,i)=>`<td class="${x[k]?['good','bad','hold'][i]:''}">${x[k]}</td>`).join('');
+ return `<div class="sheet"><div class="row"><h2>Settlement answers</h2><small>${d.rows.length} paired runs &nbsp; / &nbsp; ${d.summary[0].count} payments per deployment</small></div>
+ <table><thead><tr><th>Tool deployment</th><th colspan="3" class="sep">Reuse cached plan</th><th colspan="3" class="sep">Check tool contract</th></tr>
+ <tr><th></th>${'<th class="sep">Correct</th><th>Wrong</th><th>Withheld</th>'.repeat(2)}</tr></thead>
+ <tbody>${d.summary.map(row=>`<tr><td>${row.label}</td>${cell(row.baseline)}${cell(row.checked)}</tr>`).join('')}</tbody></table></div>
+ <footer><span>Undeclared change &nbsp; · &nbsp; Same schema and version, different meaning of <code>status</code></span><a href="/report" target="_blank">View report</a></footer>`
+}
+async function run(all=false){
+ const url=all?'/report':'/run?'+new URLSearchParams({pid:el('pid').value,mode:el('mode').value});
+ el('filters').hidden=all;el('one').setAttribute('aria-pressed',!all);el('all').setAttribute('aria-pressed',all);
+ document.querySelectorAll('button,select').forEach(x=>x.disabled=true);
+ el('view').innerHTML='';el('wait').hidden=false;el('wait').textContent=all?'Running all comparisons…':'Reading payment…';
+ try{const data=await get(url);el('view').innerHTML=all?results(data):replay(data,url);el('wait').hidden=true}
+ catch{el('wait').textContent='Run failed. Check the local server and try again.'}
+ finally{document.querySelectorAll('button,select').forEach(x=>x.disabled=false)}
+}
+async function init(){
+ const opt=await get('/options');opt.ids.forEach(id=>el('pid').add(new Option(id,id)));Object.entries(opt.modes).forEach(([k,v])=>el('mode').add(new Option(v,k)));
+ el('pid').value='P004';el('mode').value='updated';
+ el('pid').onchange=el('mode').onchange=el('one').onclick=()=>run();el('all').onclick=()=>run(true);await run();
+}
+init().catch(()=>el('wait').textContent='Unable to load cases. Restart the local server.');
+</script></html>

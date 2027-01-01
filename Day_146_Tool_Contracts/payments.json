@@ -1,0 +1,34 @@
+{
+  "P003": {
+    "capture": "Complete",
+    "settlement": "Complete"
+  },
+  "P004": {
+    "capture": "Complete",
+    "settlement": "Pending"
+  },
+  "P017": {
+    "capture": "Complete",
+    "settlement": "Pending"
+  },
+  "P018": {
+    "capture": "Complete",
+    "settlement": "Complete"
+  },
+  "P101": {
+    "capture": "Complete",
+    "settlement": "Complete"
+  },
+  "P102": {
+    "capture": "Complete",
+    "settlement": "Pending"
+  },
+  "P250": {
+    "capture": "Complete",
+    "settlement": "Pending"
+  },
+  "P251": {
+    "capture": "Complete",
+    "settlement": "Complete"
+  }
+}
